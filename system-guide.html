@@ -1,0 +1,1260 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pure Pool System Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+  /* Layout: sticky chapter index on the left, long reference column on the right; every action is a row: who, what they do, what the system does next. */
+  :root {
+    --bg: #F5F7F9; --surface: #FFFFFF; --surface2: #EEF2F5; --fg: #14212B; --muted: #566877; --line: #D9E1E7;
+    --accent: #0A6C8F; --accent-soft: #DFF0F6; --code-bg: #EAF0F4;
+    --c-cust: #0F766E; --c-cust-bg: #D9F2EE;
+    --c-bo: #4338CA; --c-bo-bg: #E4E5FB;
+    --c-tech: #A84F08; --c-tech-bg: #FBE8CE;
+    --c-auto: #475569; --c-auto-bg: #E3E8ED;
+    --c-pay: #7433D6; --c-pay-bg: #EBE1FA;
+    --warn: #9A5B00; --warn-bg: #FFF1D6; --bad: #B42318; --bad-bg: #FDE7E4; --ok: #1A7F4B; --ok-bg: #DCF3E6;
+    --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0E1620; --surface: #151F2B; --surface2: #1B2836; --fg: #E6EDF3; --muted: #9AACBB; --line: #2A3A4B;
+      --accent: #54BDE0; --accent-soft: #14323F; --code-bg: #1C2A38;
+      --c-cust: #5EDCCB; --c-cust-bg: #12342F;
+      --c-bo: #A9A6FF; --c-bo-bg: #26264F;
+      --c-tech: #F5B36A; --c-tech-bg: #3F2B12;
+      --c-auto: #A7B6C5; --c-auto-bg: #243140;
+      --c-pay: #C6A5FF; --c-pay-bg: #33224F;
+      --warn: #F2C26B; --warn-bg: #3A2C0E; --bad: #FF9C92; --bad-bg: #3F1B18; --ok: #6FD9A2; --ok-bg: #16352A;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0E1620; --surface: #151F2B; --surface2: #1B2836; --fg: #E6EDF3; --muted: #9AACBB; --line: #2A3A4B;
+    --accent: #54BDE0; --accent-soft: #14323F; --code-bg: #1C2A38;
+    --c-cust: #5EDCCB; --c-cust-bg: #12342F;
+    --c-bo: #A9A6FF; --c-bo-bg: #26264F;
+    --c-tech: #F5B36A; --c-tech-bg: #3F2B12;
+    --c-auto: #A7B6C5; --c-auto-bg: #243140;
+    --c-pay: #C6A5FF; --c-pay-bg: #33224F;
+    --warn: #F2C26B; --warn-bg: #3A2C0E; --bad: #FF9C92; --bad-bg: #3F1B18; --ok: #6FD9A2; --ok-bg: #16352A;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.6; margin: 0;
+    padding-block: 0; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .wrap { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 40px; padding-block: 24px 80px; }
+  @media (max-width: 920px) { .wrap { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
+  h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.2; text-wrap: balance; margin: 0; }
+  h1 { font-size: clamp(28px, 4.4vw, 44px); font-weight: 700; letter-spacing: -0.02em; }
+  h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -0.01em; padding-top: 8px; }
+  h3 { font-size: 18px; font-weight: 600; margin-top: 28px; margin-bottom: 8px; }
+  h4 { font-size: 15px; font-weight: 600; margin-top: 18px; margin-bottom: 6px; }
+  p { margin: 8px 0; max-width: 78ch; }
+  a { color: var(--accent); }
+  code { font-family: var(--font-mono); font-size: 12.5px; background: var(--code-bg); padding: 1px 6px; border-radius: 5px; word-break: break-word; }
+  ul, ol { padding-left: 20px; margin: 8px 0; }
+  li { margin: 3px 0; }
+  .muted { color: var(--muted); }
+  .small { font-size: 13px; }
+
+  /* index */
+  .toc { align-self: start; position: sticky; top: calc(16px + env(safe-area-inset-top, 0px)); max-height: calc(100vh - 32px); overflow-y: auto; font-size: 13.5px; }
+  .toc .brand { font-family: var(--font-head); font-weight: 700; font-size: 17px; margin-bottom: 2px; }
+  .toc .sub { color: var(--muted); font-size: 12.5px; margin-bottom: 12px; }
+  .toc ol { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1px; }
+  .toc a { display: block; padding: 4px 10px; border-radius: 7px; color: var(--muted); text-decoration: none; border-left: 2px solid transparent; }
+  .toc a:hover { color: var(--fg); background: var(--surface2); }
+  .toc a.on { color: var(--accent); background: var(--accent-soft); border-left-color: var(--accent); font-weight: 600; }
+  .toc .grp { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 12px 10px 3px; }
+  @media (max-width: 920px) {
+    .toc { position: static; max-height: none; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 12px; }
+    .toc ol { flex-direction: row; flex-wrap: wrap; gap: 4px; }
+    .toc .grp { width: 100%; padding: 8px 4px 0; }
+    .toc a { border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+  }
+
+  /* blocks */
+  section { padding-top: 28px; border-top: 1px solid var(--line); margin-top: 28px; scroll-margin-top: 12px; }
+  section:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+  .lead { font-size: 17px; color: var(--muted); max-width: 70ch; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+  .who { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .who.cust { color: var(--c-cust); background: var(--c-cust-bg); }
+  .who.bo { color: var(--c-bo); background: var(--c-bo-bg); }
+  .who.tech { color: var(--c-tech); background: var(--c-tech-bg); }
+  .who.auto { color: var(--c-auto); background: var(--c-auto-bg); }
+  .who.pay { color: var(--c-pay); background: var(--c-pay-bg); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 14px 0; }
+  .grid .card h4 { margin-top: 0; }
+  .note { border-radius: 10px; padding: 10px 14px; margin: 12px 0; font-size: 14px; max-width: 80ch; }
+  .note.warn { background: var(--warn-bg); color: var(--warn); }
+  .note.bad { background: var(--bad-bg); color: var(--bad); }
+  .note.ok { background: var(--ok-bg); color: var(--ok); }
+  .note.info { background: var(--accent-soft); color: var(--accent); }
+  .tw { overflow-x: auto; margin: 12px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 13.5px; min-width: 640px; }
+  th { text-align: left; font-size: 11.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); background: var(--surface2); padding: 8px 12px; white-space: nowrap; }
+  td { padding: 9px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+  td:first-child { color: var(--muted); font-variant-numeric: tabular-nums; width: 40px; }
+  table.kv td:first-child { color: var(--fg); font-weight: 600; width: 190px; }
+  details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin: 10px 0; }
+  details > summary { cursor: pointer; padding: 12px 16px; font-weight: 600; list-style: none; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::before { content: "+"; font-family: var(--font-mono); color: var(--accent); width: 14px; }
+  details[open] > summary::before { content: "−"; }
+  details > summary .tag { font-weight: 400; font-size: 12.5px; color: var(--muted); }
+  details > .body { padding: 0 16px 14px; }
+  details .tw { margin: 8px 0; }
+  .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; margin: 12px 0; }
+  .flow .s { background: var(--surface); border: 1px solid var(--line); border-radius: 9px; padding: 5px 10px; font-size: 13px; }
+  .flow .a { align-self: center; color: var(--muted); }
+  .flow .s.end { background: var(--ok-bg); color: var(--ok); border-color: transparent; font-weight: 600; }
+  .flow .s.bad { background: var(--bad-bg); color: var(--bad); border-color: transparent; }
+  pre.mermaid { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px; overflow-x: auto; margin: 12px 0; }
+  .kicker { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 6px; }
+  .pill { display: inline-block; font-size: 11.5px; padding: 1px 8px; border-radius: 999px; background: var(--surface2); color: var(--muted); border: 1px solid var(--line); }
+  .pill.ok { background: var(--ok-bg); color: var(--ok); border-color: transparent; }
+  .pill.warn { background: var(--warn-bg); color: var(--warn); border-color: transparent; }
+  .pill.bad { background: var(--bad-bg); color: var(--bad); border-color: transparent; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<nav class="toc" aria-label="Chapters">
+  <div class="brand">Pure Pool</div>
+  <div class="sub">System guide, 30 Nov 2026</div>
+  <ol>
+    <li class="grp">Shuru</li>
+    <li><a href="#overview">1. Business ar parts</a></li>
+    <li><a href="#how">2. Kivabe jora ache</a></li>
+    <li class="grp">Auth</li>
+    <li><a href="#auth">3. Auth ar account</a></li>
+    <li class="grp">Step by step</li>
+    <li><a href="#lifecycle">4. Customer er puro jibon</a></li>
+    <li><a href="#j1">5. Onboarding</a></li>
+    <li><a href="#j2">6. Installation</a></li>
+    <li><a href="#j3">7. Maintenance visit</a></li>
+    <li><a href="#j4">8. Service request</a></li>
+    <li><a href="#j5">9. Repair</a></li>
+    <li><a href="#j6">10. Emergency</a></li>
+    <li><a href="#j7">11. Renewal</a></li>
+    <li><a href="#j8">12. Invoice ar payment</a></li>
+    <li><a href="#j9">13. Support chat</a></li>
+    <li><a href="#j10">14. Staff, technician invite</a></li>
+    <li class="grp">Process manual</li>
+    <li><a href="#pm">Ke ki kore, na korle ki hoy</a></li>
+    <li><a href="#a1">A1 Sign-up review</a></li>
+    <li><a href="#a2">A2 Quote</a></li>
+    <li><a href="#a3">A3 Contract sign</a></li>
+    <li><a href="#a4">A4 Invoice, payment</a></li>
+    <li><a href="#a5">A5 Activation, installation</a></li>
+    <li><a href="#a6">A6 Maintenance schedule</a></li>
+    <li><a href="#a7">A7 Technician assign</a></li>
+    <li><a href="#a8">A8 Reschedule, cancel, missed</a></li>
+    <li><a href="#a9">A9 Technician leave, remove</a></li>
+    <li><a href="#a10">A10 Visit flow, report review</a></li>
+    <li><a href="#a11">A11 Extra visit, charge</a></li>
+    <li><a href="#a12">A12 Request, emergency</a></li>
+    <li><a href="#a13">A13 Repair</a></li>
+    <li><a href="#a14">A14 Pool correction</a></li>
+    <li><a href="#a15">A15 Renewal, expiry</a></li>
+    <li><a href="#a16">A16 Chat</a></li>
+    <li><a href="#a17">A17 Account, team</a></li>
+    <li class="grp">Screen by screen</li>
+    <li><a href="#admin">15. Admin dashboard</a></li>
+    <li><a href="#website">16. Website</a></li>
+    <li><a href="#ca">17. Customer app</a></li>
+    <li><a href="#ta">18. Technician app</a></li>
+    <li class="grp">Reference</li>
+    <li><a href="#states">19. Status machine</a></li>
+    <li><a href="#auto">20. Automation</a></li>
+    <li><a href="#realtime">21. Socket, notification</a></li>
+    <li><a href="#money">22. Taka er rules</a></li>
+    <li><a href="#status">23. Ekhon obostha</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<section id="overview">
+  <div class="kicker">Pure Pool, Madrid</div>
+  <h1>Pure Pool system guide</h1>
+  <p class="lead">Swimming pool install ar maintenance er company er puro business ekta system e. Ei page e auth theke shuru kore proti action kivabe kaj kore, ke kon step e ki kore, ar tarpor system ki kore, shob ache.</p>
+
+  <h3>Business ta ki</h3>
+  <p>Pure Pool Madrid e pool <b>install</b> kore, tarpor 12 mash <b>weekly ba fortnightly maintenance</b> kore. Customer sign-up theke shuru kore quote, contract, payment, installation, maintenance visit, repair, emergency, report, invoice ar chat shob ek jaygay. Mul rule: <b>office taka ar data check kore. Technician kokhono invoice banay na.</b> Routine kaj (visit toiri, technician assign, expiry, reminder) backend nijei kore.</p>
+
+  <h3>Rong er legend</h3>
+  <p class="small muted">Prottek step table e ke kaj korche ta ei rong e dekhano.</p>
+  <div class="legend">
+    <span class="who cust">Customer</span> <span class="small muted">website ba customer app</span>
+    <span class="who bo">Office</span> <span class="small muted">Back Office: ADMIN, MANAGER, BACK_OFFICE</span>
+    <span class="who tech">Technician</span> <span class="small muted">technician app</span>
+    <span class="who auto">Auto</span> <span class="small muted">backend nijei</span>
+    <span class="who pay">Stripe</span> <span class="small muted">card provider</span>
+  </div>
+
+  <h3>Panch ta part</h3>
+  <div class="grid">
+    <div class="card"><h4>Backend</h4><p class="small">Node, Express, MongoDB. 159 ta API (<code>/api/v1</code>), Socket.IO, ar API process er bhitore background worker. Shob logic ekhane. Amra shudhu pori, edit kori na.</p></div>
+    <div class="card"><h4>Admin dashboard</h4><p class="small">Vite + React web. Office er jonno. Customer, schedule, quote, invoice, report, technician, settings, shob control.</p></div>
+    <div class="card"><h4>Website</h4><p class="small">Next.js. Public marketing site ar customer portal (pool, invoice, quote, request, chat).</p></div>
+    <div class="card"><h4>Customer app</h4><p class="small">Expo (React Native). Customer er phone e: Home, History, Payments, Profile, chat.</p></div>
+    <div class="card"><h4>Technician app</h4><p class="small">Expo (React Native). Technician er phone e: Schedule, visit flow, quote, incident, chat.</p></div>
+  </div>
+
+  <h3>Role gula</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Role</th><th>Ke</th><th>Kothay login kore</th><th>Ki dekhe</th></tr></thead>
+    <tbody>
+      <tr><td></td><td><b>ADMIN</b></td><td>Admin dashboard</td><td>Shob. Ekai commercial policy, staff edit, audit log</td></tr>
+      <tr><td></td><td><b>MANAGER</b></td><td>Admin dashboard</td><td>Shob office kaj, staff invite (shudhu BACK_OFFICE), audit log</td></tr>
+      <tr><td></td><td><b>BACK_OFFICE</b></td><td>Admin dashboard</td><td>Shob office kaj, staff manage kore na</td></tr>
+      <tr><td></td><td><b>TECHNICIAN</b></td><td>Technician app</td><td>Shudhu nijer kaj (visit, route, chat)</td></tr>
+      <tr><td></td><td><b>CUSTOMER</b></td><td>Website ba customer app</td><td>Shudhu nijer pool, invoice, quote, request</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Ekoi endpoint (<code>/visits</code>, <code>/quotes</code>, <code>/invoices</code>) role onujayi alada data dey. Backend nijei filter kore, frontend e kora lage na.</p>
+</section>
+
+<section id="how">
+  <h2>2. Kivabe jora ache</h2>
+  <pre class="mermaid">
+flowchart LR
+  A[Admin dashboard] -->|HTTP /api/v1 + Bearer token| B[(Backend + MongoDB)]
+  W[Website] -->|HTTP| B
+  C[Customer app] -->|HTTP| B
+  T[Technician app] -->|HTTP| B
+  B -->|Socket.IO live events| A
+  B -->|Socket.IO| W
+  B -->|Socket.IO| C
+  B -->|Socket.IO| T
+  B --- S[Stripe]
+  B --- M[SMTP email]
+  B --- U[Cloudinary files]
+  B --- O[OpenAI chat]
+  B --- K[Worker: visit, assign, expiry, reminder]
+  </pre>
+  <div class="grid">
+    <div class="card"><h4>Response shape</h4><p class="small">Shob response e <code>{ success, data, meta? }</code>. Error e <code>{ success:false, error:{ code, message } }</code>. List e <code>meta</code> e page, limit, total, tab counts.</p></div>
+    <div class="card"><h4>Upload</h4><p class="small">Chobi age <code>POST /uploads</code> (field <code>files</code>, 4 ta porjonto, jpg/png/webp/pdf) diye URL nei. Tarpor oi URL onno request e pathai.</p></div>
+    <div class="card"><h4>Tarikh ar taka</h4><p class="small">Tarikh ISO UTC (Madrid time e dekhate hoy). Taka shudhu number, euro, VAT 21%. Enum boro hater (<code>WATER_QUALITY</code>).</p></div>
+    <div class="card"><h4>Files theke PDF</h4><p class="small">Invoice, quote, contract er PDF backend dey (<code>/invoices/:id/pdf</code>). Plain A4 layout.</p></div>
+  </div>
+  <div class="note info">Backend kokhono frontend er dike push kore na (mobile push nei). Live update er jonno Socket.IO, ar baki shob frontend theke API call.</div>
+</section>
+
+<section id="auth">
+  <div class="kicker">Auth</div>
+  <h2>3. Auth ar account, shuru theke</h2>
+  <p>Shob app e (admin, website, duito mobile app) ekoi backend auth. Token <code>Authorization: Bearer &lt;accessToken&gt;</code> header e jay.</p>
+
+  <h3>3.1 Token kivabe kaj kore</h3>
+  <div class="tw"><table class="kv"><tbody>
+    <tr><td>Access token</td><td>JWT (HS256), <b>15 minute</b>. Protiti API call e jay. Ekhane user id, token version (<code>ver</code>) thake.</td></tr>
+    <tr><td>Refresh token</td><td>Alada secret e sign kora JWT, <b>14 din</b> (env <code>REFRESH_TOKEN_DAYS</code>). Backend shudhu tar hash rakhe.</td></tr>
+    <tr><td>Refresh er rule</td><td><code>POST /auth/refresh {refreshToken}</code> dile <b>notun access + notun refresh</b> ashe, <b>purono refresh ekbar e baatil</b> (single use, rotation). Purono ta abar dile <code>401 Refresh token revoked</code>.</td></tr>
+    <tr><td>Revoke</td><td>Logout, password change, password reset: refresh muchhe jay ar <code>tokenVersion</code> +1. Tai <b>shob purono access token sathe sathe kaj kora bondho</b>, 15 minute opekkha lage na.</td></tr>
+    <tr><td>Kothay rakhe</td><td>Web e cookie, mobile app e SecureStore (<code>authStorage</code>). Kono jaygay localStorage e noy.</td></tr>
+    <tr><td>401 e ki hoy</td><td>App ekbar refresh kore request abar pathay. Refresh o fail korle (revoked, suspended) <b>session expired</b> message diye sign-in e pathay. Ek sathe onek 401 hole ekta-i refresh call hoy.</td></tr>
+  </tbody></table></div>
+
+  <h3>3.2 Account status</h3>
+  <div class="tw"><table>
+    <thead><tr><th></th><th>Status</th><th>Kokhon hoy</th><th>Ki pari</th></tr></thead>
+    <tbody>
+      <tr><td></td><td><span class="pill warn">PENDING_REVIEW</span></td><td>Customer register korle</td><td>Login kora jay, kintu shudhu onboarding, pool, upload, notification, plan list ar chat. Baki shob <code>403 ACCOUNT_PENDING_REVIEW</code> ("Your account is being reviewed")</td></tr>
+      <tr><td></td><td><span class="pill ok">APPROVED</span></td><td>Office sign-up approve korle. Technician ar staff shuru theke ei</td><td>Role onujayi purno access</td></tr>
+      <tr><td></td><td><span class="pill bad">REJECTED</span></td><td>Office sign-up turn down korle</td><td>Login e <code>403 Account not available</code>, token thakleo shob call e 401</td></tr>
+      <tr><td></td><td><span class="pill bad">SUSPENDED</span></td><td>Admin staff ke suspend korle, ba office customer ke block korle</td><td>REJECTED er moto. Office <code>APPROVED</code> kore unblock kore</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3.3 Customer register (step by step)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>System ki kore</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who cust">Customer</span></td><td>Naam, email, phone, password, bhasha dey. <code>POST /auth/register</code></td><td>Email age thakle <code>409</code>. Nahole user banay (role CUSTOMER, status PENDING_REVIEW), password bcrypt (cost 12), ekta <b>Signup</b> record (WAITING) banay</td></tr>
+      <tr><td>2</td><td><span class="who auto">Auto</span></td><td>Email e 6-digit code pathay</td><td>Code 15 minute valid, bhul dile 5 bar porjonto, tarpor <code>429 TOO_MANY_ATTEMPTS</code>. Dev e SMTP na thakle code console e print hoy</td></tr>
+      <tr><td>3</td><td><span class="who auto">Auto</span></td><td>Response e <b>access + refresh token ekhoni</b> dey, <code>nextStep: VERIFY_EMAIL</code></td><td>Mane customer login obosthay-i, kintu pending. App ei token diye pool wizard cholay</td></tr>
+      <tr><td>4</td><td><span class="who cust">Customer</span></td><td>Code dey. <code>POST /auth/verify-email {email, code}</code></td><td><code>emailVerified = true</code>. Resend: <code>POST /auth/resend-verification</code></td></tr>
+      <tr><td>5</td><td><span class="who cust">Customer</span></td><td>Pool wizard (chobi <code>/uploads</code>, tarpor <code>POST /onboarding/pool</code>), shesh e Submit</td><td>Office alert pay (sign-up submitted). Customer pending thake approval porjonto</td></tr>
+    </tbody>
+  </table></div>
+  <div class="note warn">Email verify na korle office approve korte parbe na (<code>409</code>). Tai verify step skip kora jabe na.</div>
+
+  <h3>3.4 Login</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>System ki kore</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Shobai</td><td><code>POST /auth/login {email, password}</code></td><td>Bhul email ba password: <code>401 Invalid email or password</code> (ek-i message, jate email theke ki ache bojha na jay). REJECTED/SUSPENDED: <code>403</code></td></tr>
+      <tr><td>2</td><td><span class="who auto">Auto</span></td><td>Thik hole <code>lastLoginAt</code> set kore, user + access + refresh dey</td><td>Purono refresh token bodle jay (ek-i session er hash)</td></tr>
+      <tr><td>3</td><td>App</td><td>Token save kore, <code>GET /auth/me</code> diye user ar role ney</td><td>Role dekhe kon screen khulbe thik hoy. Pending customer hole "being reviewed" state dekhay</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3.5 Password bhule gele (3 step)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>System ki kore</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Shobai</td><td>Email dey. <code>POST /auth/forgot-password</code></td><td>Shobsomoy ek-i uttor: "If the email exists, a reset code has been sent". Email ache kina bojha jay na. Code 15 minute</td></tr>
+      <tr><td>2</td><td>Shobai</td><td>Code dey. <code>POST /auth/verify-reset-code {email, code}</code></td><td>Bhul code <code>400 INVALID_CODE</code>, 5 bar por <code>429</code>. Thik hole ekta <b>resetToken</b> dey (15 minute)</td></tr>
+      <tr><td>3</td><td>Shobai</td><td>Notun password dey. <code>POST /auth/reset-password {resetToken, newPassword}</code></td><td>Password bodle, <b>shob session logout</b> (tokenVersion +1). Notun password diye abar login korte hoy</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3.6 Login er por onno auth action</h3>
+  <div class="tw"><table class="kv"><tbody>
+    <tr><td>Password change</td><td><code>POST /auth/change-password {currentPassword, newPassword}</code>. Bhul current password: <code>401 Wrong current password</code>. Safol hole <b>shob session revoke</b>, mane nijeo abar login korte hoy.</td></tr>
+    <tr><td>Profile edit</td><td><code>PATCH /auth/me</code>: naam, phone, bhasha (en, es, de, fr, nl), avatar, notification preference. <b>Technician phone nijei bodlate pare na</b> (403, office ke bolte hoy).</td></tr>
+    <tr><td>Logout</td><td><code>POST /auth/logout</code>. Refresh muche, token version +1. App token muche sign-in e fere.</td></tr>
+    <tr><td>Account delete</td><td><code>POST /auth/me/deletion-request</code>. Sathe sathe delete hoy na. Office alert pay ar email e confirm kore. ADMIN pare na.</td></tr>
+  </tbody></table></div>
+
+  <h3>3.7 Staff ar technician er prothom login</h3>
+  <p>Eder nijer register korar upay nei. Office banay, email e setup token jay. Step gula <a href="#j10">14 number chapter e</a>.</p>
+
+  <h3>3.8 Socket auth</h3>
+  <p>Socket.IO connect e <code>auth: { token: accessToken }</code>. Server <b>prottek packet e token abar check kore</b>. Token expire hoye gele socket kete dey. Tai app refresh er por notun token diye reconnect kore.</p>
+
+  <h3>3.9 Error code gula</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Code</th><th>Mane</th><th>App ki kore</th></tr></thead>
+    <tbody>
+      <tr><td><code>401</code></td><td>Token nei/expire/revoked, ba REJECTED/SUSPENDED</td><td>Refresh try, na hole sign-in e</td></tr>
+      <tr><td><code>403 ACCOUNT_PENDING_REVIEW</code></td><td>Pending customer onno section e</td><td>"Account being reviewed" state, sign out kore na</td></tr>
+      <tr><td><code>403 FORBIDDEN</code></td><td>Role er permission nei</td><td>Backend message dekhay</td></tr>
+      <tr><td><code>409</code></td><td>Conflict (email age ache, visit conflict, status holo na)</td><td>Message dekhay. <code>VISIT_CONFLICT</code> e <code>force</code> diye jor kora jay</td></tr>
+      <tr><td><code>422 / VALIDATION_ERROR</code></td><td>Kon field bhul</td><td>Field er pashe message</td></tr>
+      <tr><td><code>429 TOO_MANY_ATTEMPTS</code></td><td>Code 5 bar bhul</td><td>Notun code chaite hoy</td></tr>
+      <tr><td><code>503</code></td><td>SMTP/OpenAI configure kora nei, ba office user nei</td><td>Message dekhay (chat e AI na thakle auto handoff)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>3.10 Kon app e kon auth screen</h3>
+  <div class="tw"><table>
+    <thead><tr><th>App</th><th>Screen</th></tr></thead>
+    <tbody>
+      <tr><td><b>Website</b></td><td>Login, Register, Signup, Forgot password, Reset password, Onboarding wizard</td></tr>
+      <tr><td><b>Customer app</b></td><td>Splash, Welcome, Sign in, Sign up, OTP verification, pool wizard (location, shape, specifications, photos, equipment notes), Confirmation, All Set; Forgot password (email, OTP, new password)</td></tr>
+      <tr><td><b>Technician app</b></td><td>Splash, Sign in, Forgot password (email, OTP, new password). Sign up nei: office account banay</td></tr>
+      <tr><td><b>Admin dashboard</b></td><td>Sign in, Forgot password, OTP, Update password, Accept invite (<code>/staff/accept-invite</code>, email er token paste kore password dey)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="lifecycle">
+  <div class="kicker">Step by step</div>
+  <h2>4. Customer er puro jibon, ek nojore</h2>
+  <pre class="mermaid">
+flowchart TD
+  A[Register + email code] --> B[Pool wizard, Submit]
+  B --> C{Office review}
+  C -->|Turn down| X[REJECTED, login bondho]
+  C -->|Approve| D[Installation quote toiri, To price]
+  D --> E[Office price dey, Send]
+  E --> F{Customer}
+  F -->|Decline| Y[Declined, reopen kora jay]
+  F -->|Accept| G[Contract toiri, price lock]
+  G --> H[Customer sign kore]
+  H --> I[Invoice: installation + prothom bochhor]
+  I --> J[Payment: card ba office Mark as paid]
+  J --> K[Contract ACTIVE, installation job book]
+  K --> L[Technician assign, installation kore]
+  L --> M[Complete Installation, pool ACTIVE]
+  M --> N[Weekly/fortnightly visit auto toiri]
+  N --> O[Visit report, Office approve, customer dekhe]
+  O --> P[12 mash por renewal contract]
+  </pre>
+  <div class="flow">
+    <span class="s">PENDING_REVIEW</span><span class="a">→</span><span class="s">APPROVED</span><span class="a">→</span><span class="s">QUOTED</span><span class="a">→</span><span class="s">CONTRACTED</span><span class="a">→</span><span class="s end">ACTIVE</span>
+  </div>
+  <p class="small muted">Uporer line ta pool er <code>onboardingStatus</code>. Ota diye customer er screen e "ami ekhon kon step e" dekhano jay.</p>
+  <div class="note info">Account approve mane maintenance chalu noy. Approve hole customer shudhu login, nijer pool dekha ar quote pete pare. Maintenance shuru hoy installation shesh hole.</div>
+</section>
+
+<section id="j1">
+  <div class="kicker">Journey 1</div>
+  <h2>5. Customer onboarding</h2>
+  <p>Register ar email verify <a href="#auth">auth chapter e</a> ache. Ekhane tarpor ki hoy.</p>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who cust">Customer</span></td><td>(Optional) Login chhara "Get a free quote" form. <code>POST /public/leads</code></td><td>Lead office e jay. Account lage na</td></tr>
+      <tr><td>2</td><td><span class="who cust">Customer</span></td><td>Register + email verify (auth 3.3)</td><td>Pending obosthay login</td></tr>
+      <tr><td>3</td><td><span class="who cust">Customer</span></td><td>Pool wizard: address, pool type, size, pani, shape, 4 ta porjonto chobi, equipment note. Chobi age <code>POST /uploads</code></td><td>Progress save hoy, pore <code>GET /onboarding</code> e ferot pawa jay</td></tr>
+      <tr><td>4</td><td><span class="who cust">Customer</span></td><td>Review kore Submit. <code>POST /onboarding/pool {…, submit:true}</code></td><td>Sign-up office er <b>Sign-ups</b> list e ashe</td></tr>
+      <tr><td>5</td><td><span class="who auto">Auto</span></td><td>Office alert pathay</td><td>Socket <code>office:alert</code>, sidebar badge barhe</td></tr>
+      <tr><td>6</td><td><span class="who bo">Office</span></td><td>Sign-up khole: waiting din, <b>kon field missing</b> dekhe. Dorkar hole pool data nijei thik kore. <code>GET /signups/:id</code>, <code>PATCH /pools/:id</code></td><td>Customer er likha tothyo office edit korte pare</td></tr>
+      <tr><td>7</td><td><span class="who bo">Office</span></td><td><b>Approve account</b> ba <b>Turn down</b> (karon shoho). <code>POST /signups/:id/review {approve, reason}</code></td><td>Approve e email verified lage, nahole <code>409</code></td></tr>
+      <tr><td>8</td><td><span class="who auto">Auto</span></td><td><b>Approve:</b> account APPROVED hoy ar <b>INSTALLATION quote</b> "Quotes to price" e ashe. <b>Turn down:</b> REJECTED, token 401</td><td>Customer notification pay</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="j2">
+  <div class="kicker">Journey 2</div>
+  <h2>6. Installation, approve theke active maintenance porjonto</h2>
+  <pre class="mermaid">
+sequenceDiagram
+  actor C as Customer
+  actor BO as Office
+  participant API as Backend
+  actor T as Technician
+  participant S as Stripe
+  API->>BO: INSTALLATION quote in To price
+  BO->>API: PATCH /quotes/:id/price (plan, start, send)
+  API->>C: notification quote sent
+  C->>API: POST /quotes/:id/respond accept
+  API->>API: create contract (price locked)
+  C->>API: POST /contracts/:id/sign
+  API->>C: invoice issued
+  alt card
+    C->>API: POST /invoices/:id/payment-intent
+    C->>S: pay with clientSecret
+    S->>API: POST /webhooks/stripe
+  else offline
+    BO->>API: POST /invoices/:id/manual-payment
+  end
+  API->>API: contract ACTIVE, installation job booked
+  API->>T: auto-assign or office assigns
+  T->>API: report + complete-installation
+  API->>API: visits generated until contract end
+  </pre>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who bo">Office</span></td><td>(Optional) Contract er start date set kore. <code>PATCH /contracts/:id {startsAt}</code></td><td>12 mash er term ei date theke. Na dile payment er din</td></tr>
+      <tr><td>2</td><td><span class="who bo">Office</span></td><td>Quote price dey: plan, line, VAT, validity (7/14/30/60 din), start date, preferred time, message. <b>Send to customer</b>. <code>PATCH /quotes/:id/price {…, send}</code></td><td>Quote <b>SENT</b>. Customer notification pay. "Save for later" dile pathay na</td></tr>
+      <tr><td>3</td><td><span class="who cust">Customer</span></td><td>Quote dekhe: line, chobi, technician note. <b>Accept</b> ba <b>Decline</b> (5 ti karon theke ekta + note). <code>POST /quotes/:id/respond</code></td><td>Decline holeo validity thakte <b>Reopen</b> kora jay (<code>/reopen</code>). Validity shesh hole quote expire</td></tr>
+      <tr><td>4</td><td><span class="who auto">Auto</span></td><td>Accept e <b>contract</b> banay</td><td>Price <b>lock</b> hoy, plan snapshot, visit/year save. Contract status <code>AWAITING_SIGNATURE</code></td></tr>
+      <tr><td>5</td><td><span class="who cust">Customer</span></td><td>Contract porhe, naam (ar optional title) likhe, "I agree" tick diye sign kore. <code>POST /contracts/:id/sign</code></td><td>Sign chhara invoice hoy na. Sign mane sommotir record (naam, title, time, IP), legal e-signature noy</td></tr>
+      <tr><td>6</td><td><span class="who auto">Auto</span></td><td>Invoice banay: installation + prothom bochhor ek payment</td><td>Customer notification (app + email). Contract <code>SIGNED</code></td></tr>
+      <tr><td>7</td><td><span class="who cust">Customer</span> / <span class="who bo">Office</span></td><td>Card payment ba office "Mark as paid" (<a href="#j8">12 chapter</a>)</td><td>Invoice <code>PAID</code></td></tr>
+      <tr><td>8</td><td><span class="who auto">Auto</span></td><td>Payment hole contract <b>ACTIVE</b></td><td><b>12 mash er term ekhoni fix</b> (office er start date, na hole payment er din). <b>Installation job</b> quote er start date e book hoy</td></tr>
+      <tr><td>9</td><td><span class="who auto">Auto</span> / <span class="who bo">Office</span></td><td>Technician assign: worker nijei (prottek minute), ba office Schedule board theke</td><td>Technician er Schedule e ashe</td></tr>
+      <tr><td>10</td><td><span class="who tech">Technician</span></td><td>Visit flow chalay, report submit kore, tarpor <b>Complete Installation</b></td><td>Visit <code>SUBMITTED</code>. Office approve kore</td></tr>
+      <tr><td>11</td><td><span class="who auto">Auto</span></td><td>Installation complete e pool <b>ACTIVE</b></td><td>Maintenance schedule banay (customer er preferred din, na hole installation er weekday), <b>ek-i technician</b>. Contract end porjonto visit generate (prottek ghonta, 35 din age porjonto)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Office hate o schedule banate pare: <code>POST /schedules {poolId, frequency, weekDay, startTime, technicianId, replace}</code>. Frequency shudhu WEEKLY ba FORTNIGHTLY.</p>
+</section>
+
+<section id="j3">
+  <div class="kicker">Journey 3</div>
+  <h2>7. Maintenance visit, ekta visit er pura jibon</h2>
+  <div class="flow">
+    <span class="s">SCHEDULED</span><span class="a">→</span><span class="s">ASSIGNED</span><span class="a">→</span><span class="s">EN_ROUTE</span><span class="a">→</span><span class="s">IN_PROGRESS</span><span class="a">→</span><span class="s">SUBMITTED</span><span class="a">→</span><span class="s end">COMPLETED</span>
+    <span class="s bad">CANCELLED / MISSED</span>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who auto">Auto</span></td><td>Prottek ghonta weekly/fortnightly visit 35 din age porjonto banay</td><td>Visit <code>SCHEDULED</code>, technician chhara</td></tr>
+      <tr><td>2</td><td><span class="who auto">Auto</span> / <span class="who bo">Office</span></td><td>Assign: auto (prottek minute), "Auto-assign all", ba office nije. Time bodle <code>PATCH /visits/:id/reschedule</code> (409 <code>VISIT_CONFLICT</code> e <code>force</code>). Cancel kore karon dey, <b>Undo</b> (<code>/restore</code>) kora jay</td><td>Technician check: active, working day, shift er bhitore, leave nei, overlap nei, daily capacity. Tarpor kom kaj, tarpor kache. Zone bidhi nei. Na pele "Not yet assigned" list e thake. Visit <code>ASSIGNED</code></td></tr>
+      <tr><td>3</td><td><span class="who tech">Technician</span></td><td>Schedule/Home theke visit kholon, Service details dekhe. <code>GET /visits/:id</code></td><td>Customer, address, Navigate, Call, pool spec, last visit reading, equipment, office note</td></tr>
+      <tr><td>4</td><td><span class="who tech">Technician</span></td><td><b>Start Service</b>. <code>PATCH /visits/:id/status {EN_ROUTE}</code></td><td><b>Customer notification: "technician on the way"</b>. Admin Schedule e En route</td></tr>
+      <tr><td>5</td><td><span class="who tech">Technician</span></td><td><b>Confirm Arrival</b> (step 0). <code>PATCH …/status {IN_PROGRESS}</code></td><td>Eta na hole draft ar equipment write chole na. Timer <code>startedAt</code> theke</td></tr>
+      <tr><td>6</td><td><span class="who tech">Technician</span></td><td>Pool data verify (prothom visit e), price-related bhul hole correction. <code>POST /pools/:poolId/corrections</code></td><td>Correction office review er jonno wait kore (<a href="#j10">niche</a>)</td></tr>
+      <tr><td>7</td><td><span class="who tech">Technician</span></td><td>Flow er step: before photo, water reading, work done, after photo, notes. Proti Continue e <code>PUT /visits/:id/report/draft</code></td><td>Draft save. App bondho hoye abar khulle draft theke ferot ashe</td></tr>
+      <tr><td>8</td><td><span class="who tech">Technician</span></td><td><b>Complete Service</b>. <code>POST /visits/:id/report</code></td><td>Visit <code>SUBMITTED</code>. Report <code>TO_CHECK</code>. Min 1 before + 1 after photo lage</td></tr>
+      <tr><td>9</td><td><span class="who auto">Auto</span></td><td>Flag boshay</td><td>Range er baire reading, 2 tar kom photo, 30 minute er kom visit, ager visit er hubahu reading, beshi chemical. Beshi chemical e <b>pending charge</b>. Office alert</td></tr>
+      <tr><td>10</td><td><span class="who bo">Office</span></td><td>Visit reports &rsaquo; To check: readings table, flag, chobi dekhe. <code>GET /visit-reports?status=TO_CHECK</code></td><td>Table e: ajker, thik ki hobe, gotobar, poriborton, ager 6 ta</td></tr>
+      <tr><td>11a</td><td><span class="who bo">Office</span></td><td><b>Approve</b>. <code>POST /visit-reports/:id/review {approve:true}</code></td><td>Visit <code>COMPLETED</code>. Report customer er History te jay, customer notification. Extra visit hole free allowance gone hoy</td></tr>
+      <tr><td>11b</td><td><span class="who bo">Office</span></td><td><b>Send back</b> (ki thik korte hobe bhabe). <code>{approve:false, reason, issues[]}</code></td><td>Visit <code>IN_PROGRESS</code> e fere, report <code>SENT_BACK</code>. Technician thik kore abar submit kore</td></tr>
+      <tr><td>12</td><td><span class="who cust">Customer</span></td><td>History te approved report dekhe. <code>GET /visit-reports</code>, <code>GET /pools/:id/water</code></td><td>Shudhu APPROVED report customer dekhe</td></tr>
+      <tr><td>13</td><td><span class="who bo">Office</span></td><td>Pending charge approve ba waive. <code>POST /pending-charges/:id/review</code></td><td>Approve e invoice auto issue. Waive e kono charge nei</td></tr>
+    </tbody>
+  </table></div>
+  <h4>Pool correction (technician ba customer er bhul sodhorano)</h4>
+  <p>Pool type, shape, size, volume, pani, surface ba address bodlate hole <b>office verify na kora porjonto save hoy na</b>. Access note, equipment note, chobi, preferred din e sorasori save hoy. Office approve korar somoy chaile <code>priceAdjustment</code> dite pare: customer ekta adjustment quote pay, accept korle invoice hoy. Sign kora contract record bodlay na.</p>
+</section>
+
+<section id="j4">
+  <div class="kicker">Journey 4</div>
+  <h2>8. Customer service request</h2>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who cust">Customer</span></td><td>Request banay: pool, category, urgency, description (<b>lage</b>), 4 ta porjonto chobi. <code>POST /service-requests</code></td><td><code>SR-</code> number pay. Category theke kind: EQUIPMENT, WATER_QUALITY, CLEANING, EMERGENCY, INSPECTION</td></tr>
+      <tr><td>2</td><td><span class="who auto">Auto</span></td><td>Kind EMERGENCY ba urgency URGENT hole ekta <b>incident (<code>EM-</code>)</b> o khole</td><td>Office alert, lal emergency banner</td></tr>
+      <tr><td>3</td><td><span class="who cust">Customer</span></td><td>My requests e status dekhe: Submitted, Scheduled, In progress, Completed. <code>GET /service-requests?tab=</code></td><td>Cancel kora jay (<code>/cancel</code>), shudhu NEW ba ASSIGNED obosthay</td></tr>
+      <tr><td>4</td><td><span class="who bo">Office</span></td><td>Requests &rsaquo; New theke <b>Assign</b>, time dey. Technician na dile auto. <code>POST /service-requests/:id/assign</code></td><td>Ekta <b>EXTRA job</b> banay (leak e EMERGENCY). Customer notification pay</td></tr>
+      <tr><td>5</td><td><span class="who bo">Office</span></td><td>(Optional) Cancel assignment. <code>/unassign</code></td><td>Request abar New e</td></tr>
+      <tr><td>6</td><td><span class="who tech">Technician</span> / <span class="who bo">Office</span></td><td>Technician visit kore report dey (journey 3), office approve kore</td><td>—</td></tr>
+      <tr><td>7</td><td><span class="who auto">Auto</span></td><td>Request <b>DONE</b> hoy visit summary soho</td><td>Contract year er <b>1 ta free extra visit</b> use hoy. Ager-i used hole <b>pending charge</b> banay, office verify kore invoice kore</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="j5">
+  <div class="kicker">Journey 5</div>
+  <h2>9. Repair: 50% age, 50% pore</h2>
+  <pre class="mermaid">
+sequenceDiagram
+  actor T as Technician
+  actor BO as Office
+  actor C as Customer
+  participant API as Backend
+  T->>API: POST /quotes (REPAIR, 2+ photos)
+  API->>BO: alert quote to price
+  BO->>API: PATCH /quotes/:id/price send
+  C->>API: respond accept
+  C->>API: repair-sign
+  API->>C: 50% deposit invoice
+  C->>API: pay or office marks paid
+  API->>API: REPAIR job booked
+  T->>API: submit report
+  BO->>API: approve report
+  API->>C: 50% balance invoice automatic
+  </pre>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who tech">Technician</span></td><td>Request a Quote: type, pool, equipment, part, quantity, labour hours, urgency, <b>kom pokkhe 2 ta chobi</b>, note. <code>POST /quotes</code></td><td>Part list ar labour rate theke line pre-fill hoy. Office alert</td></tr>
+      <tr><td>2</td><td><span class="who bo">Office</span></td><td>Price diye pathay. <code>PATCH /quotes/:id/price</code></td><td>Quote SENT</td></tr>
+      <tr><td>3</td><td><span class="who cust">Customer</span></td><td>Accept kore, tarpor <b>sign kore</b> (shob repair e bodhyotamulok). <code>POST /quotes/:id/repair-sign {agree, signerName}</code></td><td>Sign chhara agaye na</td></tr>
+      <tr><td>4</td><td><span class="who auto">Auto</span></td><td>50% <b>deposit invoice</b> banay</td><td>Customer ke notification jay</td></tr>
+      <tr><td>5</td><td><span class="who cust">Customer</span> / <span class="who bo">Office</span></td><td>Deposit pay</td><td>Paid hole <b>REPAIR job</b> quote er start date e book hoy, age je technician quote tulechhilo take offer kora hoy</td></tr>
+      <tr><td>6</td><td><span class="who tech">Technician</span> → <span class="who bo">Office</span></td><td>Visit kore, report submit, office approve</td><td>—</td></tr>
+      <tr><td>7</td><td><span class="who auto">Auto</span></td><td>Report approve hole baki <b>50% balance invoice</b> nijei hoy</td><td>Office hate o korte pare: <code>/quotes/:id/repair-balance</code></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="j6">
+  <div class="kicker">Journey 6</div>
+  <h2>10. Emergency ba incident</h2>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1a</td><td><span class="who tech">Technician</span></td><td>Report Incident: pool, severity (Caution ba Critical), type, description (<b>lage</b>), chobi. <code>POST /incidents</code></td><td>Caution <b>HIGH</b> hishebe, Critical <b>CRITICAL</b> hishebe save hoy. <code>EM-</code> number</td></tr>
+      <tr><td>1b</td><td><span class="who cust">Customer</span></td><td>Urgent service request pathay (journey 4)</td><td>Customer sorasori incident banate pare na, request theke auto hoy</td></tr>
+      <tr><td>2</td><td><span class="who auto">Auto</span></td><td>Office alert</td><td>Lal banner ar sidebar badge, socket <code>office:alert</code></td></tr>
+      <tr><td>3</td><td><span class="who bo">Office</span></td><td>Emergency page: Emergencies, Open, Being handled, Sorted. Detail dekhe</td><td>—</td></tr>
+      <tr><td>4</td><td><span class="who bo">Office</span></td><td><b>Send technician</b>. <code>POST /incidents/:id/dispatch</code></td><td>EMERGENCY job banay ar assign kore. Incident "Being handled"</td></tr>
+      <tr><td>5</td><td><span class="who tech">Technician</span></td><td>Visit kore, report dey</td><td>—</td></tr>
+      <tr><td>6</td><td><span class="who bo">Office</span></td><td><b>Mark as sorted</b> note shoho. <code>PATCH /incidents/:id {status:"RESOLVED"}</code></td><td>Banner theke soro jay</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="j7">
+  <div class="kicker">Journey 7</div>
+  <h2>11. Contract renewal ar expiry</h2>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who auto">Auto</span></td><td>End er <b>30 din age</b> office ke "prepare renewal" ar customer ke notice pathay</td><td>—</td></tr>
+      <tr><td>2</td><td><span class="who bo">Office</span></td><td>Contracts &rsaquo; "Ending soon" (default 60 din) e dekhe</td><td>—</td></tr>
+      <tr><td>3</td><td><span class="who bo">Office</span></td><td><b>Renewal contract hate banay</b> (V1 e automatic noy). <code>POST /contracts/renewals</code></td><td>Notun contract <code>AWAITING_SIGNATURE</code></td></tr>
+      <tr><td>4</td><td><span class="who cust">Customer</span></td><td>Sign kore. <code>POST /contracts/:id/sign</code></td><td>Notun invoice hoy, customer pay kore</td></tr>
+      <tr><td>5</td><td><span class="who auto">Auto</span></td><td>Notun contract year e <b>free extra visit abar 1 ta</b></td><td>—</td></tr>
+      <tr><td>6</td><td><span class="who auto">Auto</span></td><td>End date par hole contract <b>expire</b></td><td>Onno contract na thakle maintenance ar schedule bondho</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="j8">
+  <div class="kicker">Journey 8</div>
+  <h2>12. Invoice ar payment</h2>
+  <div class="flow">
+    <span class="s">DRAFT</span><span class="a">→</span><span class="s">ISSUED (WAITING / OVERDUE)</span><span class="a">→</span><span class="s end">PAID</span>
+    <span class="s bad">VOID</span>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who auto">Auto</span> / <span class="who bo">Office</span></td><td>Invoice auto hoy (contract sign, repair, pending charge, EXTRA/OTHER quote accept). Ba office hate: <code>GET /invoices/next-number</code>, <code>POST /invoices</code>, <code>POST /invoices/:id/issue</code></td><td>Draft hole <b>Send draft</b> korle ISSUED</td></tr>
+      <tr><td>2</td><td><span class="who auto">Auto</span></td><td>Customer ke app ar email e notification pathay</td><td>—</td></tr>
+      <tr><td>3</td><td><span class="who cust">Customer</span></td><td>Billing/Payments e dekhe (Outstanding, Paid), PDF. <code>GET /invoices?tab=</code></td><td>API <code>displayStatus</code> (WAITING, OVERDUE, PAID, VOID) ar <code>daysLate</code> dey</td></tr>
+      <tr><td>4a</td><td><span class="who cust">Customer</span></td><td><b>Card:</b> <code>POST /invoices/:id/payment-intent</code> theke <code>clientSecret</code> niye Stripe SDK diye pay</td><td>Website e kora jay. <b>Customer app e ekhon Pay hidden</b></td></tr>
+      <tr><td>4b</td><td><span class="who pay">Stripe</span> → <span class="who auto">Auto</span></td><td>Webhook <code>POST /webhooks/stripe</code> payment confirm kore</td><td>Invoice PAID hoy. <b>Frontend er success redirect payment confirm kore na</b>, invoice abar fetch korte hoy. Webhook secret ekhono khali, tai card confirm hoy na</td></tr>
+      <tr><td>4c</td><td><span class="who bo">Office</span></td><td><b>Offline:</b> Mark as paid (bank transfer, cash). <code>POST /invoices/:id/manual-payment</code></td><td>Invoice PAID, payment history e event</td></tr>
+      <tr><td>5</td><td><span class="who auto">Auto</span></td><td>Paid installation invoice contract ACTIVE kore. Paid deposit repair book kore</td><td>—</td></tr>
+      <tr><td>6</td><td><span class="who bo">Office</span></td><td>Reminder pathay ba void kore. <code>/remind</code>, <code>/void</code></td><td>Void er karon likhte pare</td></tr>
+      <tr><td>7</td><td><span class="who auto">Auto</span></td><td>Due date par hole OVERDUE</td><td>Customer ke ekbar notification + email, invoice e OVERDUE event, office e summary</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="j9">
+  <div class="kicker">Journey 9</div>
+  <h2>13. Support chat: AI theke manusher kache</h2>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><span class="who cust">Customer</span></td><td>AI chat shuru. <code>POST /conversations {kind:"AI_SUPPORT"}</code></td><td>Shudhu customer pare. Backend AI thread dedup kore na, tai app purono khola ta khuje use kore</td></tr>
+      <tr><td>2</td><td><span class="who cust">Customer</span></td><td>Proshno kore. <code>POST /conversations/:id/ai-reply {text}</code></td><td>Message ar AI uttor duto-i save hoy. OpenAI key na thakle <code>503</code></td></tr>
+      <tr><td>3</td><td><span class="who cust">Customer</span></td><td><b>Talk to a human</b>. <code>POST /conversations/:id/handoff</code></td><td>Ekjon approved office user chat e jog hoy, SYSTEM message, notification. Office user na thakle 503</td></tr>
+      <tr><td>4</td><td><span class="who bo">Office</span></td><td>Messages &rsaquo; Customer chats e dekhe (handoff banner), reply kore. <code>POST /conversations/:id/messages</code>, <code>/read</code></td><td>Live <code>message:new</code> socket e</td></tr>
+    </tbody>
+  </table></div>
+  <p>Onno chat: <b>Support team</b> (<code>kind: CUSTOMER_SUPPORT</code>, age theke khola thread reuse), <b>Technician</b> (<code>participants:[technicianId]</code>, shudhu ei customer er pool e visit ache emon technician), ar office er technician/group chat (admin Messages theke shuru, technician nijer theke notun chat shuru korte pare na). Message e <code>text</code> lage (1 theke 8000), chobi shoho pathale text o dite hoy.</p>
+</section>
+
+<section id="j10">
+  <div class="kicker">Journey 10</div>
+  <h2>14. Staff ar technician invite</h2>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Ki hoy / next</th></tr></thead>
+    <tbody>
+      <tr><td>S1</td><td><span class="who bo">ADMIN</span> / <span class="who bo">MANAGER</span></td><td>Office user invite: email, naam, role. <code>POST /staff/invite</code></td><td>ADMIN BACK_OFFICE ba MANAGER invite kore, MANAGER shudhu BACK_OFFICE. <b>SMTP lage</b>, nahole 503</td></tr>
+      <tr><td>S2</td><td><span class="who auto">Auto</span></td><td>Email e <b>48 ghontar</b> invite token pathay</td><td>Email e link noy, shudhu token. Admin e <code>/staff/accept-invite</code> page ache, token oikhane paste korte hoy. Email e real link ashar jonno backend dev ke bola ache</td></tr>
+      <tr><td>S3</td><td>Notun staff</td><td>Invite accept kore password dey (<b>kom pokkhe 12 char</b>). <code>POST /staff/accept-invite {token, password}</code> (public)</td><td>Account ready</td></tr>
+      <tr><td>S4</td><td>Notun staff</td><td>Admin dashboard e login</td><td>—</td></tr>
+      <tr><td>S5</td><td><span class="who bo">ADMIN</span></td><td>Pore naam, phone, role edit ba suspend. <code>PATCH /staff/:id</code></td><td>ADMIN account ei endpoint diye bodlano jay na</td></tr>
+      <tr><td>T1</td><td><span class="who bo">Office</span></td><td>New technician: naam, email, shift, working days, capacity, area, base location. <code>POST /technicians</code></td><td>Employee code <code>PT-…</code> auto. Status shuru theke APPROVED</td></tr>
+      <tr><td>T2</td><td><span class="who auto">Auto</span></td><td>Email e <b>setup code, 7 din valid</b></td><td>Email fail hole response e <code>setupToken</code> ekbar dey, office ke diye pathate hoy</td></tr>
+      <tr><td>T3</td><td><span class="who tech">Technician</span></td><td>App e code diye password set kore. <code>POST /auth/reset-password {resetToken, newPassword}</code> (kom pokkhe 10 char)</td><td>Ekhon technician app er forgot-password flow ei 6-digit code chay, ar 64 char token na. Eta backend dev er sathe alochonar jonno hold (Q-51)</td></tr>
+      <tr><td>T4</td><td><span class="who tech">Technician</span></td><td>Login</td><td>Phone office manage kore</td></tr>
+    </tbody>
+  </table></div>
+  <h4>Technician er leave</h4>
+  <p>Office "Mark as not available" dile age dekhay kon kon visit prabhabito, tarpor reassign ba unassigned rakhar option. "Mark as available" e abar kaj pay. "Remove from team" e team theke soro jay.</p>
+</section>
+
+<section id="pm">
+  <div class="kicker">Process manual</div>
+  <h2>Ke ki kore, na korle ki hoy, bhul hole kivabe sambhalay</h2>
+  <p class="lead">Ei part ta backend code (read-only) theke ber kora. Proti step e: ke korbe, system tarpor ki kore, ar manush <b>approve na korle, sign na korle, pay na korle, bhul korle, duibar chaple, deri korle</b> ki hoy. Shesh e <b>dead end</b> list: kothay system atke jay ar ke hate thik korbe.</p>
+
+  <h3>Kar kon dayitto (ek nojore)</h3>
+  <div class="tw"><table>
+    <thead><tr><th></th><th>Ke</th><th>Ei kaj gula shudhu e kore</th></tr></thead>
+    <tbody>
+      <tr><td></td><td><span class="who cust">Customer</span></td><td>Register ar email verify, pool wizard submit, quote accept/decline, contract sign, repair sign, invoice pay (card), service request, cancel nijer request, chat</td></tr>
+      <tr><td></td><td><span class="who bo">Office</span></td><td>Sign-up approve/turn down, quote price ar send, offline payment confirm, report approve/send back, pool correction approve, pending charge approve/waive, incident sorted, renewal contract toiri, technician assign (jodi auto na kore), technician leave/remove</td></tr>
+      <tr><td></td><td><span class="who tech">Technician</span></td><td>Visit start (EN_ROUTE, IN_PROGRESS), pool data correction, report submit, installation complete, repair quote request, incident report</td></tr>
+      <tr><td></td><td><span class="who auto">Auto</span></td><td>Installation quote, contract, invoice, installation job, maintenance visit toiri, technician auto-assign, flag, expiry, reminder, balance invoice</td></tr>
+    </tbody>
+  </table></div>
+  <div class="note warn"><b>Mul sotyo:</b> beshirbhag jaygay system manusher decision er jonno <b>opekkha kore, tar kono timer ba escalation nei</b>. Keu na korle kaj ta ekhane thame thake, keu jane na (alert nei). Tai office ke nijer dashboard badge ar list niyomito dekhte hobe.</div>
+
+  <h3>Auto-assign ar worker chalu ache kina</h3>
+  <p>Code er default <code>AUTO_ASSIGN_CRON_ENABLED</code> ar <code>AUTO_VISIT_GENERATION_ENABLED</code> <b>false</b>. <code>.env.example</code> e true. Ei duto off thakle technician auto-assign ar maintenance visit toiri <b>kono-i hobe na</b>. Deploy er somoy eta prothom check korun. <code>AUTO_HOUSEKEEPING_ENABLED</code> default true (quote/contract expiry, reminder).</p>
+
+  <details open id="a1"><summary>A1. Sign-up review <span class="tag">customer submit, office approve ba turn down</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who cust">Customer</span></td><td>Pool wizard bhore <code>POST /onboarding/pool {submit:true}</code></td><td>Pool <code>PENDING_VERIFICATION</code>, office e <code>SIGNUP_SUBMITTED</code> alert. Customer ke kono notification nei</td><td>Missing field thakleo submit hoy (advisory). Dui bar chaple office dui bar alert pay. Prothom save e <code>poolId</code> na pathale (double click) duto pool toiri hoy</td></tr>
+        <tr><td>2</td><td><span class="who bo">Office</span></td><td>Sign-ups khole waiting din, missing field dekhe, dorkar hole pool data nije thik kore</td><td>—</td><td>Keu na dekhle sign-up WAITING e thake. Timer nei</td></tr>
+        <tr><td>3a</td><td><span class="who bo">Office</span></td><td><b>Approve</b>. <code>POST /signups/:id/review {approve:true}</code></td><td>Signup <code>APPROVED</code>, account <code>APPROVED</code>, pool <code>VERIFIED</code>. Prottek pool er jonno <b>INSTALLATION quote</b> (<code>TO_PRICE</code>) toiri. Customer ke notification + email "Account approved"</td><td>Email verify na thakle <code>409 Customer email must be verified before approval</code>. Dui bar chaple <code>409 Already reviewed</code>. <b>Pool ekta-o na thakleo approve hoy, kintu quote toiri hoy na</b>, kono warning nei. Majhpothe kichu fail hole account APPROVED thake ar abar chaple "Already reviewed", tokhon office hate <code>POST /quotes {kind:INSTALLATION}</code> banate hoy</td></tr>
+        <tr><td>3b</td><td><span class="who bo">Office</span></td><td><b>Turn down</b> (karon dey)</td><td>Signup <code>TURNED_DOWN</code>, account <code>REJECTED</code>, pool DRAFT e fere. Customer e email (SMTP thakle)</td><td><b>Permanent.</b> Login <code>403 Account not available</code>, purono token 401. Same email e abar register hoy na (<code>409</code>). Office o abar approve korte pare na. Shudhu database e hate thik korte hoy</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small muted">Approved customer jodi notun pool jog kore (<code>POST /pools</code>), oi pool ar <b>review hoy na, auto quote o hoy na</b>. Office ke hate quote banate hoy.</p>
+  </div></details>
+
+  <details id="a2"><summary>A2. Installation quote <span class="tag">price, send, accept, decline, expiry</span></summary><div class="body">
+    <p>Quote status: <code>TO_PRICE</code> → <code>DRAFT</code> → <code>SENT</code> → <code>ACCEPTED</code> / <code>DECLINED</code> / <code>EXPIRED</code> / <code>CANCELLED</code>. Customer <code>TO_PRICE</code> ar <code>DRAFT</code> dekhe na.</p>
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who bo">Office</span></td><td><b>Price</b>: line (kom pokkhe 1), VAT (default 21), validity (default 14 din), start date, preferred time, plan, message. <code>PATCH /quotes/:id/price</code></td><td>Quote <code>DRAFT</code>, total hisab hoy, <code>revision +1</code></td><td>Sent/finalized quote e <code>409 Quote already sent or finalized</code>. Inactive plan <code>422</code>. <b>Plan na dileo hoy</b>, kintu tokhon pore maintenance schedule auto hobe na (office alert "Maintenance schedule setup required"). TO_PRICE ba DRAFT kokhono expire hoy na</td></tr>
+        <tr><td>2</td><td><span class="who bo">Office</span></td><td><b>Send</b> (ba price e <code>send:true</code>)</td><td>Quote <code>SENT</code>. Pool <code>APPROVED → QUOTED</code>. Customer ke notification + email</td><td>Price ba expiry na thakle <code>409 Quote must be priced and have expiry</code>. Validity past hole <code>409 Quote expired</code>. Dui bar chaple oi <code>409</code></td></tr>
+        <tr><td>3</td><td><span class="who cust">Customer</span></td><td><b>Accept</b>. <code>POST /quotes/:id/respond {accept:true}</code></td><td>Quote <code>ACCEPTED</code> (IP, snapshot save). <b>Contract</b> toiri (<code>AWAITING_SIGNATURE</code>, price <b>lock</b>). Office e alert. Dui bar chaple idempotent (same contract, notun notification nei)</td><td>SENT na hole <code>409 Quote not open for response</code>. Validity shesh hole quote EXPIRED hoye <code>409 Quote expired</code>. Customer ke accept er por kono notification/email nei</td></tr>
+        <tr><td>4</td><td><span class="who cust">Customer</span></td><td><b>Decline</b> (5 ti karon theke ekta + note)</td><td>Quote <code>DECLINED</code>, office e alert (karon shoho). Pool QUOTED e thake</td><td>Decline er por accept kora jay na. <b>Reopen</b> korte hobe</td></tr>
+        <tr><td>5</td><td><span class="who cust">Customer</span> / <span class="who bo">Office</span></td><td><b>Reopen</b>. <code>POST /quotes/:id/reopen</code></td><td>DECLINED → SENT, kono notification nei</td><td>Validity shesh hole <code>409 Quote expired</code>. <b>EXPIRED quote customer reopen korte pare na</b>, office ke revise korte hobe</td></tr>
+        <tr><td>6</td><td>Keu na korle</td><td>Customer kichu na kore</td><td>Quote <code>SENT</code> e thake, validity por <b>EXPIRED</b> (hourly job, ek ghonta porjonto deri hote pare). Customer ke "Quote expired" notification. Office alert nei</td><td>Quote er kono auto reminder nei. Office hate <b>Send a reminder</b> chapte pare (throttle nei, bar bar chaple bar bar notification+email)</td></tr>
+        <tr><td>7</td><td><span class="who bo">Office</span></td><td><b>Change and resend</b>: <code>POST /quotes/:id/revise</code>, abar price, abar send</td><td>SENT/DECLINED/EXPIRED → <code>DRAFT</code>, customer ke "Your quote is being updated"</td><td>Revise kore price na korle purono validity diye send hole <code>Quote expired</code>. <b>ACCEPTED quote kokhono revise ba cancel kora jay na</b></td></tr>
+        <tr><td>8</td><td><span class="who bo">Office</span></td><td><b>Cancel</b>. <code>POST /quotes/:id/cancel</code></td><td>TO_PRICE/DRAFT/SENT → <code>CANCELLED</code> (terminal). SENT chhilo hole customer "Quote withdrawn"</td><td>Pool QUOTED/APPROVED e thake, auto notun quote hoy na. Notun quote hate banate hoy. Duplicate quote atkay na</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a3"><summary>A3. Contract sign <span class="tag">customer sign, na korle</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who cust">Customer</span></td><td>Contract pore naam (ar optional title) likhe "I agree" diye <b>sign</b>. <code>POST /contracts/:id/sign</code></td><td>Contract <code>SIGNED</code>. Naam, time, IP save (sommotir record, legal e-signature noy). <b>Invoice auto</b> <code>ISSUED</code> (installation + prothom bochhor, due 14 din). Customer "Contract invoice available" (in-app, email nei). Office alert</td><td><code>agree</code> na dile ba naam khali: <code>422</code>. Office sign korte pare na (<code>403 Customer signer required</code>). Dui bar chaple invoice dui bar hoy na, kintu notification dui bar jay</td></tr>
+        <tr><td>2</td><td>Keu na korle</td><td>Customer sign kore na</td><td>Contract <b><code>AWAITING_SIGNATURE</code> e chirokal</b></td><td>Reminder, expiry, cancel kichu nei. Office shudhu sidebar badge e dekhe. Oi pool e notun contract banano jay na (<code>409</code>). <b>Dead end</b></td></tr>
+        <tr><td>3</td><td><span class="who bo">Office</span></td><td>Office hate contract banate pare: <code>POST /contracts</code> (plan, value, dates)</td><td>Customer "Contract ready to sign" (in-app)</td><td>Pool e age theke AWAITING_SIGNATURE ba SIGNED contract thakle <code>409</code>. Quote chhara contract hole payment er por installation job auto hoy na</td></tr>
+        <tr><td>4</td><td><span class="who bo">Office</span></td><td>Start date set ba move. <code>PATCH /contracts/:id {startsAt}</code></td><td>Term oi date theke 12 mash. Sudhu <code>startsAt</code> dile <code>endsAt</code> auto +1 bochhor hoye jay</td><td>Installation complete er por bodlano jay na (<code>409</code>, renewal banate hoy). EXPIRED/CANCELLED e <code>409 Contract is closed</code>. Customer ke notification jay na</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note bad"><b>Contract cancel ba bhul price thik korar kono endpoint nei.</b> Contract status <code>CANCELLED</code> thake kintu kono code ei status set kore na. Price lock ba plan ekbar accept er por bodlano jay na. Bhul hole database e hate thik korte hoy.</div>
+  </div></details>
+
+  <details id="a4"><summary>A4. Invoice ar payment <span class="tag">card, offline, na dile, void</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who cust">Customer</span></td><td><b>Card</b>: <code>POST /invoices/:id/payment-intent</code> theke <code>clientSecret</code>, Stripe diye pay</td><td>Stripe intent toiri, <code>Payment</code> row <code>PENDING</code></td><td>ISSUED na hole <code>409 Invoice not payable</code>. 50 cent er kom <code>422</code>. Stripe key nei <code>503 Stripe not configured</code></td></tr>
+        <tr><td>2</td><td><span class="who pay">Stripe</span></td><td>Webhook <code>POST /api/v1/webhooks/stripe</code></td><td><code>payment_intent.succeeded</code> e invoice <code>PAID</code> (transaction e), customer "Payment confirmed". Failed e <code>Payment=FAILED</code>, invoice ISSUED e thake, customer abar try korte pare</td><td><b>Webhook secret ekhono khali</b> (<code>503</code>), tai card payment confirm hoy na. Amount/currency na mille <code>409</code>: taka kete jay kintu invoice ISSUED e thake, office alert nei, manually milate hoy. Refund/dispute handle hoy na</td></tr>
+        <tr><td>3</td><td><span class="who bo">Office</span></td><td><b>Mark as paid</b> (bank transfer/cash). <code>POST /invoices/:id/manual-payment</code></td><td>Invoice <code>PAID</code> (puro total). Payment history e event. Installation hole sathe sathe activation</td><td><b>Amount, method, reference, date dewar jaygai nei</b>, partial payment o nei. DRAFT/VOID e <code>409</code>. Customer ke "Payment confirmed" jay na (shudhu installation e "booked" notification)</td></tr>
+        <tr><td>4</td><td><span class="who bo">Office</span></td><td><b>Send reminder</b>. <code>/remind</code></td><td>Notification + email, event <code>REMINDER_SENT</code></td><td>Throttle nei, bar bar chaple bar bar jay</td></tr>
+        <tr><td>5</td><td><span class="who auto">Auto</span></td><td>Due date par hole (ghonta job)</td><td>Ekbar customer ke notification+email "Overdue", invoice e <code>OVERDUE</code> event, office ke ekta summary</td><td><b>Ek-i ta notice.</b> Repeat nei, late fee nei, auto void nei, contract e kono effect nei</td></tr>
+        <tr><td>6</td><td>Keu na dile</td><td>Customer pay kore na</td><td>Invoice ISSUED (screen e OVERDUE), contract <code>SIGNED</code>, pool <code>QUOTED</code>, installation job <b>hoy na</b></td><td>Escalation nei. Office reminder dite pare, mark paid korte pare</td></tr>
+        <tr><td>7</td><td><span class="who bo">Office</span></td><td><b>Void</b>. <code>/void</code></td><td>Invoice <code>VOID</code></td><td>Payment thakle <code>409</code>. Customer ke jani na. Stripe intent cancel hoy na. <b>Contract invoice void korle contract atke jay</b>: system oi VOID invoice tai ferot dey, notun invoice banano jay na, installation job hoy na. Database e hate thik korte hoy. Tai contract invoice void korben na</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a5"><summary>A5. Contract activation ar installation job <span class="tag">payment er por</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki hoy</th><th>Na hole / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who auto">Auto</span></td><td>Installation invoice paid hole contract <code>SIGNED → ACTIVE</code>. <b>Term:</b> office er set kora <code>startsAt</code>, na hole payment er din; <code>endsAt</code> = +12 mash. Pool er <code>maintenanceActive</code> ekhono false</td><td>Contract SIGNED/ACTIVE na hole chupchap <code>activated:false</code> (kono error/alert nei)</td></tr>
+        <tr><td>2</td><td><span class="who auto">Auto</span></td><td><b>INSTALLATION job</b> toiri (<code>SCHEDULED</code>, 240 minute) quote er <code>proposedStartAt</code> e. Office "Installation paid, job created". Customer "Your installation has been booked"</td><td><code>proposedStartAt</code> na thakle, ba somoy ager hole, ba quote na thakle: <b>job hoy na</b>. Office alert "scheduling required". Office hate <code>POST /visits {type:INSTALLATION}</code> banay. Activation majhpothe fail kore retry hole job ar alert <b>chirokal skip</b> hoy (silent)</td></tr>
+        <tr><td>3</td><td><span class="who auto">Auto</span> / <span class="who bo">Office</span></td><td>Technician assign (worker prottek minute, <b>shudhu 7 din er bhitore</b> er job)</td><td>Keu na pele job manual queue e. <b>Kono alert nei</b>. Schedule board e "Not yet assigned" e dekha jay</td></tr>
+        <tr><td>4</td><td><span class="who tech">Technician</span></td><td>Visit flow, report submit, tarpor <b>Complete Installation</b>. Office report approve kore</td><td>Report submit na korle <code>409 Submitted report required</code>. Installation er technician chhara onno keu: <code>403</code>. Dui bar chaple safe (<code>alreadyCompleted</code>)</td></tr>
+        <tr><td>5</td><td><span class="who auto">Auto</span></td><td>Pool <code>ACTIVE</code>. <b>Maintenance schedule</b> toiri, tarpor <b>puro contract er visit ekbare</b> generate (~52 ta weekly). Customer "Maintenance active"</td><td>Plan na thakle ba plan CUSTOM hole schedule hoy na, office alert <code>MANUAL_SETUP_REQUIRED</code>, office <code>POST /schedules</code> kore. Generate fail hole alert <code>MANUAL_RETRY_REQUIRED</code>, office <code>POST /schedules/:id/generate</code> kore</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a6"><summary>A6. Maintenance schedule ar visit toiri <span class="tag">weekday, frequency, 35 din</span></summary><div class="body">
+    <ul>
+      <li><b>Frequency:</b> shudhu WEEKLY ba FORTNIGHTLY (CUSTOM hole error). <b>Weekday:</b> customer er preferred din, na hole installation er weekday (Sat/Sun hole Monday). <b>Somoy:</b> preferred, na hole 09:00. Visit 60 minute. Prothom visit installation er <b>porer din</b> theke.</li>
+      <li><b>Technician:</b> pool er primary technician, na hole je installation korechhe. Visit toiri hole schedule er technician ke <code>PRIMARY</code> assign try kore, fail hole worker load/distance diye onno kauke dey. Tai "ek-i technician" <b>best effort</b>, guarantee noy.</li>
+      <li><b>Hourly worker</b> 35 din age porjonto gap fill kore. Idempotent (same slot e duibar toiri hoy na).</li>
+      <li><b>Contract er visit sonkha</b> (<code>visitsIncluded</code>) kono jaygay enforce hoy na.</li>
+    </ul>
+    <div class="tw"><table>
+      <thead><tr><th>Ghotona</th><th>Ki hoy</th></tr></thead>
+      <tbody>
+        <tr><td>Customer preferred din Sunday ba technician er working day (default Mon-Fri) er baire</td><td>Kono validation nei. Prottek visit assign fail kore, <b>manual queue e shob visit atke thake, chupchap, protibar</b></td></tr>
+        <tr><td>Customer pore preferred din bodlay (<code>PATCH /pools/:id</code>)</td><td><b>Existing schedule e kono effect nei.</b> Office ke <code>POST /schedules {replace:true}</code> korte hobe</td></tr>
+        <tr><td>Office schedule replace kore (<code>replace:true</code>)</td><td>Purono schedule er bhobishyot SCHEDULED/ASSIGNED visit gula <b>nirbaak CANCELLED</b> (customer/technician ke notification nei). Notun schedule shuru. Cancelled visit gula Undo korle purono pattern ferot ashe, notun er pashe</td></tr>
+        <tr><td>Customer holiday e, schedule pause korte chai</td><td>Pause endpoint nei. Prottek visit alada cancel korte hobe (cancel kora slot abar toiri hoy na, tai kaj kore)</td></tr>
+        <tr><td>Schedule fail hoy (generation)</td><td>Worker retry kore (5 minute por). <b>Office alert nei</b> (shudhu activation er somoy ache)</td></tr>
+        <tr><td>Worker/server ek ghonta bondho thake</td><td>Ager somoyer visit pore ar toiri hoy na (ager somoy create kore na)</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a7"><summary>A7. Technician assign <span class="tag">auto, manual, queue</span></summary><div class="body">
+    <h4>Hard check (shob assign e, ei order e)</h4>
+    <ol>
+      <li>User technician hote hobe ar <code>APPROVED</code>. Nahole "Approved technician required".</li>
+      <li>Shift: working day, shift er bhitore, <code>unavailable</code> false, <code>active</code> true, leave nei. Nahole "Technician unavailable or outside shift".</li>
+      <li>Oi din onno visit er sathe time overlap nei. Nahole "Technician has an overlapping visit".</li>
+      <li>Oi din visit sonkha daily capacity er kom (default 8, range 1 theke 30). Nahole "Technician daily capacity reached".</li>
+    </ol>
+    <p class="small muted">Dekha hoy na: skill, zone, jatayat somoy, public holiday. Prottek failure <code>409</code>.</p>
+    <div class="tw"><table>
+      <thead><tr><th>Kon path</th><th>Ke</th><th>Ki hoy</th><th>Na hole / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>Worker auto-assign</td><td><span class="who auto">Auto</span> prottek 60s</td><td>Shudhu <code>SCHEDULED</code>, technician nei, <b>agami 7 din</b>, batch 50. Ranking: ager din e kom kaj, tarpor kache. Top 3 try. Visit <code>ASSIGNED</code></td><td>Keu na pele manual queue (<code>autoAssignReason</code>: "No available technician with capacity"). 7 din er baire visit try hoy na. <b>Ager date er visit kokhono assign hoy na</b>. <b>Technician ke kono notification jay na</b>, customer ke o na</td></tr>
+        <tr><td>Auto-assign all</td><td><span class="who bo">Office</span></td><td><code>POST /visits/auto-assign</code> (visitIds ba date). Result e assigned ar manualQueue</td><td>Notification nei, shudhu response e</td></tr>
+        <tr><td>Manual assign</td><td><span class="who bo">Office</span></td><td><code>POST /visits/:id/assign</code>. Technician "JOB_ASSIGNED", purono technician "JOB_UNASSIGNED"</td><td><b>Force nei</b>: capacity ba shift laanghon korle <code>409</code>, override korte hole technician er profile bodlate hoy. COMPLETED/CANCELLED e <code>409</code>. EN_ROUTE ba tar por e <code>409 Only scheduled or assigned visits may be assigned</code>. Customer ke notification nei</td></tr>
+        <tr><td>Suggestion</td><td><span class="who bo">Office</span></td><td><code>GET /visits/technician-suggestions</code>. Ranking auto-assign er theke alada (age distance, tarpor load)</td><td>Leave, off, non-working day shob "Off or outside shift" dekhay</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a8"><summary>A8. Visit time bodlano, cancel, undo, missed <span class="tag">office er tool</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>Action</th><th>Ke</th><th>Ki hoy</th><th>Na hole / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td><b>Change time</b> <code>PATCH /visits/:id/reschedule</code></td><td><span class="who bo">Office</span></td><td>Shudhu SCHEDULED/ASSIGNED. Customer ar technician "Visit rescheduled" (somoy UTC te dekhay). Technician er check hoy</td><td>Conflict hole <code>409 VISIT_CONFLICT</code>, <code>force:true</code> diye jor kora jay (double-booking hote pare). <b>Technician chhara visit e kono check nei, ager date o nei</b>. <b>Generated visit bodle next generation e purono slot e duplicate visit toiri hote pare</b> (office ke cancel korte hobe)</td></tr>
+        <tr><td><b>Cancel visit</b> <code>PATCH …/status {CANCELLED, reasonCode, reason}</code></td><td><span class="who bo">Office</span> shudhu</td><td>SCHEDULED, ASSIGNED, EN_ROUTE, IN_PROGRESS theke. Customer o technician "Visit cancelled". Request thakle request NEW e fere</td><td>Technician cancel korte pare na (<code>403 Office cancellation required</code>). SUBMITTED visit age report send back kore tarpor cancel. Cancel kora generated slot abar toiri hoy na</td></tr>
+        <tr><td><b>Undo</b> <code>POST /visits/:id/restore</code></td><td><span class="who bo">Office</span></td><td>ASSIGNED (technician thakle) ba SCHEDULED. Customer o technician "Visit restored"</td><td>Somoy gele <code>409</code>. <b>Capacity/leave/active check nei</b>. IN_PROGRESS theke cancel kora visit ASSIGNED hoye fere kintu <code>startedAt</code> thake</td></tr>
+        <tr><td><b>Mark MISSED</b></td><td><span class="who tech">Technician</span> ba <span class="who bo">Office</span></td><td>Shudhu ASSIGNED/EN_ROUTE theke, <b>manual</b>. Office alert "Visit missed"</td><td><b>Auto MISSED nei.</b> Customer/technician ke notification nei. MISSED terminal: undo, assign, reschedule shob <code>409</code>. Slot regenerate hoy na. Notun job hate banate hoy</td></tr>
+        <tr><td>Keu kichu na korle</td><td>—</td><td>Somoy gele o SCHEDULED/ASSIGNED/IN_PROGRESS visit ager obosthay e thake</td><td>Kono expiry, escalation, dashboard list nei. Office ke <code>GET /visits?status=SCHEDULED,ASSIGNED&amp;to=date</code> diye khujte hobe</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a9"><summary>A9. Technician er leave, unavailable, remove <span class="tag">visit er ki hoy</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>Action</th><th>Ke</th><th>Ki hoy</th><th>Sabdhan</th></tr></thead>
+      <tbody>
+        <tr><td><b>Impact preview</b> <code>GET /technicians/:id/availability-impact</code></td><td><span class="who bo">Office</span></td><td>Kon visit prabhabito (SCHEDULED/ASSIGNED)</td><td>—</td></tr>
+        <tr><td><b>Mark not available</b> <code>POST /technicians/:id/unavailability {from, to, kind, action}</code></td><td><span class="who bo">Office</span></td><td>Leave save, tarpor oi range er visit gula <code>SCHEDULED</code> + technician nei kore. Default <code>REASSIGN</code> e auto-assign. Office alert "Visits need a technician". Technician "AVAILABILITY"</td><td><b><code>LEAVE_UNASSIGNED</code> asholei unassigned thake na</b>: worker on thakle 7 din er bhitorer visit 60 second e onno kauke dey. Customer ke technician bodoler kotha jay na. Notun technician "JOB_ASSIGNED" pay na</td></tr>
+        <tr><td><b>Mark available</b> <code>DELETE …/unavailability</code></td><td><span class="who bo">Office</span></td><td>Shob current ar future leave muche</td><td>Ager release kora visit gula ferot ashe na</td></tr>
+        <tr><td><b>Profile edit</b> (<code>PATCH /technicians/:id</code>: shift, capacity, working days, leaves)</td><td><span class="who bo">Office</span></td><td>Save hoy</td><td><b>Already assigned visit gula re-check hoy na</b>, bondho/chhuti technician er kache thake. Leave er safe path: unavailability endpoint. Shudhu <code>active:false</code> visit release kore</td></tr>
+        <tr><td><b>Remove from team</b> <code>POST /technicians/:id/remove</code></td><td><span class="who bo">Office</span></td><td>Account <code>SUSPENDED</code>, session bondho. Schedule ar pool theke primary technician muche jay. Open visit release (reassign na hole queue e)</td><td><b>EN_ROUTE, IN_PROGRESS, SENT_BACK kaj ei technician er kache theke jay.</b> Restore korar API nei, notun email diye notun account lage. Primary technician set na thakle protibar alada technician pete pare</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a10"><summary>A10. Visit flow ar report review <span class="tag">technician submit, office approve ba send back</span></summary><div class="body">
+    <h4>Visit er status order</h4>
+    <div class="flow"><span class="s">SCHEDULED</span><span class="a">→</span><span class="s">ASSIGNED</span><span class="a">→</span><span class="s">EN_ROUTE</span><span class="a">→</span><span class="s">IN_PROGRESS</span><span class="a">→</span><span class="s">SUBMITTED</span><span class="a">→</span><span class="s end">COMPLETED</span></div>
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who tech">Technician</span></td><td><b>Start Service</b>: <code>PATCH /visits/:id/status {EN_ROUTE}</code>, ASSIGNED theke</td><td><code>EN_ROUTE</code>. Customer "Your technician is on the way" (in-app, ETA nei)</td><td>SCHEDULED (technician nei) theke <code>409 Invalid visit transition</code>. EN_ROUTE skip kore sorasori IN_PROGRESS jaoya jay, tokhon customer notification pay na. <b>Tarikh/somoy check nei</b>, mash por er visit o shuru kora jay</td></tr>
+        <tr><td>2</td><td><span class="who tech">Technician</span></td><td><b>Confirm Arrival</b>: <code>{IN_PROGRESS}</code></td><td><code>IN_PROGRESS</code>, <code>startedAt</code>. Request thakle ASSIGNED → IN_PROGRESS</td><td>Onno visit er ba onno technician er: <code>403 Not your visit</code>. Draft ar equipment write er jonno eta lagbe</td></tr>
+        <tr><td>3</td><td><span class="who tech">Technician</span></td><td>Pool data bhul hole <code>POST /pools/:poolId/corrections</code></td><td>Review field (type, shape, size, volume, pani, surface, address) <b>office review er jonno wait</b>, pool bodlay na, office alert. Access/location/equipment note <b>sathe sathe</b> save</td><td>Kono change na hole <code>422 No changes</code>. Pending correction report atkay na</td></tr>
+        <tr><td>4</td><td><span class="who tech">Technician</span></td><td>Equipment add/replace (live)</td><td>Sathe sathe save, review nei</td><td>Nijer IN_PROGRESS visit chhara <code>403 Active visit required</code></td></tr>
+        <tr><td>5</td><td><span class="who tech">Technician</span></td><td>Proti step e draft: <code>PUT /visits/:id/report/draft</code></td><td>Draft save, flag/charge hisab hoy na</td><td>Visit IN_PROGRESS na hole <code>409 Visit must be in progress</code>. Submit hoye gele <code>409 Report already submitted</code></td></tr>
+        <tr><td>6</td><td><span class="who tech">Technician</span></td><td><b>Complete Service</b>: <code>POST /visits/:id/report</code></td><td>Report <code>TO_CHECK</code>, visit <code>SUBMITTED</code>. Chemical allowance hisab, pending charge, flag. Office (30 jon porjonto) "Report awaiting review"</td><td>Before ba after photo ekta o na thakle <code>422</code> (kom pokkhe 1 ta lage). Beshi chemical e reason na thakle <code>422 Reason required for excess chemicals</code> (puro submit rollback). <b>Reading, checklist, note optional</b>, missing reading er flag nei. Dui bar chaple <code>409</code></td></tr>
+        <tr><td>7</td><td><span class="who bo">Office</span></td><td><b>Approve</b>: <code>POST /visit-reports/:id/review {approve:true}</code></td><td>Report <code>APPROVED</code>, visit <code>COMPLETED</code>, request <code>DONE</code>. Customer "Service report is ready", customer ekhon dekhe. Tarpor free extra visit gona, repair balance invoice</td><td><b>Flag thakleo approve hoy</b>. Dui bar chaple <code>409 Report not awaiting approval</code>. Post-approval step fail korle approval thake ar office alert <code>AUTOMATION_FAILED</code>. Approve er por report edit ba revert kora jay na</td></tr>
+        <tr><td>8</td><td><span class="who bo">Office</span></td><td><b>Send back</b>: <code>{approve:false, reason, issues[]}</code> (NOT_ENOUGH_PHOTOS, READINGS_WRONG, WORK_NOT_FINISHED, VISIT_TOO_SHORT, OTHER)</td><td>Report <code>SENT_BACK</code>, <b>visit abar <code>IN_PROGRESS</code></b>. Technician "Report needs correction". Customer kichu jane na</td><td>Reason optional. Technician kichu na korle visit ar report <b>chirokal</b> oi obosthay (reminder nei). Technician remove hoye gele keu jane na, office nije draft+submit ba cancel kore. Resubmit e flag abar hisab hoy, <b>purono pending charge update hoy na</b></td></tr>
+        <tr><td>9</td><td><span class="who bo">Office</span></td><td>Office theke report banano: <code>POST /visit-reports</code></td><td>Same, kintu technician nei, history <code>OFFICE_CREATED</code></td><td>Same person create ar approve korte pare (segregation nei). Visit age IN_PROGRESS korte hobe</td></tr>
+      </tbody>
+    </table></div>
+    <h4>Automatic flag (office list e dekhay, approve atkay na)</h4>
+    <div class="tw"><table>
+      <thead><tr><th>Flag</th><th>Kokhon</th><th>Setting</th></tr></thead>
+      <tbody>
+        <tr><td><code>PH_LOW</code>, <code>CHLORINE_HIGH</code> ityadi</td><td>Reading range er baire (HIGH severity) ba good band er baire (MEDIUM). Default: pH good 7.2 theke 7.6; chlorine good 1 theke 2; alkalinity good 80 theke 120; temperature good 22 theke 28</td><td>Settings › Water ranges</td></tr>
+        <tr><td><code>FEW_PHOTOS</code></td><td>Before ba after 2 tar kom</td><td><code>reportFlagPolicy.minPhotosEach</code></td></tr>
+        <tr><td><code>SHORT_VISIT</code></td><td>Installation chhara, 30 minute er kom. Resubmit e duration shuru theke dhora hoy tai ar trigger hoy na</td><td><code>shortVisitMinutes</code></td></tr>
+        <tr><td><code>IDENTICAL_READINGS</code></td><td>Ager APPROVED/TO_CHECK report er sathe hubahu reading (kom pokkhe 2 ta)</td><td><code>flagIdenticalReadings</code></td></tr>
+        <tr><td><code>CHEMICAL_EXCESS</code></td><td>Kono chemical allowance er beshi</td><td>Chemical allowance policy</td></tr>
+      </tbody>
+    </table></div>
+    <div class="note warn">Photo URL kono http(s) URL ba <code>/uploads/...</code> hote pare, PDF o chole. File ache kina, technician er kina check hoy na. Report submit er por <b>office report edit korte pare na</b>, shudhu approve ba send back.</div>
+  </div></details>
+
+  <details id="a11"><summary>A11. Extra visit, chemical charge, pending charge <span class="tag">taka kokhon ar kivabe</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki hoy</th><th>Na hole / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who auto">Auto</span></td><td><b>Free extra visit:</b> report approve hole, visit <code>type</code> default shudhu <code>EXTRA</code> hole. Contract year (contract start theke 365.25 din) onujayi prothom ta free (<code>freeVisitsUsed++</code>), customer ke kichu bola hoy na. Allowance sesh hole <code>PendingCharge</code> (<code>EXTRA_VISIT</code>, <code>PENDING_REVIEW</code>, <b>amount nei</b>), office alert</td><td>EMERGENCY, REPAIR, INSPECTION visit default e ei hisab e ashe na (chupchap kono charge o nei). Admin policy te type jog korte pare. Contract nei hole office alert <code>EXTRA_VISIT_UNCOVERED</code> ar kichu charge hoy na. Cancelled/missed visit allowance khay na</td></tr>
+        <tr><td>2</td><td><span class="who tech">Technician</span></td><td><b>Beshi chemical:</b> allowance = catalog usual amount × max(1, pool m3 / 50) × 1.5 (formula client er confirm kora noy). Beshi hole reason lage, pending charge (<code>CHEMICAL_EXCESS</code>, amount = beshi poriman × catalog price)</td><td>Catalog e nam ba unit na mille allowance nei, tai kokhono charge hoy na. Resubmit e purono charge update hoy na (office ke waive korte hoy)</td></tr>
+        <tr><td>3</td><td><span class="who bo">Office</span></td><td><b>Approve</b> (<code>/pending-charges/:id/review {approve:true, amount?}</code>)</td><td>Invoice sathe sathe issue (<code>EXTRA</code>, 14 din due, VAT 21% upore), customer notification + email, charge <code>INVOICED</code></td><td>Extra visit charge e amount nei, tai <b>office ke proti bar amount likhte hoy</b>, nahole <code>422 Amount required</code> (charge pending thake). <code>chargeExcessToCustomer=false</code> hole approve e invoice hoy na, alada <code>/invoice</code> call lage</td></tr>
+        <tr><td>4</td><td><span class="who bo">Office</span></td><td><b>Waive</b></td><td>Charge <code>WAIVED</code>, customer ke kichu jay na</td><td>Waive abar khola jay na</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a12"><summary>A12. Service request ar emergency <span class="tag">customer theke technician porjonto</span></summary><div class="body">
+    <p>Customer status: <code>NEW</code> = Submitted, <code>ASSIGNED</code> = Scheduled, <code>IN_PROGRESS</code>, <code>DONE</code> = Completed, <code>CANCELLED</code>.</p>
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who cust">Customer</span></td><td>Request: pool, kind, urgency, description (1 theke 8000, <b>lage</b>), 10 ta porjonto attachment. <code>POST /service-requests</code></td><td>Number <code>SR-</code>. Office "Request unassigned" ba emergency hole "EMERGENCY". <b>Customer ke kono notification nei</b></td><td>Pool er owner/contact na hole <code>403</code>. Pool e contract na thakleo hoy. Contact (non-owner) request kore kintu list/cancel korte pare na</td></tr>
+        <tr><td>2</td><td><span class="who auto">Auto</span></td><td><b>Incident (<code>EM-</code>)</b> khole jodi kind <code>EMERGENCY</code> ba urgency <code>URGENT</code>/<code>EMERGENCY</code>. Severity: urgency EMERGENCY hole CRITICAL, nahole HIGH</td><td>Incident <code>OPEN</code>. Office alert, lal banner</td><td>Urgency <code>HIGH</code> e incident hoy na. Keu dekhe na hole kono timer/escalation nei</td></tr>
+        <tr><td>3</td><td><span class="who bo">Office</span></td><td><b>Assign</b> (time + optional technician). <code>POST /service-requests/:id/assign</code></td><td>EXTRA ba EMERGENCY visit toiri, ASSIGNED. Request <code>ASSIGNED</code>. Customer "Service appointment scheduled", technician "JOB_ASSIGNED"</td><td>Capacity/shift 409 hole visit delete hoy, request NEW e thake, retry kora jay. <b>Force nei</b>. Technician na dile auto-assign: keu na pele <code>{queued:true}</code>, <b>request NEW e thake</b>, customer ke kichu bola hoy na</td></tr>
+        <tr><td>4</td><td><span class="who auto">Auto</span></td><td>Worker pore queue er visit assign kore</td><td>Visit ASSIGNED hoy</td><td><b>Request NEW e theke jay, DONE o hoy na</b> (status ASSIGNED/IN_PROGRESS dhore match kore). Solution: <code>POST /visits/:id/assign</code> diye assign korun</td></tr>
+        <tr><td>5</td><td><span class="who bo">Office</span></td><td><b>Cancel assignment</b>. <code>/unassign</code></td><td>Visit CANCELLED, request NEW. Technician "JOB_UNASSIGNED"</td><td>Technician shuru korle <code>409</code>. Customer ke kichu jay na. <b>Incident reset hoy na</b></td></tr>
+        <tr><td>6</td><td><span class="who cust">Customer</span></td><td><b>Cancel</b> (owner). <code>POST /service-requests/:id/cancel</code></td><td>Request <code>CANCELLED</code>, visit CANCELLED, sob incident <code>RESOLVED</code>. Office "REQUEST_CANCELLED"</td><td>Shudhu NEW/ASSIGNED ar visit SCHEDULED/ASSIGNED hole. Nahole <code>409 Request can no longer be cancelled</code> ba <code>409 The technician is already on the way</code>. <b>Technician ke notification nei</b></td></tr>
+        <tr><td>7</td><td><span class="who bo">Office</span></td><td>Incident: Acknowledge, progress, <b>Mark as sorted</b>. <code>PATCH /incidents/:id</code></td><td>OPEN → ACKNOWLEDGED → ASSIGNED → IN_PROGRESS → <code>RESOLVED</code></td><td><b>Incident kokhono auto resolve hoy na</b>, report approve holeo na. Office ke nije sorted korte hoy</td></tr>
+        <tr><td>8</td><td><span class="who bo">Office</span></td><td><b>Send technician</b>. <code>POST /incidents/:id/dispatch {technicianId}</code></td><td>EMERGENCY visit, ASSIGNED. Technician "EMERGENCY_JOB". Customer "A technician is on the way" (somoy porer hole o)</td><td><b>Force/auto fallback nei</b>: chhuti ba capacity full technician pathano jay na. Dui bar chaple duto visit toiri hoy, <code>incident.visitId</code> overwrite hoy</td></tr>
+        <tr><td>9</td><td><span class="who tech">Technician</span></td><td>Nijer theke incident: <code>POST /incidents</code> (pool, CAUTION/CRITICAL, type, description <b>lage</b>)</td><td>Incident OPEN. Office "Emergency at pool", severity CAUTION=HIGH, CRITICAL=CRITICAL. Customer ke notification nei kintu list e dekhe</td><td>Pool e kono visit na thakle <code>403 Technician not assigned</code>. visitId onno pool er hole chupchap link hoy na</td></tr>
+        <tr><td>10</td><td>Visit MISSED</td><td>Linked visit MISSED hole</td><td>—</td><td><b>Request ASSIGNED e atke jay</b>: unassign, cancel (office/customer) shob <code>409</code>. Replacement visit request er sathe link kora jay na. Database fix</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a13"><summary>A13. Repair <span class="tag">quote, sign, 50% deposit, job, 50% balance</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who tech">Technician</span></td><td><b>Request a Quote</b>: pool, category, part, quantity, labour hours (max 200), urgency, <b>kom pokkhe 2 ta photo</b>. <code>POST /quotes</code></td><td>Quote <code>TO_PRICE</code>. Line gula catalog part ar labour rate (€40/ghonta) theke auto. Office "Quote to price". <code>customerNote</code> customer dekhe, <code>officeNote</code> dekhe na</td><td>2 tar kom photo: <code>422</code>. Pool e kokhono visit na thakle <code>403</code>. <code>visitId</code> thakle sei pool er ar nijer visit hote hobe. Duplicate atkay na. <b>Technician ke price/accept/decline/expiry kichui bola hoy na</b>, quote edit/cancel o korte pare na</td></tr>
+        <tr><td>2</td><td><span class="who bo">Office</span></td><td>Price ar send (A2 er moto)</td><td>SENT</td><td>—</td></tr>
+        <tr><td>3</td><td><span class="who cust">Customer</span></td><td><b>Accept</b></td><td>Quote <code>ACCEPTED</code>, <code>repairBillingStatus=AWAITING_SIGNATURE</code></td><td>Decline hole technician kichu jane na. Reopen/revise A2 er moto</td></tr>
+        <tr><td>4</td><td><span class="who cust">Customer</span></td><td><b>Sign</b> (boddhotamulok). <code>POST /quotes/:id/repair-sign {agree:true, signerName}</code></td><td><b>50% deposit invoice</b> (<code>REPAIR_DEPOSIT</code>, ISSUED, 14 din). Customer "Repair invoice" (in-app)</td><td><b>Sign na korle chirokal AWAITING_SIGNATURE</b>. Reminder, expiry, alert nei, office cancel korte pare na (ACCEPTED quote), signature chhara invoice o issue korte pare na. Customer jekono somoy sign korte pare</td></tr>
+        <tr><td>5</td><td><span class="who cust">Customer</span> / <span class="who bo">Office</span></td><td>Deposit pay (card ba Mark as paid)</td><td>Invoice PAID, <b>REPAIR job</b> quote er <code>proposedStartAt</code> e book. Quote toiri korechhe je technician take age offer, fail hole worker onno kauke dey</td><td>Deposit na dile job hoy na. Deposit invoice void korle notun deposit issue kora jay na (A4 er moto trap). <code>proposedStartAt</code> na thakle ba ager hole job hoy na, office alert <code>REPAIR_TO_SCHEDULE</code>. <code>preferredStartTime</code> repair e use hoy na. Technician ar customer ke booking er notification nei</td></tr>
+        <tr><td>6</td><td><span class="who tech">Technician</span></td><td>Repair visit kore report submit</td><td>Report TO_CHECK</td><td>—</td></tr>
+        <tr><td>7</td><td><span class="who bo">Office</span></td><td>Report approve</td><td><b>50% balance invoice auto</b> (<code>REPAIR_BALANCE</code>). Quote <code>COMPLETE</code></td><td>Deposit tokhono unpaid hole office alert <code>REPAIR_BALANCE_BLOCKED</code>, kichu hoy na. <b>Pore deposit pay holeo balance auto hoy na</b>: office <code>POST /quotes/:id/repair-balance {repairVisitId}</code> chape</td></tr>
+        <tr><td>8</td><td>EXTRA/OTHER quote</td><td>Customer accept korle full amount er <code>EXTRA</code> invoice (signature, deposit nei)</td><td>Invoice ISSUED</td><td><b>Kono job ba visit toiri hoy na.</b> Payment er por kichu hoy na, office ke nije schedule korte hoy</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a14"><summary>A14. Pool correction <span class="tag">kon bodol office approve chay</span></summary><div class="body">
+    <ul>
+      <li><b>Review lage:</b> pool type, shape, volume, length, width, depth, maxDepth, pani, surface, address (city, postal code sathe).</li>
+      <li><b>Sathe sathe save:</b> access instructions, location note, equipment note, naam, chobi, preferred din/somoy.</li>
+    </ul>
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki hoy</th><th>Na hole / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who tech">Technician</span> ba <span class="who cust">Customer</span></td><td>Review field bodlale <code>PoolCorrection REVIEW_REQUIRED</code>, <b>pool bodlay na</b>. Office alert. Customer pool e <code>pendingCorrections</code> dekhe. Pool <code>DRAFT</code>/<code>PENDING_VERIFICATION</code> thakle customer sorasori edit kore (review nei)</td><td>Technician sorasori pool PATCH korte pare na (<code>403</code>, correction path use korte hoy)</td></tr>
+        <tr><td>2</td><td><span class="who bo">Office</span></td><td><b>Approve</b>: <code>POST /pool-corrections/:id/review {approve:true}</code>. Pool update, jar bodle ashe tar notification</td><td>Review hoye gele <code>409 Correction not awaiting review</code>. Purono (<code>oldValue</code>) abar milay dekhe na</td></tr>
+        <tr><td>3</td><td><span class="who bo">Office</span></td><td><b>Approve + priceAdjustment</b> (amount, description, validity)</td><td>Customer ke <b>SENT</b> quote "Price adjustment" (<code>kind=OTHER</code>), accept korle EXTRA invoice. Sign kora contract bodlay na</td><td>Customer decline korle pool data bodle thake, ferot jay na. <b>Policy te adjustment off thakle pool age save hoye jay, tarpor <code>409</code> dey</b>, correction REVIEW_REQUIRED e theke jay</td></tr>
+        <tr><td>4</td><td><span class="who bo">Office</span></td><td><b>Reject</b></td><td>Pool unchanged. Requester ke karon soho notification</td><td><code>priceAdjustment</code> reject e dile <code>422</code></td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a15"><summary>A15. Renewal ar expiry <span class="tag">12 mash por ki hoy</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki hoy</th><th>Na hole / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who auto">Auto</span></td><td>End er <b>30 din age</b> (ekbar): customer ke ar office ke <code>RENEWAL_DUE</code></td><td>Housekeeping bondho thakle reminder nei. Office reminder e shudhu tokhon jay jodi renewal ager theke na thake</td></tr>
+        <tr><td>2</td><td><span class="who bo">Office</span></td><td><code>POST /contracts/renewals {previousContractId, total, planId?, visitsIncluded?}</code>. Contract <code>RENEWAL</code>, <code>AWAITING_SIGNATURE</code>, start/end nei. Customer "Renewal ready to sign"</td><td>ACTIVE/EXPIRED contract chhara <code>409</code>. <b>Customer sign na korle oi renewal chirokal thake ar notun renewal ba contract banano jay na</b> (<code>409 A renewal already exists</code>). Cancel endpoint nei</td></tr>
+        <tr><td>3</td><td><span class="who cust">Customer</span></td><td>Sign, invoice (<code>RENEWAL</code>), pay</td><td>Term shuru: office er start, na hole max(payment din, ager contract er maintenanceEndAt). 12 mash. Notun schedule ar visit. Free extra visit abar 1 ta. Customer "Renewal active"</td></tr>
+        <tr><td>4</td><td><span class="who auto">Auto</span></td><td>Renewal pay hole <b>onno shob active schedule shathe shathe bondho</b> (purono term baki thakleo)</td><td>Boro age pay korle (35 dine r beshi age) purono schedule er shesh er dike visit generate hoy na ar notun term pore shuru hoy, majhe visit er gap hote pare</td></tr>
+        <tr><td>5</td><td><span class="who auto">Auto</span></td><td>End date par, <b>kono grace nei</b>, contract <code>EXPIRED</code>. Onno ACTIVE contract na thakle pool <code>maintenanceActive=false</code> ar schedule bondho. Customer "Maintenance contract ended", office alert</td><td>Past er open visit gula (SCHEDULED/ASSIGNED/IN_PROGRESS) bondho hoy na. Maintenance visit hate o banano jay na (<code>409 Maintenance inactive</code>). Lapse er majhe extra visit charge hoy na (<code>EXTRA_VISIT_UNCOVERED</code>)</td></tr>
+        <tr><td>6</td><td>Keu renew na korle</td><td>Expiry er por ar kichu hoy na</td><td>Reminder, billing, follow-up nei. Customer login korte ar request/quote niye kaj korte pare</td></tr>
+        <tr><td>7</td><td>Renewal expiry er por pay</td><td>Term payment er din theke, majhe visit nei</td><td>Gap er jonno automatic kichu nei</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small muted">Contract terminate/cancel er kono endpoint nei. Customer suspend korle o scheduled visit ar technician dispatch chole (schedule customer status dekhe na).</p>
+  </div></details>
+
+  <details id="a16"><summary>A16. Chat <span class="tag">AI, handoff, support, technician</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Ke</th><th>Ki kore</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><span class="who cust">Customer</span></td><td>Chat kholo. <code>POST /conversations {kind}</code></td><td><code>AI_SUPPORT</code>: <b>prottek bar notun thread</b> (customer app purono khola ta khuje use kore). <code>CUSTOMER_SUPPORT</code>: khola ta thakle sei ta, nahole customer + prothom APPROVED office user. <code>DIRECT</code>: duijon, age theke thakle sei ta</td><td>AI thread shudhu customer er (<code>403 AI customer chat only</code>). Customer shudhu office ba je technician er sathe tar visit chhilo take message korte pare (<code>403 You can message the office or the technician assigned to your pool</code>). Technician technician DM, customer customer DM nei. GROUP shudhu office. Office user na thakle support thread e shudhu customer thake</td></tr>
+        <tr><td>2</td><td><span class="who cust">Customer</span></td><td>AI ke prosno: <code>POST /conversations/:id/ai-reply {text ≤3000}</code></td><td>User message ar AI uttor duto-i save, response <code>{userMessage, reply}</code>. Context: customer er nijer visit, invoice, contract, pool</td><td>AI thread na/human hole <code>409 AI chat not active</code>. Key nei: <code>503 AI provider not configured</code>. OpenAI error hole user message save thake kintu <code>500</code>, retry korle duplicate. AI reply te socket event ba notification nei</td></tr>
+        <tr><td>3</td><td><span class="who cust">Customer</span></td><td><b>Talk to a human</b>. <code>/handoff</code></td><td>Prothom APPROVED BACK_OFFICE/MANAGER/ADMIN user (load balance nei) chat e jog hoy, <code>handledBy=HUMAN</code>, SYSTEM message ("...handed it over to the office. Last customer message: ..."), agent "AI_HANDOFF" pay</td><td>Office user na thakle <code>503 No support agent available</code>. AI te abar ferot jaoya jay na. Agent suspend hole reassign nei. Handoff e socket message ba <code>office:alert</code> nei</td></tr>
+        <tr><td>4</td><td>Participant / <span class="who bo">Office</span></td><td>Message: <code>POST /conversations/:id/messages {text 1-8000, attachments≤4}</code></td><td><code>message:new</code> shudhu <b>join kora</b> room e. Onno participant ke <code>MESSAGE</code> notification. Office je chat e nei se likhle o notification shudhu asol participant ke</td><td>CLOSED thread e <code>404 Conversation unavailable</code> (office <code>PATCH status OPEN</code> kore). Text lage, text chhara photo jay na</td></tr>
+        <tr><td>5</td><td>Participant</td><td>Read: <code>POST /conversations/:id/read</code></td><td><code>readBy</code> update, <code>conversation:read</code> emit, unread count</td><td>AI/SYSTEM message er <code>readBy</code> khali, read-mark na korle unread thake</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <details id="a17"><summary>A17. Account ar team <span class="tag">staff, technician, suspend, delete</span></summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>Action</th><th>Ke</th><th>Success hole</th><th>Na korle / bhul hole</th></tr></thead>
+      <tbody>
+        <tr><td><b>Staff invite</b> <code>POST /staff/invite</code></td><td><span class="who bo">ADMIN</span> / <span class="who bo">MANAGER</span></td><td>User toiri (<code>APPROVED</code>, password nei), 48 ghonta er token email e (link noy, token + API instruction)</td><td>SMTP nei: <code>503</code> (console fallback nei). <b>SMTP ache kintu email pathate fail hole user toiri hoye jay, <code>500</code>, ar oi email abar invite kora jay na</b>. Resend/delete invite nei. MANAGER shudhu BACK_OFFICE ke invite kore</td></tr>
+        <tr><td><b>Accept invite</b> <code>POST /staff/accept-invite</code></td><td>Invitee</td><td>Password set (12 theke 72), email verified</td><td>Token bhul/expire/already use: <code>400 Invalid invitation</code>. Recover: forgot-password (SMTP lage)</td></tr>
+        <tr><td><b>Technician create</b> <code>POST /technicians</code></td><td><span class="who bo">Office</span></td><td>User + profile (default capacity 8, Mon-Fri, 08:00 theke 17:00). Password na dile 7 din er setup token email e</td><td>Email fail: error noy, response e <code>invitationEmailed:false</code> ar <code>setupToken</code> <b>ekbar</b> (office technician ke dey). Profile fail hole user delete. Expire hole resend nei, forgot-password</td></tr>
+        <tr><td><b>Suspend / unblock</b> <code>PATCH /staff/:id</code> (ADMIN), <code>PATCH /customers/:id/status</code> (office)</td><td>ADMIN / office</td><td>SUSPENDED: tokenVersion +1, shob session bondho. APPROVED e unblock</td><td>ADMIN account bodlano jay na. <b>PENDING customer ke suspend kore tarpor APPROVED korle sign-up review bypass hoy</b>. Suspend customer er visit/schedule bondho hoy na</td></tr>
+        <tr><td><b>Account delete request</b></td><td>Non-ADMIN</td><td>Shudhu <code>deletionRequestedAt</code> flag, office notification</td><td><b>Kono code delete kore na, email o pathay na.</b> Customer account use korei jay. Office ke nije korte hoy</td></tr>
+        <tr><td><b>Password reset / change</b></td><td>Shobai</td><td>Refresh muche, tokenVersion +1, shob purono token bondho</td><td>Code 5 bar bhul: <code>429</code>. forgot-password REJECTED/SUSPENDED/unknown e chupchap ek-i uttor</td></tr>
+      </tbody>
+    </table></div>
+  </div></details>
+
+  <h3>Dead end list: system atke jay, hate thik korte hoy</h3>
+  <p class="small muted">Eigula backend er kothin sima. Ami backend edit kori na, tai eigula backend dev er sathe alochonar jonno (<code>blockers.md</code> e ante pari). Proti ta e likhechi kar kon dayitto.</p>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>Samoshya</th><th>Faladal</th><th>Ke thik kore</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Contract cancel/void/reissue korar upay nei. ACCEPTED quote edit/cancel nei</td><td>Bhul price/plan/customer hole atke</td><td>Backend dev (database fix)</td></tr>
+      <tr><td>2</td><td>Contract invoice void korle (installation, renewal) notun invoice banano jay na</td><td>Contract SIGNED e atke, installation job hoy na</td><td>Backend dev. Office void korbe na</td></tr>
+      <tr><td>3</td><td>Customer contract ba repair sign na korle kono timeout, reminder, cancel nei</td><td>AWAITING_SIGNATURE chirokal, notun contract/renewal banano jay na</td><td>Office customer ke bole. Backend dev er sathe cancel endpoint</td></tr>
+      <tr><td>4</td><td>REJECTED customer er abar kono upay nei, same email e register hoy na</td><td>Customer chirokal bondho</td><td>Backend dev (database)</td></tr>
+      <tr><td>5</td><td>Sign-up approve e submit/field/pool er kono check nei. Atirikto pool review/quote paay na</td><td>Quote toiri hoy na, chupchap</td><td>Office checklist ar hate quote toiri</td></tr>
+      <tr><td>6</td><td>Stripe webhook secret khali, amount mismatch ba VOID invoice e payment</td><td>Card pay confirm hoy na, ba taka kete invoice unpaid thake</td><td>Owner (secret) ar office manually milate</td></tr>
+      <tr><td>7</td><td>Manual payment e amount/method/date nei, partial payment nei, refund nei</td><td>Deposit ba part payment record kora jay na</td><td>Backend dev (notun feature)</td></tr>
+      <tr><td>8</td><td>Worker flag false thakle auto-assign ar visit generation chole na</td><td>Kono visit toiri/assign hoy na</td><td>Deploy e <code>.env</code> check</td></tr>
+      <tr><td>9</td><td>Manual queue (unassigned) ar auto-assign kono alert/notification dey na</td><td>Visit keu dekhe na, technician jane na</td><td>Office roj Schedule board dekhbe</td></tr>
+      <tr><td>10</td><td>MISSED visit manual only, request atke jay, regenerate nei, customer ke bola hoy na</td><td>Request ASSIGNED e atke</td><td>Office notun job ar backend dev (request fix)</td></tr>
+      <tr><td>11</td><td>Pochhe thaka visit (SCHEDULED/ASSIGNED/IN_PROGRESS) ar SENT_BACK report er expiry/escalation nei</td><td>Chirokal khola</td><td>Office roj list dekhbe</td></tr>
+      <tr><td>12</td><td>Reschedule kora generated visit abar duplicate hote pare</td><td>Duto visit same slot e</td><td>Office duplicate cancel kore</td></tr>
+      <tr><td>13</td><td>Assign/dispatch e <code>force</code> nei, emergency o chhuti ba full technician ke dispatch hoy na</td><td>Jorurir somoy technician pathano jay na</td><td>Office profile/leave age thik kore</td></tr>
+      <tr><td>14</td><td>Removed technician restore nei, started kaj tar kache theke jay</td><td>Visit/report atke thake</td><td>Office kaj nije submit/cancel kore, notun account</td></tr>
+      <tr><td>15</td><td>Incident auto resolve hoy na. Dispatch dui bar kora jay</td><td>Banner e khola emergency</td><td>Office nije sorted kore</td></tr>
+      <tr><td>16</td><td>Accepted EXTRA/OTHER quote e job toiri hoy na. Late deposit e balance auto hoy na</td><td>Kaj ar taka dui-i office er hate</td><td>Office (repair-balance, manual job)</td></tr>
+      <tr><td>17</td><td>Account deletion sudhu flag</td><td>Account delete hoy na</td><td>Office/backend dev</td></tr>
+      <tr><td>18</td><td>Staff invite email fail hole email block hoye jay. Invite resend nei</td><td>Oi email diye abar invite kora jay na</td><td>Backend dev</td></tr>
+      <tr><td>19</td><td>Customer response e internal field (<code>notes</code>, <code>cancelReason</code>, <code>autoAssignReason</code>) ar pool e chemical <code>reason</code>/allowance dekha jay, ar ager visit e TO_CHECK report er reading dekha jay</td><td>Customer internal tothyo dekhte pare (code theke dhorechhi, run kori ni)</td><td>Backend dev (filter)</td></tr>
+      <tr><td>20</td><td>Contract PDF er text e likha 12 mash installation shesh theke, kintu rule contract start theke</td><td>Customer ke bhul tothyo</td><td>Backend dev</td></tr>
+    </tbody>
+  </table></div>
+  <div class="note info">Ei list er onek jinis bhobishyot e backend dev er sathe bose "kon ta thik korbo" ta thik kora dorkar. Chaile ami ei dead end gula <code>blockers.md</code> e likhe dite pari.</div>
+
+  <h3>Ke ki notification pay (ek nojore)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Ghotona</th><th>Customer</th><th>Technician</th><th>Office</th></tr></thead>
+    <tbody>
+      <tr><td>Sign-up submit</td><td>—</td><td>—</td><td>Alert</td></tr>
+      <tr><td>Sign-up approve / reject</td><td>In-app + email</td><td>—</td><td>—</td></tr>
+      <tr><td>Quote send / reminder / revise / cancel / expire</td><td>In-app (send, reminder e email o)</td><td>—</td><td>— (expiry te o nei)</td></tr>
+      <tr><td>Quote accept / decline</td><td>— (kichu nei)</td><td>—</td><td>Alert</td></tr>
+      <tr><td>Contract sign</td><td>In-app (invoice)</td><td>—</td><td>Alert</td></tr>
+      <tr><td>Invoice issue / remind / overdue</td><td>In-app + email</td><td>—</td><td>Overdue summary</td></tr>
+      <tr><td>Card payment</td><td>In-app "Payment confirmed"</td><td>—</td><td>—</td></tr>
+      <tr><td>Mark as paid</td><td>Installation hole "booked", baki kichu na</td><td>—</td><td>Installation hole alert</td></tr>
+      <tr><td>Visit assign (office manual)</td><td>—</td><td>JOB_ASSIGNED</td><td>—</td></tr>
+      <tr><td>Auto-assign / queue</td><td>—</td><td>— (kichu nei)</td><td>— (kichu nei)</td></tr>
+      <tr><td>EN_ROUTE</td><td>"On the way"</td><td>—</td><td>—</td></tr>
+      <tr><td>Reschedule / cancel / restore</td><td>In-app</td><td>In-app</td><td>—</td></tr>
+      <tr><td>Report submit</td><td>—</td><td>—</td><td>"Report awaiting review"</td></tr>
+      <tr><td>Report approve</td><td>"Service report is ready"</td><td>—</td><td>—</td></tr>
+      <tr><td>Report send back</td><td>—</td><td>"Report needs correction"</td><td>—</td></tr>
+      <tr><td>Visit MISSED</td><td>—</td><td>—</td><td>Alert</td></tr>
+      <tr><td>Service request create</td><td>—</td><td>—</td><td>Alert</td></tr>
+      <tr><td>Request assign (manual)</td><td>"Appointment scheduled"</td><td>JOB_ASSIGNED</td><td>—</td></tr>
+      <tr><td>Incident dispatch</td><td>"Technician on the way"</td><td>EMERGENCY_JOB</td><td>—</td></tr>
+      <tr><td>Renewal due / contract expired</td><td>In-app</td><td>—</td><td>Alert</td></tr>
+      <tr><td>Chat message</td><td>MESSAGE + live socket</td><td>MESSAGE + live socket</td><td>MESSAGE + live socket</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small muted">Email shudhu SMTP thakle jay. SMTP na thakle (development chhara) email chupchap haray, kono retry/outbox nei. Mobile push nei.</p>
+</section>
+
+<section id="admin">
+  <div class="kicker">Screen by screen</div>
+  <h2>15. Admin dashboard, prottek page er kaj</h2>
+  <p>Office er jonno. Roles: ADMIN, MANAGER, BACK_OFFICE. Sidebar badge, emergency banner, search, notification bell (live socket) shob page e thake.</p>
+  <details open><summary>Header ar shell <span class="tag">shob page e</span></summary><div class="body">
+    <ul>
+      <li><b>Sidebar badge:</b> <code>GET /dashboard/navigation-counts</code> theke. Nutun sign-up, to-price quote, emergency, to-check report er sonkha.</li>
+      <li><b>Lal emergency banner:</b> khola emergency thakle. Live <code>office:alert</code> e update.</li>
+      <li><b>Global search:</b> customer, pool, technician.</li>
+      <li><b>Bell:</b> <code>GET /notifications</code> ar live <code>notification:new</code>. Socket joy hole toast. (Ekhono bell er kichu jaygay purono dummy data ache, remaining-work item 1.)</li>
+    </ul>
+  </div></details>
+  <details><summary>Overview <span class="tag">KPI, attention list</span></summary><div class="body">
+    <p>KPI card: customer, ajker visit, khola somossha, quote baki, notun sign-up, unpaid invoice. <b>Needs your attention</b> list: Emergency (View), Quote (Price), Report (Review), Request (Assign), Pool (Check). Click korle oi page e jay. <b>Today's team</b>: kon technician kothay, koyta shesh.</p>
+  </div></details>
+  <details><summary>Emergency <span class="tag">incidents</span></summary><div class="body">
+    <p>Tab: Emergencies, Open, Being handled, Sorted. Detail e <b>Send technician</b> (EMERGENCY job banay ar assign kore) ar <b>Mark as sorted</b> (note shoho). Incident ashe technician report ba customer er urgent request theke.</p>
+  </div></details>
+  <details><summary>Schedule <span class="tag">Today's works</span></summary><div class="body">
+    <ul>
+      <li>Technician dhore din er shob visit. Upore <b>Not yet assigned</b> list.</li>
+      <li><b>Auto-assign all:</b> <code>POST /visits/auto-assign {date}</code>, shob unassigned job e best technician boshay.</li>
+      <li><b>+ New job</b> (3 step): pool bachha, kaj er dhoron ar urgency, technician ar somoy (suggested technician <code>/visits/technician-suggestions</code>).</li>
+      <li><b>Visit drawer:</b> Reassign, Change time (conflict warning, <code>force</code>), Cancel visit (karon, Undo), <b>Apply free extra visit</b> (COMPLETED EXTRA/EMERGENCY visit e).</li>
+      <li><b>Full calendar:</b> <code>GET /schedule/calendar</code> mash dhore.</li>
+    </ul>
+  </div></details>
+  <details><summary>Requests <span class="tag">customer service request</span></summary><div class="body">
+    <p>Tab: New, Assigned, In progress, Done, Cancelled. Detail e "assigned by" ar visit summary. <b>Assign</b> (time dey, technician na dile auto), Reassign, <b>Cancel assignment</b>. Assign korle EXTRA job toiri hoy ar customer notification pay.</p>
+  </div></details>
+  <details><summary>Quotes <span class="tag">pricing</span></summary><div class="body">
+    <p>Tab: To price, Sent, Accepted, Declined. <b>To price</b> e: line, VAT, validity (7/14/30/60 din), start date, preferred time, customer er jonno message, <b>Send to customer</b> ba Save for later. Sent quote e: <b>Send a reminder</b>, <b>Change and resend</b>, <b>Cancel</b>.</p>
+  </div></details>
+  <details><summary>Sign-ups <span class="tag">new customers</span></summary><div class="body">
+    <p>Waiting, Approved, Turned down. Detail: customer er likha tothyo, <b>Missing</b> field, <b>Edit</b> kore thik kora, <b>Approve account</b> ba <b>Turn down</b> (karon). Approve hole installation quote toiri hoy.</p>
+  </div></details>
+  <details><summary>Customers <span class="tag">list ar detail</span></summary><div class="body">
+    <p>List: type, pool count, area, plan, contract, payment status, last visit, <b>Show blocked only</b>. Detail tab: <b>Overview</b> (schedule, contact, billing, notes), <b>Pools</b> (specs, equipment, readings, visit history, Extra visits allowance), <b>Visits</b>, <b>Money</b> (invoice, quote), <b>Contracts</b>. Action: <b>Set up schedule</b> (pool, frequency, din, somoy, technician), <b>Message</b> (direct chat khole), block/unblock (SUSPENDED/APPROVED), note.</p>
+  </div></details>
+  <details><summary>Visit reports <span class="tag">approve ba send back</span></summary><div class="body">
+    <p>Tab: To check, Approved, Sent back. Flag dekhay ("Low chlorine", "Not enough photos"). Detail: readings table, chobi, kaj, chemical, note. <b>Approve</b> (customer dekhe) ba <b>Send back</b> (ki thik korte hobe bachhe). <b>Create report</b> o office theke kora jay.</p>
+  </div></details>
+  <details><summary>Pool details to check <span class="tag">corrections</span></summary><div class="body">
+    <p>Technician ba customer er pathano pool correction review. Approve korar somoy optional <b>price adjustment</b> (customer ke adjustment quote jay).</p>
+  </div></details>
+  <details><summary>Technicians <span class="tag">team</span></summary><div class="body">
+    <p>Tab: Working today, All. Detail: ajker kaj, This week, Recent visits, Quotes raised. <b>New technician</b> (invite email), edit (email, employee number sohoo), <b>Mark as not available</b> (impact preview, reassign na unassigned), <b>Mark as available</b>, <b>Remove from team</b>.</p>
+  </div></details>
+  <details><summary>Invoices <span class="tag">money</span></summary><div class="body">
+    <p>KPI: total baki, 30+ din baki, ei mashe adai, payment rate. Tab: All, Paid, Waiting, Overdue. <b>New invoice</b> (age next number preview). Detail: <b>Mark as paid</b>, <b>Send reminder</b>, <b>Void</b> (karon), <b>Download PDF</b>, payment history. Search box nei (backend e text search nei).</p>
+  </div></details>
+  <details><summary>Pending charges <span class="tag">extra visit, chemical</span></summary><div class="body">
+    <p>Status tab: Needs review, Approved, Invoiced, Waived. <b>Approve</b> korle invoice sathe sathe issue, <b>Waive</b> korle kichu charge hoy na. Approved kintu auto-invoice na hole <b>Issue invoice</b>.</p>
+  </div></details>
+  <details><summary>Contracts <span class="tag">list, renewal</span></summary><div class="body">
+    <p>Tab: Active, Ending soon, Expired. <b>New contract</b>, start date set/move, renewal toiri, PDF. Detail e ki ki included, sign er obostha, important tarikh.</p>
+  </div></details>
+  <details><summary>Messages <span class="tag">chat, live</span></summary><div class="body">
+    <p>Tin bhag: Technicians, Groups, Customer chats. Unread count, read receipt. Notun direct message ar group (staff + technician picker), group rename ar member add/remove. Customer er pashe pool/contract/payment info. AI theke handoff hole upore banner. Socket e live.</p>
+  </div></details>
+  <details><summary>Settings <span class="tag">staff, prices, policies</span></summary><div class="body">
+    <ul>
+      <li><b>Staff:</b> invite, edit (ADMIN), suspend.</li>
+      <li><b>Prices and services</b> (6 tab): Plans, Labour and parts, Equipment (type, brand), Chemicals (unit, usual amount), Water ranges (pH, chlorine, alkalinity, temperature, live preview), Visit checklist (order bodlano jay).</li>
+      <li><b>Business policies:</b> <code>GET /settings/policies</code>, <code>PUT /settings/:key</code>. Commercial 4 ta policy (repair billing, free extra visit, chemical allowance, pool correction) <b>shudhu ADMIN</b> bodlate pare.</li>
+    </ul>
+  </div></details>
+  <details><summary>Profile <span class="tag">nijer account</span></summary><div class="body"><p>Naam, password change.</p></div></details>
+  <details><summary>Audit logs <span class="tag">ADMIN, MANAGER</span></summary><div class="body"><p><code>GET /audit-logs</code> ache. Ei project e ei nam er kono screen nei.</p></div></details>
+</section>
+
+<section id="website">
+  <h2>16. Website, prottek page er kaj</h2>
+  <details open><summary>Public <span class="tag">login chhara</span></summary><div class="body">
+    <p><b>Home:</b> company parichoy, plan (<code>GET /public/plans</code>), "Get a free quote" form (<code>POST /public/leads</code>). <b>About us.</b> Help center ar chatbot login lage.</p>
+  </div></details>
+  <details><summary>My Pool <span class="tag">/my-pool</span></summary><div class="body">
+    <p>Pool switcher. 4 tab: <b>Overview</b> (specs, porer visit ar technician), <b>Water condition</b> (sorboshesh reading, adorsho range, chart, history), <b>Equipment</b> (jontro, warranty, manual), <b>Service visits</b>.</p>
+  </div></details>
+  <details><summary>Service history <span class="tag">/service-history</span></summary><div class="body"><p>Approved report: tarikh, dhoron, technician, pH, chlorine, alkalinity, temperature.</p></div></details>
+  <details><summary>Billing ar Invoices <span class="tag">/billing, /invoices</span></summary><div class="body"><p>Paid ba Outstanding tab, sort (notun, purono, taka). Detail, <b>PDF</b>. <b>Pay</b> ekhono website e connect kora nei (Stripe publishable key o webhook secret nei).</p></div></details>
+  <details><summary>Quotes <span class="tag">/quotes</span></summary><div class="body"><p>Pending, Accepted, Past. Detail: line, chobi, technician note, <b>Accept</b>, <b>Decline</b> (karon), <b>Reopen</b>, repair e <b>sign</b>, PDF.</p></div></details>
+  <details><summary>Contracts <span class="tag">/contracts</span></summary><div class="body"><p>Contract pore sign kora (naam, title, agree). Renewal page ekhono nei (3 ta page baki).</p></div></details>
+  <details><summary>Service request <span class="tag">/service-request</span></summary><div class="body"><p>Create (pool, kind, urgency, description, attachment), list by status, cancel.</p></div></details>
+  <details><summary>Documents ar Pool settings</summary><div class="body"><p><b>Documents:</b> warranty, manual, certificate. <b>Pool settings:</b> address, specs. Kichu sorasori save, kichu office review er por.</p></div></details>
+  <details><summary>Help center ar Chatbot</summary><div class="body"><p>Chatbot AI conversation toiri kore, "Talk to a human" handoff. Contact form login thakle support thread, na thakle lead. Service visit detail e "Message technician". Live socket.</p></div></details>
+  <details><summary>Profile menu ar Bell</summary><div class="body"><p>Naam, password, bhasha, logout. Bell e notification list ar live toast.</p></div></details>
+  <div class="note warn">Baki: <code>/contact</code>, contracts-renewals ar equipment-manuals-warranties page. FAQ, Terms, Privacy er text hard-coded (content API nei).</div>
+</section>
+
+<section id="ca">
+  <h2>17. Customer app, prottek screen er kaj</h2>
+  <p>Tab: <b>Home, History, Payments, Profile</b>, ar floating button e chat.</p>
+  <details open><summary>Auth ar onboarding</summary><div class="body"><p>Welcome, Sign in/up, OTP, pool wizard (location, shape, specifications, photos, equipment notes), Confirmation, All Set. Approval er age app e "being reviewed" state. (Auth chapter dekhen.)</p></div></details>
+  <details><summary>Home</summary><div class="body"><p>Pool card, <b>balance due</b> (outstanding invoice er sum ar sobcheye kache due date, tap korle Payments), quick action: Request Service, My Request, Quotes. <b>Recent activity</b> (sorboshesh 3 ta approved report).</p></div></details>
+  <details><summary>History</summary><div class="body"><p>Approved report mash onujayi. Detail: reading range bar, kora kaj, chemical, note, before/after slider ar full-screen chobi. <b>Request this service</b> oi pool diye request form khole. Technician chobi, arrival/departure, Recommendation, Download Report nei (backend e source nei).</p></div></details>
+  <details><summary>Payments ar Invoices</summary><div class="body"><p>Outstanding, Paid, All. Row: number, total, "€x left", due ba paid date, status chip. Detail: line item, subtotal, VAT amount, total, payments list. <b>Pay ar PDF hidden</b> (owner decision, package approve hoy ni).</p></div></details>
+  <details><summary>Quotes ar Contracts</summary><div class="body"><p>Quote: Pending, Accepted, Past, Accept, Decline (karon), repair sign, Reopen, "View contract". Contract: list, detail, <b>Sign form</b>. Notification e tap korle oi quote ba contract khole. My plans e current plan.</p></div></details>
+  <details><summary>Service requests</summary><div class="body"><p>Form (category, urgency, pool, description <b>lage</b>, 4 chobi), submit dialog e real number. <b>My requests</b> (Submitted, Scheduled, In progress, Resolved, Cancelled). <b>Request detail</b> (technician, time, "what was done") ar <b>Cancel</b> (NEW/ASSIGNED hole).</p></div></details>
+  <details><summary>Pools ar Documents</summary><div class="body"><p>My pools, pool detail (specs, water, equipment, plan), documents. <b>Add/edit pool hold</b> (D-01). Home e pool switcher nei, shudhu sobcheye notun pool.</p></div></details>
+  <details><summary>Support chat</summary><div class="body"><p>Floating button theke. 3 mode: <b>AI assistant</b> ("Talk to a human"), <b>Support team</b>, <b>Technician</b> (shudhu porer visit e technician thakle). Live socket, polling nei.</p></div></details>
+  <details><summary>Profile</summary><div class="body"><p>Edit profile, password ar security, language, notification settings, Contact us (Call, WhatsApp, Email; ekhon design er placeholder number), FAQ, Terms, Privacy, account deletion request, logout.</p></div></details>
+</section>
+
+<section id="ta">
+  <h2>18. Technician app, prottek screen er kaj</h2>
+  <p>Tab: <b>Home, Schedule, Chat, Profile</b> ar majhkhane "+" quick action.</p>
+  <details open><summary>Home</summary><div class="body"><p>Cholmaan kaj, "Up next" (ajker baki kaj), "Completed".</p></div></details>
+  <details><summary>Schedule ar My Works</summary><div class="body"><p><b>Schedule:</b> mash er grid (visit thakle dot) ar select kora din er list. Visit e tap korle Service details. <b>My Works:</b> submit/complete kora kaj, notun theke purono, tap e completed detail.</p></div></details>
+  <details><summary>Service details</summary><div class="body"><p>Customer, address, <b>Navigate</b> (map), <b>Call</b>, pool spec, last visit, equipment (warranty Valid/Expired), office note. Button: <b>Start Service</b>, <b>Report issue</b>, installation hole <b>Complete Installation</b>. Report sent back hole karon dekhay.</p></div></details>
+  <details><summary>Visit flow (7 step)</summary><div class="body">
+    <div class="tw"><table>
+      <thead><tr><th>#</th><th>Step</th><th>Ki kore</th><th>Backend e ki jay</th></tr></thead>
+      <tbody>
+        <tr><td>0</td><td>Confirm Pool, Arrival</td><td>Pool tothyo dekhe "Confirm Arrival"</td><td>Status <code>IN_PROGRESS</code></td></tr>
+        <tr><td>1</td><td>Before Photos</td><td>Chobi tole</td><td>Age upload, tarpor <code>beforePhotos[{url}]</code>. Submit e kom pokkhe 1 ta</td></tr>
+        <tr><td>2</td><td>Water Readings</td><td>pH, chlorine, alkalinity, temperature (+ / −, range er rong, "Last:" ager visit er)</td><td><code>waterReadings[{name,value,unit}]</code></td></tr>
+        <tr><td>3</td><td>Work Done</td><td>Checklist tick, chemical + poriman, parts, equipment add/replace</td><td><code>checklist</code>, <code>chemicals</code> (beshi hole reason lage, nahole 422), <code>parts</code>, <code>equipmentChanges</code> ar live equipment call</td></tr>
+        <tr><td>4</td><td>After Photos</td><td>Chobi tole</td><td><code>afterPhotos</code></td></tr>
+        <tr><td>5</td><td>Notes</td><td>Customer er jonno ar office er jonno alada</td><td><code>customerNotes</code>, <code>internalNotes</code></td></tr>
+        <tr><td>6</td><td>Review and Complete</td><td>"Complete Service"</td><td><code>POST /visits/:id/report</code>, flag dialog e dekhay</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small muted">Prottek step e draft save. App bondho hoye khulle jetuku fill kora chhilo seikhan theke chalu. Report office er kache jay; customer approval er por dekhe.</p>
+  </div></details>
+  <details><summary>Quick action ("+")</summary><div class="body"><p><b>Request a quote:</b> type, customer pool, equipment, part, quantity, labour hours, urgency, <b>2+ chobi</b>, note. <b>Report incident:</b> pool, Caution/Critical, type, description, chobi.</p></div></details>
+  <details><summary>Chat</summary><div class="body"><p>Office ar group er sathe. List (unread badge, search), conversation (text + 4 ta porjonto chobi, read tick Seen/Sent), live socket. Notun chat shuru korte pare na, office kore. Online dot nei.</p></div></details>
+  <details><summary>Profile</summary><div class="body"><p>Edit profile (phone office bodlay), password, language, notification, FAQ, Privacy, Terms, deletion request, logout.</p></div></details>
+</section>
+
+<section id="states">
+  <div class="kicker">Reference</div>
+  <h2>19. Status machine, ek jaygay</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Ki</th><th>Dhapgula</th></tr></thead>
+    <tbody>
+      <tr><td></td><td><b>Account:</b> PENDING_REVIEW → APPROVED. Onno dike REJECTED, SUSPENDED</td></tr>
+      <tr><td></td><td><b>Pool onboarding:</b> PENDING_REVIEW → APPROVED → QUOTED → CONTRACTED → ACTIVE</td></tr>
+      <tr><td></td><td><b>Quote:</b> To price → SENT → ACCEPTED ba DECLINED (reopen kora jay) ba EXPIRED</td></tr>
+      <tr><td></td><td><b>Contract:</b> AWAITING_SIGNATURE → SIGNED (invoice ache, paid noy) → ACTIVE → EXPIRED. Cancelled o ache</td></tr>
+      <tr><td></td><td><b>Invoice:</b> DRAFT → ISSUED → PAID. VOID. Screen status: WAITING, OVERDUE, PAID, VOID</td></tr>
+      <tr><td></td><td><b>Visit:</b> SCHEDULED → ASSIGNED → EN_ROUTE → IN_PROGRESS → SUBMITTED → COMPLETED. CANCELLED, MISSED</td></tr>
+      <tr><td></td><td><b>Visit report:</b> DRAFT → TO_CHECK → APPROVED. Ba SENT_BACK (visit IN_PROGRESS e fere)</td></tr>
+      <tr><td></td><td><b>Service request:</b> NEW → ASSIGNED → IN_PROGRESS → DONE. CANCELLED. Customer er naam: Submitted, Scheduled, In progress, Completed</td></tr>
+      <tr><td></td><td><b>Incident:</b> Emergencies / Open → Being handled → RESOLVED (Sorted)</td></tr>
+      <tr><td></td><td><b>Pending charge:</b> Needs review → Approved (→ Invoiced) ba Waived</td></tr>
+      <tr><td></td><td><b>Sign-up:</b> WAITING → Approved ba Turned down</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="auto">
+  <h2>20. Automation, backend nijei ki kore</h2>
+  <p>Worker API process er bhitore, shuru e ar prottek 60 second e, DB lease diye (ek-i kaj duibar hoy na). Env <code>AUTO_*_ENABLED</code> diye on/off.</p>
+  <div class="grid">
+    <div class="card"><h4>Auto (nijei)</h4><ul class="small">
+      <li>Sign-up approve e installation quote</li>
+      <li>Quote accept e contract</li>
+      <li>Contract sign e invoice</li>
+      <li>Installation invoice paid e job book</li>
+      <li>Installation complete e maintenance schedule + visit (ghonta)</li>
+      <li>Technician assign (minute)</li>
+      <li>Repair deposit paid e job book</li>
+      <li>Report approve e 50% balance invoice, free extra visit gona, request DONE</li>
+      <li>Report submit e flag, beshi chemical e pending charge</li>
+      <li>Quote expiry, contract expiry, 30 din age renewal reminder, overdue notice (ghonta)</li>
+      <li>EN_ROUTE e customer notification</li>
+    </ul></div>
+    <div class="card"><h4>Manush kore</h4><ul class="small">
+      <li>Sign-up approve</li>
+      <li>Quote price</li>
+      <li>Contract ar repair sign (customer)</li>
+      <li>Offline payment confirm ("Mark as paid")</li>
+      <li>Report approve</li>
+      <li>Pool correction approve</li>
+      <li>Pending charge approve ba waive</li>
+      <li>Incident "sorted"</li>
+      <li>Renewal contract toiri</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="realtime">
+  <h2>21. Socket ar notification</h2>
+  <p>Shob notification database e (<code>GET /notifications</code>) ar ekoi shomoy Socket.IO te. Connect e access token lage.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Event</th><th>Kon room</th><th>Kokhon</th></tr></thead>
+    <tbody>
+      <tr><td><code>notification:new</code></td><td>user:&lt;id&gt;</td><td>Je kono notification toiri hole. Bell, unread count, toast</td></tr>
+      <tr><td><code>message:new</code></td><td>conversation:&lt;id&gt;</td><td>Notun message. Age <code>conversation:join</code> korte hoy</td></tr>
+      <tr><td><code>conversation:read</code></td><td>conversation:&lt;id&gt;</td><td>Keu porle read tick</td></tr>
+      <tr><td><code>office:alert</code></td><td>office</td><td>Notun emergency, request, price baki quote</td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>Conversation list e <code>message:new</code> ashe na (shudhu conversation room e). Tai list <code>notification:new</code> diye refresh hoy.</li>
+    <li>Reconnect hole room chole jay, tai abar join kore ekbar refetch kora hoy.</li>
+    <li><b>Mobile push notification nei.</b> App er bhitore, socket ar email.</li>
+    <li>Online status, typing indicator nei.</li>
+  </ul>
+</section>
+
+<section id="money">
+  <h2>22. Taka ar commercial er rule</h2>
+  <div class="tw"><table class="kv"><tbody>
+    <tr><td>Installation first</td><td>Shob customer installation diye shuru. "Shudhu maintenance" path nei.</td></tr>
+    <tr><td>Plan</td><td>Essential €880 (2 saptahe), Pro €2,640 (prottek saptahe), Elite €4,400 (saptahe + priority). Prothom bochhorer maintenance installation er dam e dhora.</td></tr>
+    <tr><td>Subscription</td><td>Nei. Renewal office hate banay, customer sign kore, alada invoice.</td></tr>
+    <tr><td>Contract term</td><td>12 mash, start date theke. Visit installation shesh hole shuru.</td></tr>
+    <tr><td>Free extra visit</td><td>Pool pro, contract year pro <b>1 ta</b>. Renewal e reset. Tarpor pending charge.</td></tr>
+    <tr><td>Chemical</td><td>Plan er bhitore. Pool er tulonay beshi hole technician karon likhe, pending charge hoy, office approve korle invoice. Allowance er formula ekhono client confirm kore ni.</td></tr>
+    <tr><td>Repair</td><td>Shob repair e 50% age + 50% pore, sign bodhyotamulok.</td></tr>
+    <tr><td>Default</td><td>VAT 21%, invoice 14 din e due, quote 14 din valid, labour €40/ghonta, "ending soon" 60 din. Settings e bodlano jay.</td></tr>
+    <tr><td>Report flag</td><td>Before/after 2 tar kom chobi, 30 minute er kom visit, hubahu reading, range er baire reading.</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="status">
+  <h2>23. Ekhon obostha (30 Nov 2026)</h2>
+  <div class="grid">
+    <div class="card"><h4>Build holo</h4><ul class="small">
+      <li>Task 00 theke 12 shob: admin, website, customer app, technician app.</li>
+      <li>Duito mobile app e live Socket.IO (polling nei).</li>
+    </ul></div>
+    <div class="card"><h4>Test baki</h4><ul class="small">
+      <li>Mobile: CA ar TA er tasks 01 theke 11 phone e Pass/Fail.</li>
+      <li>Admin ar website: task 04 theke 12 browser test.</li>
+    </ul></div>
+    <div class="card"><h4>Hold ba decision</h4><ul class="small">
+      <li>Card Pay (customer app): skip, Stripe webhook secret khali</li>
+      <li>Invoice/quote/contract PDF app e (package approve)</li>
+      <li>Add/edit pool (D-01), technician first password (Q-51)</li>
+      <li>Real contact number, FAQ, Terms, Privacy text (Q-43)</li>
+      <li>Chemical beshi hole reason input (technician app)</li>
+      <li>Website er 3 page, admin bell er dummy data</li>
+    </ul></div>
+    <div class="card"><h4>Porer dhap</h4><ul class="small">
+      <li>Apni phone/browser e test kore Pass/Fail dibe.</li>
+      <li>Tarpor Q-01 theke Q-59 ar D-items niye boshar session.</li>
+    </ul></div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<script>
+  (function () {
+    var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+    var secs = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          links.forEach(function (a) { a.classList.remove('on'); });
+          var a = map[e.target.id];
+          if (a) a.classList.add('on');
+        }
+      });
+    }, { rootMargin: '-10% 0px -80% 0px' });
+    secs.forEach(function (s) { io.observe(s); });
+  })();
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('.toc a');
+    if (!a) return;
+    var t = document.getElementById(a.getAttribute("href").slice(1));
+    if (t && t.tagName === "DETAILS") t.open = true;
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<script>
+  (function () {
+    if (!window.mermaid) return;
+    var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    mermaid.initialize({ startOnLoad: true, theme: dark ? "dark" : "default", securityLevel: "strict" });
+  })();
+</script>
+</body>
+</html>

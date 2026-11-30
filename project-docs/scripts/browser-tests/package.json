@@ -1,0 +1,9 @@
+{
+  "name": "purepool-browser-tests",
+  "private": true,
+  "type": "module",
+  "description": "Browser test harness for project-docs/05-delivery tasks (puppeteer-core + installed Chrome).",
+  "dependencies": {
+    "puppeteer-core": "23.11.1"
+  }
+}
