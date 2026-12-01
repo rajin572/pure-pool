@@ -190,6 +190,7 @@ TAGS = {
     ("POST", "/visits/{{visitId}}/report"): "TECH",
     ("GET", "/visit-reports"): "BOTH",
     ("GET", "/visit-reports/{{reportId}}"): "BOTH",
+    ("GET", "/visit-reports/{{reportId}}/pdf"): "BOTH",
     ("POST", "/visit-reports"): "ADMIN",
     ("POST", "/visit-reports/{{reportId}}/review"): "ADMIN",
     ("PUT", "/visits/{{visitId}}/report/draft"): "TECH",
@@ -300,6 +301,7 @@ APPS = {
     ("POST", "/visits/{{visitId}}/report"): "TA",
     ("GET", "/visit-reports"): "CA",
     ("GET", "/visit-reports/{{reportId}}"): "CA",
+    ("GET", "/visit-reports/{{reportId}}/pdf"): "CA",
     ("PUT", "/visits/{{visitId}}/report/draft"): "TA",
     # Service Requests
     ("POST", "/service-requests"): "CA",

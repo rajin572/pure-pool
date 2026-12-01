@@ -4,11 +4,11 @@
 
 Paths are relative to `{{baseUrl}}/api/v1`. Consumer: **ADMIN** = Back Office dashboard, **WEB** = customer website, **BOTH**, **TECH** = technician-app only (never wired in the web apps). `?` = no screen confirmed yet; settle it when the phase starts. Tags come from the backend's screen guide and were cross-checked against the route `authorize(...)` guards.
 
-**159 endpoints**: ADMIN 86, WEB 27, BOTH 35, TECH 11. 13 still need a screen confirmed.
+**160 endpoints**: ADMIN 86, WEB 27, BOTH 36, TECH 11. 13 still need a screen confirmed.
 
 App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integration.md)): **CA** = customer app (`purepool_main_app`), **TA** = technician app (`purepool_technician_app`), **CA+TA** = both, `?` = waiting on a decision (D-01 extra pool, Q-39 location); missing app screens are built (ADR-0007 amendment). Blank = no app uses it. Set in the `APPS` map of the script.
 
-**App usage**: CA 53, TA 37 (5 waiting on a decision).
+**App usage**: CA 54, TA 37 (5 waiting on a decision).
 
 ## 01 · Authentication (10): task [tasks/01-authentication.md](tasks/01-authentication.md)
 
@@ -161,7 +161,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN? |  | GET | `/pools/{{poolId}}/extra-visit-entitlements` | Get Pool Extra Visit Allowance | Extra Visit Allowance |  |
 | ADMIN? |  | POST | `/visits/{{visitId}}/complimentary-entitlement` | Record Completed Extra Visit Allowance | Extra Visit Allowance |  |
 
-## 09 · Field Operations (22): task [tasks/09-field-operations.md](tasks/09-field-operations.md)
+## 09 · Field Operations (23): task [tasks/09-field-operations.md](tasks/09-field-operations.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -184,6 +184,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | TECH | TA | POST | `/visits/{{visitId}}/report` | Submit Visit Report | Reports | waterReadings, beforePhotos, afterPhotos, checklist, customerNotes |
 | BOTH | CA | GET | `/visit-reports` | List Visit Reports | Reports |  |
 | BOTH | CA | GET | `/visit-reports/{{reportId}}` | Get Visit Report Details | Reports |  |
+| BOTH | CA | GET | `/visit-reports/{{reportId}}/pdf` | Download Visit Report PDF | Reports |  |
 | ADMIN |  | POST | `/visit-reports` | Create Report from Office | Reports | visitId, beforePhotos, afterPhotos, customerNotes |
 | ADMIN |  | POST | `/visit-reports/{{reportId}}/review` | Approve or Return Visit Report | Reports | approve |
 | TECH | TA | PUT | `/visits/{{visitId}}/report/draft` | Save Visit Report Draft | Reports | beforePhotos, waterReadings, checklist |

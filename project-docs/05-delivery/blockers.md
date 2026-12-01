@@ -6,10 +6,10 @@ We never fix backend problems ourselves ([ADR-0001](../04-architecture/adr/0001-
 
 | ID | Blocks | What | Waiting on | Workaround | Status |
 |---|---|---|---|---|---|
-| B-01 | Task 08: card payments | `STRIPE_WEBHOOK_SECRET` is empty, and there is no Stripe publishable key for the website, so a card payment is never confirmed. Paying the installation invoice is what activates the contract and books the installation job. | Q-03 | Admin "Mark as paid" (`POST /invoices/:id/manual-payment`) drives the same activation | Open |
-| B-02 | Task 05: staff accept-invite | The invite email carries a raw token, not a link, and no page exists to use it. | Q-08 | Accept through Postman `Accept Staff Invitation` for testing | Open |
-| B-03 | All testing | The local backend's worker acts on the shared Atlas DB (auto-assignment, expiry and overdue emails). | Q-01 | Prefix test data, use inboxes we control, keep sessions short | Open |
-| B-04 | UI fidelity checks | There is no Figma link to compare screens against. | Q-05 | Use the existing static UI as the reference | Open |
+| B-01 | Task 08: testing card payments | Card payment is built (2026-12-01), the webhook secret is set, and the test publishable key (same Stripe account as the backend) is in the website `.env.local` and the customer app `.env`. The owner has already opened the public tunnel to the local backend and connected Stripe (2026-12-01). Left: the owner's test payment. Paying the installation invoice is what activates the contract and books the installation job. | Q-03 | Admin "Mark as paid" (`POST /invoices/:id/manual-payment`) drives the same activation | Open |
+| B-02 | Task 05: staff accept-invite | The invite email carries a raw token, not a link, and no page exists to use it. | Q-08 | Accept through Postman `Accept Staff Invitation` for testing | Closed 2026-12-01: not needed, only admins use the dashboard (Q-08, Q-09) |
+| B-03 | All testing | The local backend's worker acts on the shared Atlas DB (auto-assignment, expiry and overdue emails). | Q-01 | Prefix test data, use inboxes we control, keep sessions short | Closed 2026-12-01: development data only (Q-01) |
+| B-04 | UI fidelity checks | There is no Figma link to compare screens against. | Q-05 | Use the existing static UI as the reference | Closed 2026-12-01: Figma link received (Q-05) |
 
 ## 2. Backend issue log (for the backend team)
 

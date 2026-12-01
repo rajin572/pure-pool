@@ -2,6 +2,50 @@
 
 Newest first. One entry per finished task, plus any doc or contract change that affects the plan.
 
+## 2026-12-01
+
+- **Owner round 4 (small items).** Website: `/contact?plan=<name>` now starts the message with "I am interested in the <name> plan."; the unused `QuoteRequestModal` was deleted (build passes). `system-guide.html`: payment rows updated (card payment on website and app, webhook secret is set). Backend `.env` now has `TECHNICIAN_DEFAULT_PASSWORD` (random, 16 characters; restart the backend to apply): a technician created without a password gets it; the admin form hint says so. Report PDF times stay UTC for now (owner: skip).
+
+
+- **Technician visit status (Q-41):** "Start Service" now only opens the visit flow. Step 0 first shows "I'm on my way" (`PATCH /visits/:id/status` `EN_ROUTE`, the customer gets "Your technician is on the way"), then "Confirm Arrival" (`IN_PROGRESS`); "I have already arrived" goes straight to `IN_PROGRESS`. `tsc` and lint clean, no backend change.
+
+
+- **Password rule (Q-35): minimum 12 characters everywhere (12 to 72).** Backend `auth.routes.js` register, reset-password and change-password raised from 10 to 12 (`npm test` 82/82); admin, website, customer app and technician app validation and texts updated (`tsc` clean in all four). Existing accounts are not affected.
+
+
+- **Customer app (Q-44):** History details now reads the technician (name, photo), arrival/departure, chemical descriptions and recommendation from `GET /visit-reports/:id` (the extra `GET /visits/:id` call and its types were removed), and has a "Download report" button (`GET /visit-reports/:id/pdf`, same download flow as invoices/quotes/contracts). `tsc` and lint clean.
+
+- **Technician app (chat + report):** empty Chat tab now has a "Message the office" button (`POST /conversations` with `{}`, opens the returned chat); `conversation:updated` socket event patches the cached chat list (last message, unread count) or refetches it for a new chat; the final notes step has an optional "Recommendation for the customer" input sent as `recommendation` (step 5 only, restored from the draft).
+
+- **Website: screens the backend already supports (Q-13).** New pages `/notifications`, `/contact`, `/contracts-renewals`, `/equipment-manuals-warranties`, `/messages`; `/contracts` and `/contracts/[id]` (list, detail, sign, PDF) already existed and are now also behind the `proxy.ts` guard, with "My Contracts" and "Messages" in the profile menu, footer links, and a "View all notifications" link in the bell. No customer renewal endpoint exists (`POST /contracts/renewals` is office-only), so `/contracts-renewals` is a read-only view over `GET /contracts`. Static gates pass (website build, eslint). Not browser tested.
+
+- **Technician app (Q-54, Q-47):** Work Done equipment rows now have a "Working OK" checkbox label; unticked shows "Needs attention" with a status selector (`REPAIR_NEEDED` / `REPLACED`) and optional notes, sent on step 3 Continue with `PATCH /equipment/:id` (`status`, `notes`) and listed in `equipmentChanges[]` as `STATUS_CHANGED`. Pool Data Verification offers water type Bromine and sends the backend enum values (`RESIDENTIAL`/`COMMERCIAL`, `CHLORINE`/`SALTWATER`/`BROMINE`, `TILE`/`LINER_VINYL`/`POLYESTER_FIBREGLASS`).
+- **Backend changes (owner allowed backend edits on 2026-12-01; `npm test` 80/80 pass, `npm run check` OK).**
+  - Staff invite email now links to `<ADMIN_URL>/accept-invite?token=...` (new env `ADMIN_URL`, set to `http://localhost:5173` in `.env`; without it the old raw token text is sent).
+  - `POST /public/leads` also emails the office (new env `OFFICE_EMAIL`, falls back to `ADMIN_EMAIL`), best effort after the lead is saved.
+  - `PATCH /properties/:id` clears the old `location` when address, city or postal code change and no new `location` is sent.
+  - `PUT /visits/:id/report/draft` returns each chemical's `allowanceQuantity`; the technician app now shows the reason field on step 3 as soon as a chemical is over it.
+  - `POST /technicians`: optional env `TECHNICIAN_DEFAULT_PASSWORD` (12 to 72 chars) is used when the admin leaves the password empty (empty env = setup code by email, as before). New envs are listed in `backend_purepool/.env.example`.
+
+
+- **Owner round 2 (following QA_ANSWERS_BN.md), all four apps; static gates pass (admin build, website build, app `tsc` and `expo lint`).**
+  - **Admin:** public `/accept-invite` page (`POST /staff/accept-invite`); staff roles back to ADMIN, MANAGER, BACK_OFFICE; brand-blue tokens; water-drop loader; technician password optional.
+  - **Website:** Places autocomplete + lat/lng in onboarding; contact form always a public lead; delete-account wording; annual prices (leftover monthly copy removed from the JSON-LD, FAQ and forms); `QuoteRequestModal` is not rendered anywhere (delete it or feed it live plans, open).
+  - **Customer app:** PDF download (invoice, quote, contract) with `expo-file-system` + `expo-sharing`; Places autocomplete + lat/lng in pool registration; History details shows technician photo and arrival/departure from `GET /visits/:id`; delete-account toast. Hidden for lack of backend data (Q-44): chemical description, recommendation, report PDF.
+  - **Technician app:** location heartbeat (`expo-location`); chat empty state "Your office will start the chat."; chemical-excess reason input (D-11) wired to `chemicals[].reason` (the backend requires it on submit, 422 "Reason required for excess chemicals", so the field shows after a refused submit or when an allowance is known: ask the backend to return `allowanceQuantity` earlier).
+  - **Packages added:** `expo-file-system`, `expo-sharing` (customer app), `expo-location` (technician app; plugin entry in `app.json`). Also fixed `app.json` of the customer app: the Stripe config plugin had no options and made `expo config` fail.
+  - **Not decided / pending:** D-01 stays as is (one pool per customer, no add-pool); Q-53 and Q-18 untouched; backend developer: default technician password, staff email link, contact-form email, clearing old property coordinates. Nothing here is browser or device tested yet.
+
+
+- **Owner answers to Q-01 to Q-09** (see qa.md). Code: the admin dashboard now admits `ADMIN` only (`utils/session.ts`); the "New technician" form takes a password (12 to 72 characters) and no email is sent (closes Q-51 / D-13). Blockers B-02, B-03, B-04 closed. Admin build passes. Open: Q-07 (deploy URL).
+- **Q-10, website:** `/signup` → `/register` and `/billing` → `/invoices` (temporary redirects in `next.config.ts`); the two duplicate page files are deleted; navbar and footer link to `/invoices`. Website build and lint pass.
+
+- **Stripe test publishable key set** in `pure_pool_backoffice_website/.env.local` and `purepool_main_app/.env`; checked locally that it belongs to the same Stripe account as the backend's test secret key. Restart both apps to load it. No real payment tested yet.
+
+- **Card payment built (website and customer app).** Packages installed with the owner's approval: `@stripe/stripe-js`, `@stripe/react-stripe-js` (website), `@stripe/stripe-react-native` 0.64.0 (app, adds its config plugin to `app.json`). Website: `components/invoices/InvoicePayment.tsx`, `createPaymentIntent`, live refresh on the `Invoice` socket notification and handling of Stripe's redirect return. App: `features/payments/usePayInvoice.ts` (+ `.web.ts` stub), `+native-intent.tsx` for the bank redirect, Pay on Invoice details, "Pay" on Payments and "Pay Now" on Home open the invoice due first. Static gates pass (app `tsc` and `expo lint`; website eslint on the changed folders and `next build`). Not tested with a real payment: the publishable key is still missing (B-01). Not updated: `system-guide.html` still describes Pay as unavailable.
+
+- **Owner decision (Q-37):** website and customer app both take card payment with the `clientSecret` from `POST /invoices/:id/payment-intent`; no hosted Stripe page, no RevenueCat, no backend change. Needed before building: `@stripe/stripe-js` + `@stripe/react-stripe-js` (website), `@stripe/stripe-react-native` 0.64.0 (app, runs in Expo Go; Apple Pay and Google Pay need a development build), and the publishable key in `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY` / `EXPO_PUBLIC_STRIPE_PUBLISHABLE_KEY`.
+
 ## 2026-11-30
 
 - **Stripe webhook secret set** (given by the backend developer, written to `backend_purepool/.env` `STRIPE_WEBHOOK_SECRET`, git-ignored). Checked against the running local backend with a harmless event type: correctly signed → 200 `received`, wrong signature → 400, no signature → 400. Not checked: that the Stripe endpoint URL points at the current public tunnel, and a real card payment. Card payment still not built: website needs `@stripe/stripe-js` + `@stripe/react-stripe-js` (install was blocked by the tool permission check, waiting for the owner) and a publishable key `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY` (none in any env file); the customer app method is undecided (Q-37). Admin dashboard needs nothing new (mark as paid, reminder, void, payment history are wired).

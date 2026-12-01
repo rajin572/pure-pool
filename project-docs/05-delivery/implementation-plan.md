@@ -63,7 +63,7 @@ The customer app (**CA**, `purepool_main_app/`) and the technician app (**TA**, 
 | [05](tasks/05-team.md) Team | — | Testing (Home built 2026-11-30; location heartbeat waits for Q-39) |
 | [06](tasks/06-pools.md) Pools | Testing (5, built 2026-11-30) | Testing (4 of 5 rows + visit context + pool picker, built 2026-11-30; equipment writes need an IN_PROGRESS visit) |
 | [07](tasks/07-sales.md) Sales | Testing (8 of 10 rows: contracts, quotes, plan line; PDF waits for Q-38) | Testing (1: `POST /quotes`, built 2026-11-30) |
-| [08](tasks/08-billing.md) Billing | Testing (2 of 4: invoices list and details; Pay deferred Q-37, PDF Q-38) | — |
+| [08](tasks/08-billing.md) Billing | Testing (3 of 4: list, details, card payment (needs the publishable key); PDF Q-38) | — |
 | [09](tasks/09-field-operations.md) Field Operations | Testing (2 of 2: History and Recent activity) | Testing (8 of 8: schedule, visit flow, report, installation) |
 | [10](tasks/10-service-requests.md) Service Requests | Testing (4 of 4 incl. new Request detail and Cancel) | Testing (1 of 1: `POST /incidents`) |
 | [11](tasks/11-support-ai.md) Support & AI | Testing (new support chat, polling instead of socket Q-40) | Testing (4 of 4, polling instead of socket Q-40) |

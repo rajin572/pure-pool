@@ -9493,6 +9493,10 @@ paths:
       description: 'Customer owner can read approved reports; assigned technician and office may read authorized reports.
 
 
+        Customer view adds `technician {name, avatarUrl}`, `arrivedAt`, `departedAt`, per-chemical `description` and `recommendation`
+        (approved reports only).
+
+
         **Access:** Any authenticated role; resource ownership/assignment checks apply.
 
 
@@ -9645,6 +9649,39 @@ paths:
                       queue:
                         position: 1
                         total: 1
+  /api/v1/visit-reports/{reportId}/pdf:
+    get:
+      tags:
+      - Field Operations
+      summary: Download Visit Report PDF
+      operationId: downloadVisitReportPdf
+      x-consumer: BOTH
+      x-app: CA
+      x-phase: 09
+      x-postman-folder: Field Operations / Reports
+      description: 'PDF of an approved service report. The owning customer may download approved reports only; office may
+        download any report. Add `?inline=true` to display instead of download.
+
+
+        **Access:** CUSTOMER (owner, approved reports) and office roles.
+
+
+        **Endpoint:** `GET /visit-reports/:id/pdf`
+
+
+        **Variables:** `baseUrl`, `reportId`.
+
+
+        **Successful status:** 200 (`application/pdf`).'
+      parameters:
+      - name: reportId
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/visit-reports/{reportId}/review:
     post:
       tags:

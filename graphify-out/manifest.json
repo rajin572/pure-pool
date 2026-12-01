@@ -210,9 +210,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Profile/ProfilePasswordTab.tsx": {
-    "mtime": 1795417239.1543152,
-    "seen": 1795417244.5328996,
-    "ast_hash": "19baf6d93047eb245e260dacd3b1f1f5",
+    "mtime": 1796114626.7142503,
+    "seen": 1796115404.4912732,
+    "ast_hash": "5fc0cde0b5892fb2c1870029fa6c99e0",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Quotes/PhotosSection.tsx": {
@@ -384,9 +384,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Technicians/CreateTechnicianModal.tsx": {
-    "mtime": 1795428962.6454756,
-    "seen": 1795428967.4680376,
-    "ast_hash": "931027272698da427280f4b7653bad10",
+    "mtime": 1796116885.5812523,
+    "seen": 1796116892.8899055,
+    "ast_hash": "79a20c0b7f0705f5f92abc2dae4e589c",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Technicians/EditTechnicianModal.tsx": {
@@ -792,15 +792,15 @@
     "semantic_hash": "2f18a1fb1a5b42852c5c6410f2afe9f3"
   },
   "pure_pool_backoffice_admin_dashboard/src/Routes/ProtectedRoute.tsx": {
-    "mtime": 1795413264.9787955,
-    "seen": 1795413472.4884293,
-    "ast_hash": "62a999d8849d19f9962a677bed8c3fce",
+    "mtime": 1796105044.1423235,
+    "seen": 1796105071.929415,
+    "ast_hash": "33dbd95d39c9da28ccb7095209b37a47",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Routes/Routes.tsx": {
-    "mtime": 1795490628.4947393,
-    "seen": 1796007395.7912576,
-    "ast_hash": "5e74c0a11bd9cc4e2f45b40a4d6e757f",
+    "mtime": 1796105044.1443255,
+    "seen": 1796105071.9294162,
+    "ast_hash": "702f241e4068df14e40644194d5b3aa2",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Routes/admin.route.tsx": {
@@ -888,15 +888,15 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/Auth/SignIn.tsx": {
-    "mtime": 1795409238.6095893,
-    "seen": 1795413472.4884486,
-    "ast_hash": "c315f035694abfc768ed1cf01e7e8c32",
+    "mtime": 1796105044.1433244,
+    "seen": 1796105071.929439,
+    "ast_hash": "5bb98b9b04a91d43ab50b4f64502eb15",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/Auth/UpdatePassword.tsx": {
-    "mtime": 1795408801.9888923,
-    "seen": 1795413472.4884496,
-    "ast_hash": "da823deac272f217badae9a0dec797c3",
+    "mtime": 1796114626.790486,
+    "seen": 1796115404.4914238,
+    "ast_hash": "4011de781999a2ac952197a4ec05b239",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/Contracts/ContractDetailView.tsx": {
@@ -1044,9 +1044,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/api/baseApi.ts": {
-    "mtime": 1795417204.6729248,
-    "seen": 1796007395.7913582,
-    "ast_hash": "88d4566edb965e18cc06a7901ee9766d",
+    "mtime": 1796105044.1433244,
+    "seen": 1796105071.929483,
+    "ast_hash": "8c3a5bf4f9eb84c3a98af91f8dd10b30",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/auth/authApi.ts": {
@@ -1266,9 +1266,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/technician.type.ts": {
-    "mtime": 1795429185.2359004,
-    "seen": 1795429191.841006,
-    "ast_hash": "d8485e5b1a15e4eef0843d7b57430457",
+    "mtime": 1796100846.7679305,
+    "seen": 1796100857.3709574,
+    "ast_hash": "3721f1139846e36cd5b4747759c151bc",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/utils/ImagePreviewer.tsx": {
@@ -1362,16 +1362,16 @@
     "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
   },
   "pure_pool_backoffice_website/next.config.ts": {
-    "mtime": 1786332963.6019378,
-    "seen": 1795345431.6239274,
-    "ast_hash": "56596a9be77f54be9955013b03fbe916",
-    "semantic_hash": "56596a9be77f54be9955013b03fbe916"
+    "mtime": 1796102188.7711847,
+    "seen": 1796102202.4960563,
+    "ast_hash": "ad08bffa817f3cdbb569f658eba87881",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/package.json": {
-    "mtime": 1792040772.6282494,
-    "seen": 1795345431.6239283,
-    "ast_hash": "340a0f3b440dabeda634083f0fe5ef6f",
-    "semantic_hash": "340a0f3b440dabeda634083f0fe5ef6f"
+    "mtime": 1796098514.7760787,
+    "seen": 1796098666.0058696,
+    "ast_hash": "cae7369c655661ef5b85b39b60355fcd",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/postcss.config.mjs": {
     "mtime": 1786251886.335867,
@@ -1445,23 +1445,11 @@
     "ast_hash": "a1543bc14a8c144e77388367ca6b42bb",
     "semantic_hash": "a1543bc14a8c144e77388367ca6b42bb"
   },
-  "pure_pool_backoffice_website/src/app/(auth)/signup/page.tsx": {
-    "mtime": 1792040017.4045875,
-    "seen": 1795345431.6239398,
-    "ast_hash": "88a9f494244cfc855902181b33d71184",
-    "semantic_hash": "88a9f494244cfc855902181b33d71184"
-  },
   "pure_pool_backoffice_website/src/app/(mainLayout)/about-us/page.tsx": {
     "mtime": 1789792548.2030387,
     "seen": 1795345431.6239424,
     "ast_hash": "15ae2c24a3eae51db162c89776838e23",
     "semantic_hash": "15ae2c24a3eae51db162c89776838e23"
-  },
-  "pure_pool_backoffice_website/src/app/(mainLayout)/billing/page.tsx": {
-    "mtime": 1795489674.1297226,
-    "seen": 1795489675.763768,
-    "ast_hash": "a85f879e2724cb1d0373e4a640faeaeb",
-    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/app/(mainLayout)/documents/page.tsx": {
     "mtime": 1795430141.8754637,
@@ -1488,15 +1476,15 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/app/(mainLayout)/my-pool/page.tsx": {
-    "mtime": 1795429674.191476,
-    "seen": 1795429678.2878137,
-    "ast_hash": "428e431b2a1739c20950b8c75a73196f",
+    "mtime": 1796105158.1089842,
+    "seen": 1796105418.6943598,
+    "ast_hash": "ade257f52bc4a57c6a7087cdc6344a07",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/app/(mainLayout)/page.tsx": {
-    "mtime": 1795409127.891338,
-    "seen": 1795413472.488582,
-    "ast_hash": "5abda3746cfff4367dd78ea5e448c969",
+    "mtime": 1796105158.1079817,
+    "seen": 1796105418.6943617,
+    "ast_hash": "77df28e7dd74da462537dcd5d168eb26",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/app/(mainLayout)/pool-settings/page.tsx": {
@@ -1554,10 +1542,10 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/app/sitemap.ts": {
-    "mtime": 1789788668.7357266,
-    "seen": 1795345431.6239574,
-    "ast_hash": "8364c314fb435c0f5867a64dd68fdb8d",
-    "semantic_hash": "8364c314fb435c0f5867a64dd68fdb8d"
+    "mtime": 1796114161.684731,
+    "seen": 1796114507.1682155,
+    "ast_hash": "bc59357fbaa35debcb464dc969ebf4e3",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/aboutpage/AboutDifferentSection.tsx": {
     "mtime": 1789792548.0831146,
@@ -1746,9 +1734,9 @@
     "semantic_hash": "8d5d939d4f36acbeb7219febd6e03b9e"
   },
   "pure_pool_backoffice_website/src/components/help-center/SendMessageForm.tsx": {
-    "mtime": 1795495544.7167187,
-    "seen": 1795495549.8919182,
-    "ast_hash": "bbab6751d6c2bf531d4f9b78315b227b",
+    "mtime": 1796116866.5252316,
+    "seen": 1796116876.4286277,
+    "ast_hash": "786b2d959bb44a07cf201a3805a0618e",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/help-center/index.ts": {
@@ -1764,16 +1752,16 @@
     "semantic_hash": "3527e70fd711104baa1609150d50e060"
   },
   "pure_pool_backoffice_website/src/components/homepage/GetStartedSection.tsx": {
-    "mtime": 1792040596.0540364,
-    "seen": 1795345431.623994,
-    "ast_hash": "f79fb7c48ff6de5e434ff63abe2a4c3b",
-    "semantic_hash": "f79fb7c48ff6de5e434ff63abe2a4c3b"
+    "mtime": 1796105158.1089842,
+    "seen": 1796105418.694422,
+    "ast_hash": "3cef544ed08ae2293a0fe92b8f57451f",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/homepage/GettingStartedSection.tsx": {
-    "mtime": 1792040609.2287202,
-    "seen": 1795345431.623995,
-    "ast_hash": "8f85f44f09bdbf92717ce98f564545f4",
-    "semantic_hash": "8f85f44f09bdbf92717ce98f564545f4"
+    "mtime": 1796105158.1099842,
+    "seen": 1796105418.6944232,
+    "ast_hash": "7c88d8b650d63e9c7746396785f3b026",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/homepage/HeroSection.tsx": {
     "mtime": 1792040622.572992,
@@ -1800,15 +1788,9 @@
     "semantic_hash": "1939ff7aaa911bc201ee3e6ac56ee88a"
   },
   "pure_pool_backoffice_website/src/components/homepage/QuestionsSection.tsx": {
-    "mtime": 1792040691.3178608,
-    "seen": 1795345431.6239996,
-    "ast_hash": "3e1c67a45dd6868226e78459f7acb4db",
-    "semantic_hash": "3e1c67a45dd6868226e78459f7acb4db"
-  },
-  "pure_pool_backoffice_website/src/components/homepage/QuoteRequestModal.tsx": {
-    "mtime": 1795428344.954942,
-    "seen": 1795428348.9600658,
-    "ast_hash": "faf8629de593050aa0de3de6dacf0ff9",
+    "mtime": 1796105158.1079817,
+    "seen": 1796105418.6944294,
+    "ast_hash": "8e789c4eb355a0e1508b8dd2a1dfd0b8",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/homepage/WhatWeDoSection.tsx": {
@@ -1818,21 +1800,21 @@
     "semantic_hash": "7eb2fd306816e0e3190d29d777d8a872"
   },
   "pure_pool_backoffice_website/src/components/homepage/index.ts": {
-    "mtime": 1789809373.107873,
-    "seen": 1795345431.6240022,
-    "ast_hash": "d565828bb7fe3c1e3facee942829ed91",
-    "semantic_hash": "d565828bb7fe3c1e3facee942829ed91"
+    "mtime": 1796116867.7640896,
+    "seen": 1796116876.4286413,
+    "ast_hash": "9487e9eca71839845694451293c00a2d",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/invoices/InvoiceViewModal.tsx": {
-    "mtime": 1795489670.8773715,
-    "seen": 1795489675.763856,
-    "ast_hash": "893e65e115927577e236c185e385a1b2",
+    "mtime": 1796098783.390633,
+    "seen": 1796098792.3919194,
+    "ast_hash": "cf5f5141cebdd98ccebc04b524a35e6f",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/invoices/InvoicesClient.tsx": {
-    "mtime": 1795489628.0426927,
-    "seen": 1795489632.5250828,
-    "ast_hash": "6a3eae27d67c10d358713304b6fb7ced",
+    "mtime": 1796098784.060828,
+    "seen": 1796098792.3919215,
+    "ast_hash": "1261c7075e71d1e056ddcda3ea4c519e",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/invoices/InvoicesHeader.tsx": {
@@ -1944,9 +1926,9 @@
     "semantic_hash": "d5a61201c7f27fd9c3f0733ff949a312"
   },
   "pure_pool_backoffice_website/src/components/onboarding/Step1Location.tsx": {
-    "mtime": 1795417058.5056715,
-    "seen": 1795417064.3610504,
-    "ast_hash": "226935c081e6a2ceca5f29461d3a8a60",
+    "mtime": 1796105196.3727272,
+    "seen": 1796105418.6944623,
+    "ast_hash": "bad32b44a08c2142850c882f42674ec7",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/onboarding/Step2Specifications.tsx": {
@@ -2064,9 +2046,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/profile/ProfileDropdown.tsx": {
-    "mtime": 1795423765.2155466,
-    "seen": 1795423771.3277507,
-    "ast_hash": "07713332f6ccd11dca50a8ca0dee53f2",
+    "mtime": 1796114161.684731,
+    "seen": 1796114507.1683288,
+    "ast_hash": "7a226d02dd834c0e35bf2172a82c8e49",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/profile/UpdatePasswordModal.tsx": {
@@ -2214,15 +2196,15 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/shared/Footer.tsx": {
-    "mtime": 1792058859.3509269,
-    "seen": 1795345431.6240683,
-    "ast_hash": "5cacb92dc879a20975746248107feba7",
-    "semantic_hash": "5cacb92dc879a20975746248107feba7"
+    "mtime": 1796114153.0224063,
+    "seen": 1796114160.5956125,
+    "ast_hash": "984d75c4797a442ba56a85af41f2f0bb",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/shared/Navbar.tsx": {
-    "mtime": 1795423765.804497,
-    "seen": 1795423771.3277893,
-    "ast_hash": "a9e3b72d3822ff5db6d1cbad4207090e",
+    "mtime": 1796102189.0189073,
+    "seen": 1796102202.4962935,
+    "ast_hash": "1d33fe55e46edb1e4965c6489a2230a0",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/shared/RichTextEditor.tsx": {
@@ -2394,10 +2376,10 @@
     "semantic_hash": "e7705d54eb7d35ec0a4407b4b5dcaf28"
   },
   "pure_pool_backoffice_website/src/components/ui/CustomUi/SpinLoader.tsx": {
-    "mtime": 1782023748.2328832,
-    "seen": 1795345431.6241045,
-    "ast_hash": "0f555594b0e2b698827c03a30ea25ff2",
-    "semantic_hash": "0f555594b0e2b698827c03a30ea25ff2"
+    "mtime": 1796105113.9324985,
+    "seen": 1796105123.040558,
+    "ast_hash": "24293ac4269bf33eac031ad51237c222",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/ui/CustomUi/animation/ChromaticLens.tsx": {
     "mtime": 1789461914.9674938,
@@ -2766,27 +2748,27 @@
     "semantic_hash": "dadb5de6e1e3f3cf2a88177c7987b901"
   },
   "pure_pool_backoffice_website/src/service/AuthService/AuthServiceApi.ts": {
-    "mtime": 1795416797.0850885,
-    "seen": 1795416802.0748265,
-    "ast_hash": "3265010d779ca50426542b0556dbedc1",
+    "mtime": 1796114626.7572558,
+    "seen": 1796115404.4918592,
+    "ast_hash": "c1cd68261742ae95b933c74fdb4d04bd",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/BillingService/BillingServiceApi.ts": {
-    "mtime": 1795489608.712255,
-    "seen": 1795489613.2120302,
-    "ast_hash": "9a6288d2d2f4948b4af2705303453c1f",
+    "mtime": 1796098782.636078,
+    "seen": 1796098792.3921235,
+    "ast_hash": "f95b109c76720a6270f953580c7fbf5d",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/ChatService/ChatServiceApi.ts": {
-    "mtime": 1795495389.4830842,
-    "seen": 1795495394.3912907,
-    "ast_hash": "6b29b2b7dc96149339ad617a207262d1",
+    "mtime": 1796114121.771482,
+    "seen": 1796114160.5958698,
+    "ast_hash": "243e9654b6d5a5f2f8fffcf2d63ac9c5",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/DocumentsService/DocumentsServiceApi.ts": {
-    "mtime": 1795430077.3166406,
-    "seen": 1795430082.3617184,
-    "ast_hash": "c9ec97307dd90bb1fa70ac6677606e9a",
+    "mtime": 1796114037.4558988,
+    "seen": 1796114062.660645,
+    "ast_hash": "17f4f7db56ba7f0c2c433a187ae0bd5d",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/HelpCenterService/HelpCenterServiceApi.ts": {
@@ -2796,15 +2778,15 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/MyPoolService/MyPoolServiceApi.ts": {
-    "mtime": 1795429436.5371742,
-    "seen": 1795429441.6279552,
-    "ast_hash": "9e08168bad86502f9187b1f931a4a28b",
+    "mtime": 1796114037.4558988,
+    "seen": 1796114062.660649,
+    "ast_hash": "4199defdff44a7199cf9cbb541175dc4",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/OnboardingService/OnboardingServiceApi.ts": {
-    "mtime": 1795416986.7107227,
-    "seen": 1795416991.5353887,
-    "ast_hash": "bf9790eaa111fa568a496e2cdc09cf90",
+    "mtime": 1796105104.7098324,
+    "seen": 1796105123.0406518,
+    "ast_hash": "9500b69458b020fa964714427286fc93",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/PoolSettingsService/PoolSettingsServiceApi.ts": {
@@ -2916,9 +2898,9 @@
     "semantic_hash": ""
   },
   "Pure Pool API.postman_collection.json": {
-    "mtime": 1795403525.3161376,
-    "seen": 1795413472.488117,
-    "ast_hash": "752a9a899ec58dff1e427633928241c7",
+    "mtime": 1796114082.862797,
+    "seen": 1796114088.157232,
+    "ast_hash": "b2f43046abeffe58f8c2069f3bbbf1ad",
     "semantic_hash": ""
   },
   "backend_purepool/.claude/settings.json": {
@@ -2940,9 +2922,9 @@
     "semantic_hash": ""
   },
   "backend_purepool/postman/Pure_Pool_API.postman_collection.json": {
-    "mtime": 1795402701.8070362,
-    "seen": 1795413472.488124,
-    "ast_hash": "716a823344a05b2974124114585fdaa0",
+    "mtime": 1796114082.850254,
+    "seen": 1796114088.1573389,
+    "ast_hash": "ebed7c32892dea605627a15ecec21b1a",
     "semantic_hash": ""
   },
   "backend_purepool/postman/Pure_Pool_Local.postman_environment.json": {
@@ -2988,549 +2970,549 @@
     "semantic_hash": ""
   },
   "backend_purepool/src/app.js": {
-    "mtime": 1795402701.8090358,
-    "seen": 1795413472.4881344,
-    "ast_hash": "281b753fdfe1bea810215318123afb4b",
+    "mtime": 1796114062.673452,
+    "seen": 1796114077.7930999,
+    "ast_hash": "75fc2d4c120813756b75ebc2afb27fa9",
     "semantic_hash": ""
   },
   "backend_purepool/src/config/env.js": {
-    "mtime": 1795402701.8100362,
-    "seen": 1795413472.4881353,
-    "ast_hash": "a5407838b6c3fa7fe9abb869cec67b39",
+    "mtime": 1796114062.6914518,
+    "seen": 1796114077.7931013,
+    "ast_hash": "4957b578a1af956b74d9cd7b120fed05",
     "semantic_hash": ""
   },
   "backend_purepool/src/config/roles.js": {
-    "mtime": 1795402701.8100362,
-    "seen": 1795413472.4881365,
-    "ast_hash": "504ccaeba2ebd6fd69fbab1db67665dd",
+    "mtime": 1796114062.6954532,
+    "seen": 1796114077.7931027,
+    "ast_hash": "aa165074843a08c85c3b7a040cfb17c1",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/admin.controller.js": {
-    "mtime": 1795402701.8100362,
-    "seen": 1795413472.4881377,
-    "ast_hash": "010f3cae3de11f260bc080f222ebd840",
+    "mtime": 1796114062.70245,
+    "seen": 1796114077.7931042,
+    "ast_hash": "23dd57436a1cd9b437feb65f6ebe1c83",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/auth.controller.js": {
-    "mtime": 1795402701.8100362,
-    "seen": 1795413472.4881387,
-    "ast_hash": "1aed6c6fd0b9eb62b616de779c0166a1",
+    "mtime": 1796114062.7064524,
+    "seen": 1796114077.7931058,
+    "ast_hash": "dd0a7452151130b03a4507383b39e0b6",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/billing.controller.js": {
-    "mtime": 1795402701.8100362,
-    "seen": 1795413472.4881399,
-    "ast_hash": "c53fcbd3ed821451257aa6583619b855",
+    "mtime": 1796114062.7114496,
+    "seen": 1796114077.7931073,
+    "ast_hash": "d76cd392928515b2126a892550d7b5cb",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/catalog.controller.js": {
-    "mtime": 1795402701.8100362,
-    "seen": 1795413472.488141,
-    "ast_hash": "b8eb03fa74de3461063ef485ddb6d8a4",
+    "mtime": 1796114062.7144506,
+    "seen": 1796114077.7931085,
+    "ast_hash": "eb463e7f868d95d49c816f9fd938c4f2",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/customers.controller.js": {
-    "mtime": 1795402701.8100362,
-    "seen": 1795413472.4881423,
-    "ast_hash": "901e45bf0f404dec7e16cf98c8e6fef6",
+    "mtime": 1796114062.71745,
+    "seen": 1796114077.7931094,
+    "ast_hash": "62fee0bf4a4121aea6bd83bba80cf1a5",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/pools.controller.js": {
-    "mtime": 1795402701.8110356,
-    "seen": 1795413472.4881437,
-    "ast_hash": "261124dc7dd88a3aa6f9208d073b51ec",
+    "mtime": 1796114062.7214575,
+    "seen": 1796114077.7931106,
+    "ast_hash": "1c5a5767ddc0e753678f33204d6a3244",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/requests.controller.js": {
-    "mtime": 1795402701.8110356,
-    "seen": 1795413472.4881446,
-    "ast_hash": "1fffde4eb4515a9d0606329f7edf8cb7",
+    "mtime": 1796114062.7254586,
+    "seen": 1796114077.7931118,
+    "ast_hash": "108858238fd9bc959a11527328d70680",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/sales.controller.js": {
-    "mtime": 1795402701.8110356,
-    "seen": 1795413472.4881456,
-    "ast_hash": "166b8eef4d344935cc3f7488e92ac7b6",
+    "mtime": 1796114062.7294571,
+    "seen": 1796114077.793113,
+    "ast_hash": "39f46e2593a26720c56815b9bb4ed7a1",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/support.controller.js": {
-    "mtime": 1795402701.8110356,
-    "seen": 1795413472.488147,
-    "ast_hash": "93a10f5d6b47036d159999192dc06c0e",
+    "mtime": 1796114062.7334602,
+    "seen": 1796114077.7931142,
+    "ast_hash": "fc35bd57cbc270ee171441f8dfd16578",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/visits.controller.js": {
-    "mtime": 1795402701.8110356,
-    "seen": 1795413472.488148,
-    "ast_hash": "07904520b2bb4de5f6d6b8352e627c71",
+    "mtime": 1796114062.7366948,
+    "seen": 1796114077.7931151,
+    "ast_hash": "ea84c6bc5d66cac0d10c3e308c86177f",
     "semantic_hash": ""
   },
   "backend_purepool/src/errors/app-error.js": {
-    "mtime": 1795402701.8110356,
-    "seen": 1795413472.488149,
-    "ast_hash": "00973d646a1491f6a4196968515be2c0",
+    "mtime": 1796114062.7466981,
+    "seen": 1796114077.793116,
+    "ast_hash": "1f4869654f8aed7af3e65d467eaad023",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/account-status.js": {
-    "mtime": 1795402701.8120356,
-    "seen": 1795413472.4881504,
-    "ast_hash": "19597e53dbc8ec5bb257943d088ca54b",
+    "mtime": 1796114062.7547011,
+    "seen": 1796114077.7931178,
+    "ast_hash": "89d55c7414b2a28acc5a5b9624492002",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/auth.js": {
-    "mtime": 1795402701.8120356,
-    "seen": 1795413472.4881516,
-    "ast_hash": "ae844cd558a7de24fc5d98584d4364b0",
+    "mtime": 1796114062.7647016,
+    "seen": 1796114077.7931187,
+    "ast_hash": "561785d1355a74d1d62216f28650b4a9",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/error.js": {
-    "mtime": 1795402701.812035,
-    "seen": 1796007395.7907236,
-    "ast_hash": "aa3bdb0b0e5ea375edc65ee8bf398e03",
+    "mtime": 1796114062.7682076,
+    "seen": 1796114077.7931197,
+    "ast_hash": "ad666a0617d2ead8b5d7e0a239ad7826",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/input.js": {
-    "mtime": 1795402701.8120356,
-    "seen": 1795413472.4881537,
-    "ast_hash": "85bae8a61c1dc3d435f2cf87d7f0e74e",
+    "mtime": 1796114062.7712152,
+    "seen": 1796114077.793121,
+    "ast_hash": "4f485a85ecf8bf0970f7d8613e5ab506",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/upload.js": {
-    "mtime": 1795402701.8120356,
-    "seen": 1795413472.488155,
-    "ast_hash": "f4b0e68c1a822572fc101184adfc87bb",
+    "mtime": 1796114062.775214,
+    "seen": 1796114077.793122,
+    "ast_hash": "124c206eafea110aa19445cea62e271e",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/validate.js": {
-    "mtime": 1795402701.8120356,
-    "seen": 1795413472.4881558,
-    "ast_hash": "f124bea9b901ce8da1aa7d56e31234d0",
+    "mtime": 1796114062.779216,
+    "seen": 1796114077.793123,
+    "ast_hash": "03f4b937d6f20af9afe19d9e35650a50",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/workflow-validation.js": {
-    "mtime": 1795402701.813037,
-    "seen": 1795413472.488157,
-    "ast_hash": "c28b5499058f5c3fe6ed9b3720708558",
+    "mtime": 1796114062.8202167,
+    "seen": 1796114077.7931242,
+    "ast_hash": "fd1ea2a6d91cef31b36a56d528606eda",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/accounts.model.js": {
-    "mtime": 1795402701.813037,
-    "seen": 1795413472.488158,
-    "ast_hash": "a9fd168e2de0641c5b829c9ce949bd15",
+    "mtime": 1796114062.831223,
+    "seen": 1796114077.7931254,
+    "ast_hash": "ebf0953e47ba0072f05f13cbcd294706",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/admin.model.js": {
-    "mtime": 1795402701.813037,
-    "seen": 1795413472.488159,
-    "ast_hash": "3c5c0cb046baeec1995818299fb20e66",
+    "mtime": 1796114062.834225,
+    "seen": 1796114077.7931263,
+    "ast_hash": "061e581d5a1ff4d12a1a9ce5cad6fd89",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/billing.model.js": {
-    "mtime": 1795402701.813037,
-    "seen": 1795413472.48816,
-    "ast_hash": "2c59df94d97218c8ef3d480cdf118de8",
+    "mtime": 1796114062.8407412,
+    "seen": 1796114077.7931278,
+    "ast_hash": "91e604fa9f7915157a1518c25a1b5fe3",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/catalog.model.js": {
-    "mtime": 1795402701.813037,
-    "seen": 1795413472.488161,
-    "ast_hash": "704fc7ec8170746abe4b732af8eae3a7",
+    "mtime": 1796114062.8437405,
+    "seen": 1796114077.7931287,
+    "ast_hash": "34fd709cb08f5cbc42b48d815f18061f",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/index.js": {
-    "mtime": 1795402701.813037,
-    "seen": 1795413472.4881623,
-    "ast_hash": "bf203fccf7df53b14b335e4c3db7d157",
+    "mtime": 1796114062.8467395,
+    "seen": 1796114077.7931297,
+    "ast_hash": "0fdcd06b8413c4e2a2560180bdcd99fa",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/pools.model.js": {
-    "mtime": 1795402701.813037,
-    "seen": 1795413472.4881632,
-    "ast_hash": "fb39d20517f42c9f37c0eeec5eef96ff",
+    "mtime": 1796114062.8517394,
+    "seen": 1796114077.793131,
+    "ast_hash": "b16a81d2ce21136c1356123badbe83db",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/requests.model.js": {
-    "mtime": 1795402701.8145397,
-    "seen": 1795413472.4881644,
-    "ast_hash": "a7e6398fd247563875dda4f388d89833",
+    "mtime": 1796114062.8557415,
+    "seen": 1796114077.793132,
+    "ast_hash": "d789e6d0560ccea06f9ddcbe8b6bebae",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/sales.model.js": {
-    "mtime": 1795402701.8145397,
-    "seen": 1795413472.4881654,
-    "ast_hash": "94d92fd024edb5b6e6ceb18a810554cd",
+    "mtime": 1796114062.8617404,
+    "seen": 1796114077.793133,
+    "ast_hash": "76e8a0b90d7ba72f77e00c6bbf14db3a",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/schema.js": {
-    "mtime": 1795402701.8145397,
-    "seen": 1795413472.4881663,
-    "ast_hash": "5d30109551c886749b4fe64decbec1d2",
+    "mtime": 1796114062.8657396,
+    "seen": 1796114077.793134,
+    "ast_hash": "17687fde0c19aca9a755f1b20df1bfca",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/support.model.js": {
-    "mtime": 1795402701.8145397,
-    "seen": 1795413472.4881678,
-    "ast_hash": "1f8519552669f74f5682283b31daccda",
+    "mtime": 1796114062.8707392,
+    "seen": 1796114077.7931354,
+    "ast_hash": "feba84a78b363cf811f6bb7315e316af",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/visits.model.js": {
-    "mtime": 1795402701.8145397,
-    "seen": 1795413472.4881687,
-    "ast_hash": "1cc805733938c594e912602736512f9e",
+    "mtime": 1796114062.8787427,
+    "seen": 1796114077.7931361,
+    "ast_hash": "caa1772c05041f50b9436c810acfcbe8",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/admin.routes.js": {
-    "mtime": 1795402701.8155456,
-    "seen": 1795413472.4881697,
-    "ast_hash": "9c91f4d59180194b429ea8106c4c341f",
+    "mtime": 1796114062.8837428,
+    "seen": 1796114077.7931373,
+    "ast_hash": "b7a135adedc7c05f5d6ee50864f2351a",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/auth.routes.js": {
-    "mtime": 1795402701.8155456,
-    "seen": 1795413472.4881704,
-    "ast_hash": "1cef43188292d80647094b307126f07d",
+    "mtime": 1796114626.65635,
+    "seen": 1796115404.4911106,
+    "ast_hash": "a642adfcdf1779f38c93cc649e346048",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/billing.routes.js": {
-    "mtime": 1795402701.8161092,
-    "seen": 1795413472.4881716,
-    "ast_hash": "7442292616b27c48a44edc8192710984",
+    "mtime": 1796114062.8927395,
+    "seen": 1796114077.7931395,
+    "ast_hash": "b630f6a6d07f98564413f40e4f365ba8",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/catalog.routes.js": {
-    "mtime": 1795402701.8161092,
-    "seen": 1795413472.4881725,
-    "ast_hash": "a93bdb523eef1828b2e82880b2c29e0c",
+    "mtime": 1796114062.896742,
+    "seen": 1796114077.7931406,
+    "ast_hash": "e1113a30fba9138cb527a31b1bda5ba6",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/customers.routes.js": {
-    "mtime": 1795402701.8161092,
-    "seen": 1795413472.4881737,
-    "ast_hash": "ad0ad0ba15284481737c4995dc879bcd",
+    "mtime": 1796114062.90174,
+    "seen": 1796114077.7931418,
+    "ast_hash": "c8909a086b3b642cd183a589721b6abf",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/index.js": {
-    "mtime": 1795402701.8161092,
-    "seen": 1795413472.4881747,
-    "ast_hash": "d8341bf5a9c1557873a3d68beb9e562c",
+    "mtime": 1796114062.9037406,
+    "seen": 1796114077.793143,
+    "ast_hash": "b27bf17111cd1a9b46421552f440f715",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/pools.routes.js": {
-    "mtime": 1795402701.8161092,
-    "seen": 1795413472.4881756,
-    "ast_hash": "4180d82d158faa814b1f06a40b07d67b",
+    "mtime": 1796114062.9067416,
+    "seen": 1796114077.793144,
+    "ast_hash": "287ede054256da8b6499d7d5ed11ac83",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/requests.routes.js": {
-    "mtime": 1795402701.817114,
-    "seen": 1795413472.4881768,
-    "ast_hash": "cd886787a2d910caafcbc8166817e562",
+    "mtime": 1796114062.9107406,
+    "seen": 1796114077.7931452,
+    "ast_hash": "23145fb2e9ddfa9c674016f4a0da5801",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/sales.routes.js": {
-    "mtime": 1795402701.817114,
-    "seen": 1795413472.488178,
-    "ast_hash": "14cf1e022bcb2effacd69b2ef97e77e6",
+    "mtime": 1796114062.9137404,
+    "seen": 1796114077.7931461,
+    "ast_hash": "5c085f2cf699f0d08e8cc0b1bba04429",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/shared.js": {
-    "mtime": 1795402701.817114,
-    "seen": 1795413472.4881792,
-    "ast_hash": "f634f02faa016796302de2d318b72d99",
+    "mtime": 1796114062.9167414,
+    "seen": 1796114077.7931468,
+    "ast_hash": "5122683ec98b23aa7944b5368c62c24a",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/support.routes.js": {
-    "mtime": 1795402701.817114,
-    "seen": 1795413472.4881802,
-    "ast_hash": "4c852afd90e69c74ffd69fcbd7cd534a",
+    "mtime": 1796114062.9197404,
+    "seen": 1796114077.7931485,
+    "ast_hash": "9d7457eba0125d0c0adc9fd7904e04d6",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/visits.routes.js": {
-    "mtime": 1795402701.817114,
-    "seen": 1795413472.4881814,
-    "ast_hash": "3dda488c7b37eb4c8a35c55ea279eead",
+    "mtime": 1796114062.9227512,
+    "seen": 1796114077.7931495,
+    "ast_hash": "8f23893f1e1fa37a5fd6a81d0a47392a",
     "semantic_hash": ""
   },
   "backend_purepool/src/server.js": {
-    "mtime": 1795402701.8181136,
-    "seen": 1796007395.7907882,
-    "ast_hash": "47788915e3dec9af7d283b033b87c97c",
+    "mtime": 1796114062.9297483,
+    "seen": 1796114077.7931504,
+    "ast_hash": "caaaa16ce306fe1d4ce52c1c42cb55b8",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/activation.service.js": {
-    "mtime": 1795402701.8184245,
-    "seen": 1795413472.4881833,
-    "ast_hash": "90702b20ae4e065f2b9aa0a6bac1562d",
+    "mtime": 1796114062.948259,
+    "seen": 1796114077.7931514,
+    "ast_hash": "efcff6242ab070b18c61c54e99846482",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/admin.service.js": {
-    "mtime": 1795402701.8184245,
-    "seen": 1795413472.4881842,
-    "ast_hash": "d00a4ed820e687d792f7d9ebf0711dc9",
+    "mtime": 1796114062.9602618,
+    "seen": 1796114077.7931526,
+    "ast_hash": "15ac0eae8e3701f715993ff234af683e",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/auth.service.js": {
-    "mtime": 1795402701.8184245,
-    "seen": 1795413472.4881856,
-    "ast_hash": "d5eb8c2653d35cc817525264f452111e",
+    "mtime": 1796114062.9972625,
+    "seen": 1796114077.7931535,
+    "ast_hash": "a4646c7793c2a8c47b59897e76debc53",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/auto-assignment.service.js": {
-    "mtime": 1795402701.8184245,
-    "seen": 1795413472.4881866,
-    "ast_hash": "62d3dfe0bdfaf23d60738e394b23fd24",
+    "mtime": 1796114063.009262,
+    "seen": 1796114077.7931547,
+    "ast_hash": "2bc518748cfd50125734a7763bb483d6",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/billing.service.js": {
-    "mtime": 1795402701.8195431,
-    "seen": 1795413472.4881873,
-    "ast_hash": "514d6d0c2c7478e89ce7cc44cee3841c",
+    "mtime": 1796114063.0357776,
+    "seen": 1796114077.793156,
+    "ast_hash": "f60ff55f725960eebf8c346ccaa2d476",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/catalog.service.js": {
-    "mtime": 1795402701.8195431,
-    "seen": 1795413472.4881885,
-    "ast_hash": "b80dc169e4917072c821b54a022f5b6e",
+    "mtime": 1796114063.0507822,
+    "seen": 1796114077.7931569,
+    "ast_hash": "7b11125e18aced336637bb80d3a2544c",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/customers.service.js": {
-    "mtime": 1795402701.8195431,
-    "seen": 1795413472.4881892,
-    "ast_hash": "8aa672c2d55d0899ad0b66f49d1ba3c6",
+    "mtime": 1796114063.079787,
+    "seen": 1796114077.7931578,
+    "ast_hash": "c53538558ca189dcf8f1bbe3d8b1c1a7",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/housekeeping.service.js": {
-    "mtime": 1795402701.8195431,
-    "seen": 1795413472.4881904,
-    "ast_hash": "bbca5cc9e6704b221c5f9307703e46f7",
+    "mtime": 1796114063.0857859,
+    "seen": 1796114077.793159,
+    "ast_hash": "9442eb8af3fc1d0e6448cc359e3cb4f1",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/pools.service.js": {
-    "mtime": 1795402701.8205485,
-    "seen": 1795413472.4881916,
-    "ast_hash": "d9462eb14734d5aa00986e536cd81638",
+    "mtime": 1796114063.1127841,
+    "seen": 1796114077.79316,
+    "ast_hash": "1a9755ddd4116c75ac99cbfbbe684cfc",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/providers/mail.js": {
-    "mtime": 1795402701.8205488,
-    "seen": 1796007395.79081,
-    "ast_hash": "d7954b315fa21256f44a4b8eb55c7b6d",
+    "mtime": 1796114063.1177816,
+    "seen": 1796114077.793161,
+    "ast_hash": "8abe9a1539285e074ad30fe982de23e6",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/providers/stripe.js": {
-    "mtime": 1795402701.8205485,
-    "seen": 1795413472.4881935,
-    "ast_hash": "551defd80d1561d15e1100bea37653bc",
+    "mtime": 1796114063.1207824,
+    "seen": 1796114077.7931623,
+    "ast_hash": "072abd0d980628627f658dc69e2a40f5",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/requests.service.js": {
-    "mtime": 1795402701.8205485,
-    "seen": 1795413472.4881947,
-    "ast_hash": "655bf4f637105e60edbc3e607a7a076b",
+    "mtime": 1796114063.1422968,
+    "seen": 1796114077.7931635,
+    "ast_hash": "1330ab38dab89f352cd0be0730a605b1",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/sales.service.js": {
-    "mtime": 1795402701.8205485,
-    "seen": 1795413472.4881957,
-    "ast_hash": "25d87a030a29a372a9770b6bf35ef8e3",
+    "mtime": 1796114063.1803012,
+    "seen": 1796114077.7931643,
+    "ast_hash": "b1c333acfc1bdf541b460d58dda33bbe",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/scheduling.service.js": {
-    "mtime": 1795402701.8205485,
-    "seen": 1795413472.4881966,
-    "ast_hash": "3936251a7f86ecb9b58c04bfc9e10499",
+    "mtime": 1796114063.1932955,
+    "seen": 1796114077.7931652,
+    "ast_hash": "4c1185b283126b1b3e68e06c16be1dce",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/settlement.service.js": {
-    "mtime": 1795402701.8205485,
-    "seen": 1795413472.4881976,
-    "ast_hash": "ba8fa79733c96c71c4d3fabb3ff51926",
+    "mtime": 1796114063.1972942,
+    "seen": 1796114077.7931669,
+    "ast_hash": "0d7fdf2d403dabc91f5a4cf3923f5557",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/access.js": {
-    "mtime": 1795402701.8220522,
-    "seen": 1795413472.4881988,
-    "ast_hash": "76fe8646c9b51316735751bb64437375",
+    "mtime": 1796114063.2022967,
+    "seen": 1796114077.7931678,
+    "ast_hash": "6a1867664aa8aa55f9e794d8dae0b13c",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/activity.js": {
-    "mtime": 1795402701.8220522,
-    "seen": 1795413472.4881997,
-    "ast_hash": "e3f113b7e04c5e8c233aa45d31cd6a4b",
+    "mtime": 1796114063.2072947,
+    "seen": 1796114077.7931688,
+    "ast_hash": "9cabe0d4d07758d1b248db422a805b4f",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/list.js": {
-    "mtime": 1795402701.8220522,
-    "seen": 1795413472.4882007,
-    "ast_hash": "5c27cf7299a7cc8652694c59b7756db0",
+    "mtime": 1796114063.2092986,
+    "seen": 1796114077.79317,
+    "ast_hash": "303e43f190c6331edc8216903ea4a41d",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/policy.js": {
-    "mtime": 1795402701.8220522,
-    "seen": 1795413472.4882016,
-    "ast_hash": "8b5eee99d289dfa7cd915ad66354021e",
+    "mtime": 1796114063.2173,
+    "seen": 1796114077.7931712,
+    "ast_hash": "eff80227b7b815750b0ff4c2a54c8d7d",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/sequence.js": {
-    "mtime": 1795402701.8220522,
-    "seen": 1795413472.4882026,
-    "ast_hash": "bba0883c7b10a6087e41f09971c96271",
+    "mtime": 1796114063.2202995,
+    "seen": 1796114077.7931721,
+    "ast_hash": "6447d0c7d8aeb7eb644de0dbac480b2e",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/water.js": {
-    "mtime": 1795402701.823058,
-    "seen": 1795413472.4882038,
-    "ast_hash": "3a4c20dca4d3a1b913f67763d895c1b9",
+    "mtime": 1796114063.2263074,
+    "seen": 1796114077.7931733,
+    "ast_hash": "54d523cb655f0183bcfafcca1234d9c6",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/support.service.js": {
-    "mtime": 1795402701.823058,
-    "seen": 1795413472.4882047,
-    "ast_hash": "05539dfa84047d84eba3436f4b78a398",
+    "mtime": 1796114063.2508202,
+    "seen": 1796114077.7931743,
+    "ast_hash": "098bf1485d5d5946e2e031390b818f6b",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/visits.service.js": {
-    "mtime": 1795402701.8230577,
-    "seen": 1796007395.7908409,
-    "ast_hash": "0675accf863805b390371b58de0782e9",
+    "mtime": 1796114063.2998292,
+    "seen": 1796114077.7931752,
+    "ast_hash": "eb21d3dc52b3f2b942f222c4b9487ac0",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/api-response.js": {
-    "mtime": 1795402701.823058,
-    "seen": 1795413472.4882069,
-    "ast_hash": "d784d36a0431cbdc317953f851e0745f",
+    "mtime": 1796114063.3038294,
+    "seen": 1796114077.7931764,
+    "ast_hash": "4472ca3f86ea52d343e4ac613f1b4cfc",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/async-handler.js": {
-    "mtime": 1795402701.823058,
-    "seen": 1795413472.488208,
-    "ast_hash": "0122dc933f98e61fb2e01caf5be5656f",
+    "mtime": 1796114063.3058293,
+    "seen": 1796114077.7931774,
+    "ast_hash": "6b3a2dedea22c3efebac38ed19bdf206",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/controller.js": {
-    "mtime": 1795402701.823058,
-    "seen": 1795413472.488209,
-    "ast_hash": "905618507eb7b49117e015107d270452",
+    "mtime": 1796114063.3099532,
+    "seen": 1796114077.7931783,
+    "ast_hash": "fc446f8ea093e84210ee67db483d38a5",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/crypto.js": {
-    "mtime": 1795402701.823058,
-    "seen": 1795413472.48821,
-    "ast_hash": "d15a77937eeef691128dd8a8ec45da21",
+    "mtime": 1796114063.3119538,
+    "seen": 1796114077.7931798,
+    "ast_hash": "d9628de03245bbab073cccf11d0ddfea",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/files.js": {
-    "mtime": 1795402701.824563,
-    "seen": 1795413472.4882112,
-    "ast_hash": "50ae4ac1f4d5d252486961db7822b92f",
+    "mtime": 1796114063.3179529,
+    "seen": 1796114077.7931807,
+    "ast_hash": "5f75207f330720db05cd151c3cd296dd",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/money.js": {
-    "mtime": 1795402701.824563,
-    "seen": 1795413472.488212,
-    "ast_hash": "366fb93705112cd555348e684de5661b",
+    "mtime": 1796114063.3209548,
+    "seen": 1796114077.793182,
+    "ast_hash": "35a526cb70c295f603ce4aa09a6228f9",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/object.js": {
-    "mtime": 1795402701.824563,
-    "seen": 1795413472.488213,
-    "ast_hash": "030a5adf1831cd44169a49eefd6ee978",
+    "mtime": 1796114063.3248713,
+    "seen": 1796114077.793183,
+    "ast_hash": "ccb8f35e943189cfe123ebc389e5e96d",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/pagination.js": {
-    "mtime": 1795402701.824563,
-    "seen": 1795413472.4882143,
-    "ast_hash": "c885075cac2a49a0f1b43e7f613d23b4",
+    "mtime": 1796114063.3278718,
+    "seen": 1796114077.793184,
+    "ast_hash": "7776ad70435edca88cfe32dae1c8779b",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/pdf.js": {
-    "mtime": 1795402701.824563,
-    "seen": 1795413472.4882152,
-    "ast_hash": "930b79dbb0e094635921bd5f9cffdfd3",
+    "mtime": 1796114063.3358724,
+    "seen": 1796114077.793185,
+    "ast_hash": "47a908cadac26d3d876898af3647c1be",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/time.js": {
-    "mtime": 1795402701.824563,
-    "seen": 1795413472.4882164,
-    "ast_hash": "325b914acebf2fd414a59520a6efd5ea",
+    "mtime": 1796114063.3421154,
+    "seen": 1796114077.7931862,
+    "ast_hash": "d689b459d12c6b0e507ae5f1b1ae3e64",
     "semantic_hash": ""
   },
   "backend_purepool/tests/auto-assignment.test.js": {
-    "mtime": 1795402701.8255696,
-    "seen": 1795413472.4882176,
-    "ast_hash": "0ab2634f8ab30a9007194962d84884ac",
+    "mtime": 1796114063.3627977,
+    "seen": 1796114077.7931874,
+    "ast_hash": "ca0890080ad866026ecd46dd86885d7f",
     "semantic_hash": ""
   },
   "backend_purepool/tests/design-flows.test.js": {
-    "mtime": 1795402701.8255696,
-    "seen": 1795413472.4882185,
-    "ast_hash": "39dc5c53fd50352444587e15d91b2404",
+    "mtime": 1796114063.399326,
+    "seen": 1796114077.7931883,
+    "ast_hash": "c86b8285597a0808a42f48951ce1e3ac",
     "semantic_hash": ""
   },
   "backend_purepool/tests/designer-business-rules.test.js": {
-    "mtime": 1795402701.8255696,
-    "seen": 1795413472.4882197,
-    "ast_hash": "3974e8293e24079b0fd2ab837b2118fc",
+    "mtime": 1796114063.4053228,
+    "seen": 1796114077.7931893,
+    "ast_hash": "37fa6f9849910a01919981cf2613a487",
     "semantic_hash": ""
   },
   "backend_purepool/tests/files.test.js": {
-    "mtime": 1795402701.8255696,
-    "seen": 1795413472.4882207,
-    "ast_hash": "82843feb0202a941cb485d05911e29f5",
+    "mtime": 1796114063.4083245,
+    "seen": 1796114077.7931905,
+    "ast_hash": "d9631ab89355f1861d68fab677bacba4",
     "semantic_hash": ""
   },
   "backend_purepool/tests/fixtures/model-schemas.json": {
-    "mtime": 1795402701.826569,
-    "seen": 1795413472.4882216,
-    "ast_hash": "13655b7c69ebb3cb081b387a08bb15ea",
+    "mtime": 1796114437.0928085,
+    "seen": 1796114507.1678162,
+    "ast_hash": "70298ca52c884d1dff0a221e11f34023",
     "semantic_hash": ""
   },
   "backend_purepool/tests/helpers/schema-snapshot.js": {
-    "mtime": 1795402701.8270977,
-    "seen": 1795413472.4882228,
-    "ast_hash": "a8b96041656538c20340a22b6578a6d0",
+    "mtime": 1796114063.448967,
+    "seen": 1796114077.7931924,
+    "ast_hash": "76546fc23b3ffb0ca40dcfb372dd5cd0",
     "semantic_hash": ""
   },
   "backend_purepool/tests/helpers/source.js": {
-    "mtime": 1795402701.8270977,
-    "seen": 1795413472.4882238,
-    "ast_hash": "961ce60a6f6e7bf56e64807c67b5a3ec",
+    "mtime": 1796114063.4519799,
+    "seen": 1796114077.7931936,
+    "ast_hash": "ecd06fee9a94fb2c1f38b71d51a2835b",
     "semantic_hash": ""
   },
   "backend_purepool/tests/import-graph.test.js": {
-    "mtime": 1795402701.8270977,
-    "seen": 1795413472.4882245,
-    "ast_hash": "b729557391ed36cde702c250acd49fc7",
+    "mtime": 1796114063.455975,
+    "seen": 1796114077.7931945,
+    "ast_hash": "2a618519133d5a45682f15c27f0fcaa3",
     "semantic_hash": ""
   },
   "backend_purepool/tests/mvc.test.js": {
-    "mtime": 1795402701.8270977,
-    "seen": 1795413472.4882255,
-    "ast_hash": "f640b66f296e39ceb2c9478b16892c88",
+    "mtime": 1796114063.4619756,
+    "seen": 1796114077.7931957,
+    "ast_hash": "5408e4ec6ca8b51dce045ab7b4942d8f",
     "semantic_hash": ""
   },
   "backend_purepool/tests/runtime.test.js": {
-    "mtime": 1795402701.8270977,
-    "seen": 1795413472.4882267,
-    "ast_hash": "11e9d4b66a75bce0f915724191f79569",
+    "mtime": 1796114295.5112731,
+    "seen": 1796114507.1678226,
+    "ast_hash": "803e6dbbb1b36837bbf49f827cd9cded",
     "semantic_hash": ""
   },
   "backend_purepool/tests/syntax-and-routes.test.js": {
-    "mtime": 1795402701.8270977,
-    "seen": 1795413472.4882276,
-    "ast_hash": "690dade4d6cf1e0ad4bd37670dc6c050",
+    "mtime": 1796114063.502137,
+    "seen": 1796114077.7931979,
+    "ast_hash": "9c34d63fe6764831aa6ebdf689f4f091",
     "semantic_hash": ""
   },
   "backend_purepool/tests/time.test.js": {
-    "mtime": 1795402701.8270977,
-    "seen": 1795413472.4882286,
-    "ast_hash": "014d5fece46dfb955a1f1f1d9baa8ecd",
+    "mtime": 1796114063.5061326,
+    "seen": 1796114077.7931988,
+    "ast_hash": "fc0af237fa2ad68b3b9bd3059d6930b8",
     "semantic_hash": ""
   },
   "project-docs/04-architecture/api-spec.yaml": {
-    "mtime": 1796008745.9912674,
-    "seen": 1796008900.7823124,
-    "ast_hash": "b8f1608a4117ae2b9b8979fc2a3ce312",
+    "mtime": 1796114099.1898699,
+    "seen": 1796114108.2771642,
+    "ast_hash": "50b1dfaa30d4c2102bd7ddb7de29b092",
     "semantic_hash": ""
   },
   "project-docs/scripts/browser-tests/admin-f00.mjs": {
@@ -3582,9 +3564,9 @@
     "semantic_hash": ""
   },
   "project-docs/scripts/gen_contract.py": {
-    "mtime": 1796008745.575517,
-    "seen": 1796008900.7823305,
-    "ast_hash": "d149faae404d706119baec4cc67568b5",
+    "mtime": 1796114098.7463732,
+    "seen": 1796114108.277182,
+    "ast_hash": "3c39f8070c35f35c5a3ae143455d9d2a",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/api.type.ts": {
@@ -3606,9 +3588,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/utils/session.ts": {
-    "mtime": 1795417205.6717892,
-    "seen": 1795417210.9877107,
-    "ast_hash": "b1305fcdf698b322c813f1e1c698ccd6",
+    "mtime": 1796105044.1423235,
+    "seen": 1796105071.9295578,
+    "ast_hash": "70ca926d8608becffb5486078ea8ec95",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/lib/apiFiles.ts": {
@@ -3630,9 +3612,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/proxy.ts": {
-    "mtime": 1795415512.8256211,
-    "seen": 1795415518.9403977,
-    "ast_hash": "2e14a116411a46e08b87c67a022d3e74",
+    "mtime": 1796114153.0224063,
+    "seen": 1796114160.5958576,
+    "ast_hash": "560ea4fd49ea296066b8a7666f0674fc",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/schemas/auth.ts": {
@@ -3654,15 +3636,15 @@
     "semantic_hash": ""
   },
   "backend_purepool/README.md": {
-    "mtime": 1795402701.801531,
-    "seen": 1795413472.4888937,
-    "ast_hash": "1cbdbca2cc358a687894b30f0c300e64",
+    "mtime": 1796114117.72267,
+    "seen": 1796114119.9980814,
+    "ast_hash": "2a8c5a09b7988bb6043d07ed7a76af94",
     "semantic_hash": ""
   },
   "backend_purepool/docs/API_IMPLEMENTATION_GUIDE.md": {
-    "mtime": 1795402701.80253,
-    "seen": 1795413472.488895,
-    "ast_hash": "f484c77f44da339f561cb71674295076",
+    "mtime": 1796114117.72267,
+    "seen": 1796114119.9980836,
+    "ast_hash": "57a89919bdf21bc2181aa81d2c94c737",
     "semantic_hash": ""
   },
   "backend_purepool/docs/ARCHITECTURE.md": {
@@ -3708,9 +3690,9 @@
     "semantic_hash": ""
   },
   "backend_purepool/postman/README.md": {
-    "mtime": 1795402701.8070362,
-    "seen": 1795413472.4889033,
-    "ast_hash": "ae797f1e8e80ed416bbe7ebae49e3661",
+    "mtime": 1796114099.6654153,
+    "seen": 1796114108.2789366,
+    "ast_hash": "b21afc722e50153432a1cd49d4e7927f",
     "semantic_hash": ""
   },
   "backend_purepool/postman/TESTING_GUIDE_BN.md": {
@@ -3738,9 +3720,9 @@
     "semantic_hash": ""
   },
   "project-docs/01-discovery/qa.md": {
-    "mtime": 1796027875.5528493,
-    "seen": 1796027886.5537355,
-    "ast_hash": "befce964d937141d50665754aa718570",
+    "mtime": 1796115427.2693882,
+    "seen": 1796116876.4296057,
+    "ast_hash": "70f44fc7e24638a90c0da42e91e97d53",
     "semantic_hash": ""
   },
   "project-docs/02-product/journeys.md": {
@@ -3828,27 +3810,27 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/blockers.md": {
-    "mtime": 1795406306.0227177,
-    "seen": 1795413472.4889228,
-    "ast_hash": "fc35efc85c8be747754305062f78592e",
+    "mtime": 1796117111.0191958,
+    "seen": 1796118115.6372542,
+    "ast_hash": "c630291a5cf5c04015e77d672f3eccca",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/changelog.md": {
-    "mtime": 1796034141.5500665,
-    "seen": 1796034148.7374682,
-    "ast_hash": "4b8bbc0dd02419a00a14d0ef5e7e283e",
+    "mtime": 1796116915.4132373,
+    "seen": 1796118115.6372554,
+    "ast_hash": "0ad9f4131c76beba16319535301830a9",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/endpoints.md": {
-    "mtime": 1796008745.755302,
-    "seen": 1796008900.783764,
-    "ast_hash": "46997da0fdada121aa4b99711021e0f8",
+    "mtime": 1796114098.9346428,
+    "seen": 1796114108.2789698,
+    "ast_hash": "85528182860253d4d90d7173bf9770d4",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/implementation-plan.md": {
-    "mtime": 1796027372.5976808,
-    "seen": 1796027373.2287428,
-    "ast_hash": "007c4908a98bfac27bd9cc96536a1d51",
+    "mtime": 1796098872.5506978,
+    "seen": 1796098880.7370265,
+    "ast_hash": "dc32457fa2315df75aa64f255bec0926",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/reports/00-foundation.md": {
@@ -3912,9 +3894,9 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/tasks/08-billing.md": {
-    "mtime": 1796027372.5946794,
-    "seen": 1796027373.228762,
-    "ast_hash": "b1862258f8e8b99d1dc107a644ed9c4b",
+    "mtime": 1796098872.139701,
+    "seen": 1796098880.737047,
+    "ast_hash": "81c76f40825848fb97af580d3726b71a",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/tasks/09-field-operations.md": {
@@ -3942,9 +3924,9 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/test-plan.md": {
-    "mtime": 1796007967.463244,
-    "seen": 1796008004.3034043,
-    "ast_hash": "ff04a6d3810229d2f0cfc256e6153863",
+    "mtime": 1796114190.0213075,
+    "seen": 1796114507.1692796,
+    "ast_hash": "e0490ecba2e22db86b640ec07107359c",
     "semantic_hash": ""
   },
   "project-docs/scripts/browser-tests/README.md": {
@@ -4248,21 +4230,21 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/profile/DeleteAccountModal.tsx": {
-    "mtime": 1795416891.3357475,
-    "seen": 1795416896.6618538,
-    "ast_hash": "f737ecd6da96a34684df0b3efa334816",
+    "mtime": 1796105164.1263092,
+    "seen": 1796105418.6944883,
+    "ast_hash": "73979536297d67621e387fb8dd2a7926",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/shared/NotificationBell.tsx": {
-    "mtime": 1795416928.7454574,
-    "seen": 1795416933.3974001,
-    "ast_hash": "28c3115fefa9059ef5ce3c72a6f1075e",
+    "mtime": 1796114037.4569,
+    "seen": 1796114062.6604962,
+    "ast_hash": "67a202151aa4f1af8ddf098f5fb69288",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/NotificationService/NotificationServiceApi.ts": {
-    "mtime": 1795416928.6165986,
-    "seen": 1795416933.3975542,
-    "ast_hash": "0f25f8a1066a6bf123e36e5a38960bd6",
+    "mtime": 1796114037.4558988,
+    "seen": 1796114062.66065,
+    "ast_hash": "e722a2c9133d4c6fc4704786aa180ff3",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/OnboardingService/onboardingServer.ts": {
@@ -4284,9 +4266,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/Auth/AcceptInvite.tsx": {
-    "mtime": 1795428879.2109833,
-    "seen": 1795428884.2671487,
-    "ast_hash": "6e9d020431b84a005a6ba3e364d7dca3",
+    "mtime": 1796105053.1319392,
+    "seen": 1796105071.9294353,
+    "ast_hash": "c33a7215ac25faf516253ae414995a4e",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/pool.type.ts": {
@@ -4530,9 +4512,9 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/need-to-discussion.md": {
-    "mtime": 1796010653.6087565,
-    "seen": 1796010958.542112,
-    "ast_hash": "13111a4e35bc7c108a922f8f2505cfa0",
+    "mtime": 1796114545.2333539,
+    "seen": 1796115404.4926522,
+    "ast_hash": "f9e878baf2f1f08694a8e5e91db8c601",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/remaining-work.md": {
@@ -5706,9 +5688,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/app.json": {
-    "mtime": 1795927380.8685465,
-    "seen": 1795942630.3854935,
-    "ast_hash": "46bed0e695a2044762b4820c8e4e6a68",
+    "mtime": 1796104922.1549337,
+    "seen": 1796104943.2290258,
+    "ast_hash": "0988fe3c29b075ce4e63cd6195b352a5",
     "semantic_hash": ""
   },
   "purepool_main_app/eas.json": {
@@ -5718,9 +5700,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/package.json": {
-    "mtime": 1796027553.1964712,
-    "seen": 1796027735.5298426,
-    "ast_hash": "de92fe36527f1dc5d433be7107580366",
+    "mtime": 1796104905.9644296,
+    "seen": 1796104943.2290308,
+    "ast_hash": "db58d6ecdff9f1660b42ce5b67c90e3d",
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/authApi.ts": {
@@ -5736,9 +5718,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/endpoints.ts": {
-    "mtime": 1796026581.6840067,
-    "seen": 1796026731.766256,
-    "ast_hash": "d2145197a0e61aa8e7d19ad1d56bd4dc",
+    "mtime": 1796114495.9196095,
+    "seen": 1796114507.168671,
+    "ast_hash": "0aa92acdb53b5f701ffe9ad6fcd2f218",
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/notificationApi.ts": {
@@ -5790,15 +5772,15 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/config/app.ts": {
-    "mtime": 1796008891.4239316,
-    "seen": 1796008900.7833347,
-    "ast_hash": "60b599d54f4b67c2f2284b7d98c30a2b",
+    "mtime": 1796114626.8254066,
+    "seen": 1796115404.4921556,
+    "ast_hash": "24bf75d9bda54bc3a3f2cb765b8dbe44",
     "semantic_hash": ""
   },
   "purepool_main_app/src/config/env.ts": {
-    "mtime": 1796027698.9035401,
-    "seen": 1796027735.5300214,
-    "ast_hash": "52718cb8215af846e2df396416659ddf",
+    "mtime": 1796105110.5973325,
+    "seen": 1796105123.0409303,
+    "ast_hash": "3e67d3d1dcbda7fbff0553443465be3b",
     "semantic_hash": ""
   },
   "purepool_main_app/src/config/images.ts": {
@@ -7836,9 +7818,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/pool-registration/store.ts": {
-    "mtime": 1796010917.8956141,
-    "seen": 1796010958.541668,
-    "ast_hash": "3fdde4d3694237c0c0534d75cd521689",
+    "mtime": 1796105125.4175923,
+    "seen": 1796105418.6950185,
+    "ast_hash": "ecc3d64309d2806934eeb76d5f413e1c",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/data.ts": {
@@ -7866,9 +7848,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/history/HistoryDetailsScreen.tsx": {
-    "mtime": 1796026834.6507003,
-    "seen": 1796026843.2101643,
-    "ast_hash": "22f961eddb97a2a6bc794b97dcd75b67",
+    "mtime": 1796114519.3663754,
+    "seen": 1796114520.4322224,
+    "ast_hash": "bebfbbaa19b5b34b3b3b3d9dc51b3326",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/history/RangeBar.tsx": {
@@ -7896,27 +7878,27 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/auth/validators.ts": {
-    "mtime": 1796009012.5315032,
-    "seen": 1796009245.6261084,
-    "ast_hash": "0baa60a2103bc5ce3f77c643482caa44",
+    "mtime": 1796114626.8624065,
+    "seen": 1796115404.492176,
+    "ast_hash": "ae4cc48ec98eb0cd1b59dbf889fbb29a",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/payments/InvoiceDetailsScreen.tsx": {
-    "mtime": 1796026764.2621412,
-    "seen": 1796026777.1384783,
-    "ast_hash": "2d5205b85cc94b2a05b15307d223bbf7",
+    "mtime": 1796105071.5565398,
+    "seen": 1796105071.9302628,
+    "ast_hash": "a75eafd460d6f15bccbf6fcf6e429438",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/payments/PaymentsScreen.tsx": {
-    "mtime": 1796026745.8373468,
-    "seen": 1796026752.2439823,
-    "ast_hash": "979f801d5a9c94d5247b8d4a2ad4cf7e",
+    "mtime": 1796098683.3696845,
+    "seen": 1796098692.83211,
+    "ast_hash": "437def7c112a9ad800baf9b489bfd309",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/components/DeleteAccountDialog.tsx": {
-    "mtime": 1796010616.3778133,
-    "seen": 1796010646.8982284,
-    "ast_hash": "510718b98a54778b1f3c845f62d4f905",
+    "mtime": 1796105212.7905354,
+    "seen": 1796105418.6950212,
+    "ast_hash": "2af53502fc26f0279fce20626e09fd3f",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/components/DialogShell.tsx": {
@@ -7956,9 +7938,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/pool-registration/PoolLocationScreen.tsx": {
-    "mtime": 1795926492.5811465,
-    "seen": 1795942630.3856256,
-    "ast_hash": "491d0253d1729f1536eb1d4b6caaabde",
+    "mtime": 1796105187.8827243,
+    "seen": 1796105418.6950123,
+    "ast_hash": "614a9c4435d54c63cd3c88821059f54d",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/pool-registration/PoolSpecificationsScreen.tsx": {
@@ -7980,9 +7962,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/home/HomeScreen.tsx": {
-    "mtime": 1796026966.318345,
-    "seen": 1796026999.0692508,
-    "ast_hash": "93327e49d5d800fbc19dda601442ee6d",
+    "mtime": 1796098683.8221812,
+    "seen": 1796098692.832105,
+    "ast_hash": "b47d5440ee944df3a0e715f5a730ce75",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/pool-registration/PoolPhotosScreen.tsx": {
@@ -8034,9 +8016,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/ChangePasswordScreen.tsx": {
-    "mtime": 1796010007.6956244,
-    "seen": 1796010010.5296552,
-    "ast_hash": "8194c36b106cc6ea1669db6f67d864d0",
+    "mtime": 1796114626.8994083,
+    "seen": 1796115404.4922245,
+    "ast_hash": "97053590b422ae1ad106fd5f18273f55",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/EditProfileScreen.tsx": {
@@ -8058,9 +8040,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/PasswordSecurityScreen.tsx": {
-    "mtime": 1796009988.6963546,
-    "seen": 1796009992.6235101,
-    "ast_hash": "fb9a2a70ffcd52e31dca5ca1a25ff55e",
+    "mtime": 1796105212.7905354,
+    "seen": 1796105418.695044,
+    "ast_hash": "4c0e595143b7096ad2cd657121171080",
     "semantic_hash": ""
   },
   "purepool_main_app/src/app/(auth)/all-set.tsx": {
@@ -8364,9 +8346,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/app.json": {
-    "mtime": 1795927385.250349,
-    "seen": 1795942630.385682,
-    "ast_hash": "ca862dceabd0eab5f58bcd29d28dcf9a",
+    "mtime": 1796104943.0946543,
+    "seen": 1796105071.9303572,
+    "ast_hash": "c37cbce689289a36a41a690c0bba1529",
     "semantic_hash": ""
   },
   "purepool_technician_app/eas.json": {
@@ -8376,9 +8358,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/package.json": {
-    "mtime": 1796027557.343043,
-    "seen": 1796027735.5302296,
-    "ast_hash": "5f1b96e22e5707a773f39d735d28a8a6",
+    "mtime": 1796104893.644328,
+    "seen": 1796104943.2292845,
+    "ast_hash": "846979ce5142214a9366e219fc5974f1",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/authApi.ts": {
@@ -8394,9 +8376,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/endpoints.ts": {
-    "mtime": 1796026581.6850088,
-    "seen": 1796026731.766478,
-    "ast_hash": "3eec69e7dcb35fdd8766b8cbc56fccda",
+    "mtime": 1796105138.0413735,
+    "seen": 1796105418.6951046,
+    "ast_hash": "789646987c3c15e48582f7f9b0a6dd4b",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/notificationApi.ts": {
@@ -8412,9 +8394,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/types.ts": {
-    "mtime": 1796026844.7807055,
-    "seen": 1796026861.9704216,
-    "ast_hash": "2bb8b1c867323f87757f164eea804b51",
+    "mtime": 1796114504.2968168,
+    "seen": 1796114507.168922,
+    "ast_hash": "93c33260b04b86d9b428ce61a5216585",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/app/(auth)/_layout.tsx": {
@@ -8514,9 +8496,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/app/(tabs)/_layout.tsx": {
-    "mtime": 1796027732.9440532,
-    "seen": 1796027735.530313,
-    "ast_hash": "6eb2642363fcc246dadcf8653f16ef08",
+    "mtime": 1796105138.1216493,
+    "seen": 1796105418.6951475,
+    "ast_hash": "e83aa37cc241376fa34aa3982f31c4d2",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/app/(tabs)/profile.tsx": {
@@ -8574,9 +8556,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/config/app.ts": {
-    "mtime": 1796009204.6167078,
-    "seen": 1796009245.6262507,
-    "ast_hash": "60b599d54f4b67c2f2284b7d98c30a2b",
+    "mtime": 1796114626.9354935,
+    "seen": 1796115404.4923625,
+    "ast_hash": "24bf75d9bda54bc3a3f2cb765b8dbe44",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/config/env.ts": {
@@ -8646,9 +8628,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/auth/validators.ts": {
-    "mtime": 1796009233.9995978,
-    "seen": 1796009245.6262665,
-    "ast_hash": "5661bc6cc1078111133f8e21d9aaf7bb",
+    "mtime": 1796114626.9744923,
+    "seen": 1796115404.492378,
+    "ast_hash": "c8ddbd1651c782152583f3df07e605b6",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/components/DeleteAccountDialog.tsx": {
@@ -8694,9 +8676,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/ChangePasswordScreen.tsx": {
-    "mtime": 1796009809.3608541,
-    "seen": 1796009882.508926,
-    "ast_hash": "92c51c7d035c1420fc74fec69a346faa",
+    "mtime": 1796114627.009534,
+    "seen": 1796115404.492398,
+    "ast_hash": "9c4319653c2686242eb73125008f4f91",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/EditProfileScreen.tsx": {
@@ -8718,9 +8700,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/PasswordSecurityScreen.tsx": {
-    "mtime": 1796009815.6142902,
-    "seen": 1796009882.5089326,
-    "ast_hash": "7268a4ba3f086b965bb08fac708a7c26",
+    "mtime": 1796105144.5773425,
+    "seen": 1796105418.6952105,
+    "ast_hash": "7043c0430681f1bdb8c256721197b085",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/ProfileScreen.tsx": {
@@ -9138,21 +9120,21 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/service-visit/serviceVisitStore.ts": {
-    "mtime": 1796027057.3965805,
-    "seen": 1796027057.7011602,
-    "ast_hash": "c8de66222d35e583ce196b9b8361005f",
+    "mtime": 1796115403.7786374,
+    "seen": 1796115404.4924319,
+    "ast_hash": "820a7a8a546a99f448382175723e2a2d",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/chat/ChatScreen.tsx": {
-    "mtime": 1796028120.8665743,
-    "seen": 1796029866.6872344,
-    "ast_hash": "fd3737456bbbb6d2b37a0985f37df022",
+    "mtime": 1796114504.2958176,
+    "seen": 1796114507.168997,
+    "ast_hash": "8fa3eb9876f2298c39b92057324fd658",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/service-visit/details/ServiceDetailsScreen.tsx": {
-    "mtime": 1796026990.8676348,
-    "seen": 1796026999.0694745,
-    "ast_hash": "0810d5a54165c6ef763ebaf9271cfb62",
+    "mtime": 1796115403.431663,
+    "seen": 1796115404.492431,
+    "ast_hash": "ea009be3e801e6b35488391d0452aa6e",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/service-visit/SheetShell.tsx": {
@@ -9162,15 +9144,15 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/service-visit/details/PoolDataVerificationScreen.tsx": {
-    "mtime": 1796011041.2772493,
-    "seen": 1796011041.6894436,
-    "ast_hash": "db1a28510d01e92e8ad9101c2381e352",
+    "mtime": 1796113993.9055629,
+    "seen": 1796114002.812767,
+    "ast_hash": "6d4ded2336f2cf0853881dea193cdc95",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/chat/ChatDetailsScreen.tsx": {
-    "mtime": 1796028120.8645742,
-    "seen": 1796029866.687233,
-    "ast_hash": "389e63d98fcd9349f0011fd7d7887300",
+    "mtime": 1796105148.4177737,
+    "seen": 1796105418.6951857,
+    "ast_hash": "5a9f75b88a1f1a9b6ee3078d2863bc0f",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/app/(main)/chat-details.tsx": {
@@ -9252,9 +9234,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/service-visit/ServiceVisitScreen.tsx": {
-    "mtime": 1796027199.5208776,
-    "seen": 1796027373.2285361,
-    "ast_hash": "341b0a507bdb2db57abdd6853d11772b",
+    "mtime": 1796115410.0399966,
+    "seen": 1796115418.5663633,
+    "ast_hash": "429b63ee852c653a9e073deed62a27e8",
     "semantic_hash": ""
   },
   "purepool_main_app/src/lib/flutterText.ts": {
@@ -9348,9 +9330,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/onboardingApi.ts": {
-    "mtime": 1796009809.9408593,
-    "seen": 1796009882.5086522,
-    "ast_hash": "b27cfcb3b82a7334771bc5520702e87d",
+    "mtime": 1796105118.9099977,
+    "seen": 1796105123.0408347,
+    "ast_hash": "646d3d339d57e6f4bb3831988b7acc3d",
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/uploadApi.ts": {
@@ -9438,9 +9420,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/technicianApi.ts": {
-    "mtime": 1796009904.5355086,
-    "seen": 1796009957.796262,
-    "ast_hash": "3e8e2546a1333019a125b4bbaef99831",
+    "mtime": 1796105138.0423799,
+    "seen": 1796105418.695112,
+    "ast_hash": "4df3068b7b361bc1ed7fe0689335b293",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/home/visit.ts": {
@@ -9558,9 +9540,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/contracts/ContractDetailsScreen.tsx": {
-    "mtime": 1796011718.7424283,
-    "seen": 1796011726.545405,
-    "ast_hash": "5b72478e265a46f75320dd9dd6a39471",
+    "mtime": 1796105072.1881804,
+    "seen": 1796105082.8426452,
+    "ast_hash": "d076e50f5860c26f7f8d6f67fd8d8b30",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/contracts/ContractStatusBadge.tsx": {
@@ -9606,15 +9588,15 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/quotes/QuoteDetailsScreen.tsx": {
-    "mtime": 1796011787.2816944,
-    "seen": 1796011791.2466726,
-    "ast_hash": "2310715d80246841cfc15bbacdc83f56",
+    "mtime": 1796105071.8998818,
+    "seen": 1796105082.8427112,
+    "ast_hash": "7afd8ebe69dd0c33b826261369f81dc9",
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/invoiceApi.ts": {
-    "mtime": 1796026711.7959945,
-    "seen": 1796026731.7662585,
-    "ast_hash": "883733395a8c324731dfd986fa70ba6c",
+    "mtime": 1796098644.293149,
+    "seen": 1796098666.0063972,
+    "ast_hash": "a33c90e98b40ada23549289f9157f1d3",
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/invoiceTypes.ts": {
@@ -9636,15 +9618,15 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/visitReportApi.ts": {
-    "mtime": 1796026720.4293985,
-    "seen": 1796026731.766277,
-    "ast_hash": "bea11f6b2e8220b3811ac6dc87d51d67",
+    "mtime": 1796114496.2240565,
+    "seen": 1796114507.16869,
+    "ast_hash": "44bd0f3b58bf68a9be4b3fe654c5b5c3",
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/visitReportTypes.ts": {
-    "mtime": 1796026720.370672,
-    "seen": 1796026731.7662785,
-    "ast_hash": "1dfad5f22021006eb283c7ff428a8ccd",
+    "mtime": 1796114496.6912892,
+    "seen": 1796114507.1686912,
+    "ast_hash": "e2d706bbc3fdcf2ce5235bc2888e2f42",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/incidentApi.ts": {
@@ -9654,15 +9636,15 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/history/reportView.ts": {
-    "mtime": 1796026738.1764505,
-    "seen": 1796026742.5717132,
-    "ast_hash": "e41002b66569c2e4fe078478c6034fbc",
+    "mtime": 1796105277.658219,
+    "seen": 1796105418.694997,
+    "ast_hash": "765c151153743e8bc88433d5ddd46bd6",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/payments/invoiceView.tsx": {
-    "mtime": 1796026729.403581,
-    "seen": 1796026742.571724,
-    "ast_hash": "5579c28edd5d452f90e498578635b6ab",
+    "mtime": 1796098681.7255082,
+    "seen": 1796098692.8321111,
+    "ast_hash": "8ee9c4b0571ab1a86667239957d6f4f1",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/service-request/requestView.tsx": {
@@ -9708,9 +9690,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/payments/InvoicesScreen.tsx": {
-    "mtime": 1796026778.946944,
-    "seen": 1796026814.4033163,
-    "ast_hash": "9bba496dc007b01ec09d4257627ef666",
+    "mtime": 1796105311.470989,
+    "seen": 1796105418.6950016,
+    "ast_hash": "b269ebccab933e034367f1404acbac48",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/service-request/RequestDetailsScreen.tsx": {
@@ -9720,15 +9702,15 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/chatApi.ts": {
-    "mtime": 1796027749.1830494,
-    "seen": 1796027760.374539,
-    "ast_hash": "88af18f09c8ae1a1c70bf1faa4ffabab",
+    "mtime": 1796114504.2928164,
+    "seen": 1796114507.1689115,
+    "ast_hash": "264a2f84a2b1f45c67cfdc435e5eda7b",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/chatTypes.ts": {
-    "mtime": 1796026770.2552214,
-    "seen": 1796026814.403405,
-    "ast_hash": "1529fa72b6ed7dc7f6a05afc3e36d852",
+    "mtime": 1796114504.2928164,
+    "seen": 1796114507.1689124,
+    "ast_hash": "11da913cba7e600827731ec735b42aed",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/chat/utils.ts": {
@@ -9786,9 +9768,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/realtime/RealtimeBridge.tsx": {
-    "mtime": 1796027743.0491984,
-    "seen": 1796027760.3744493,
-    "ast_hash": "7832a751785386a6ff34e5b862318281",
+    "mtime": 1796098645.0967753,
+    "seen": 1796098666.0066004,
+    "ast_hash": "e436b2f634042e36dd1c87f96b5893bc",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/realtime/activeConversation.ts": {
@@ -9810,15 +9792,15 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/chat/useConversationRoom.ts": {
-    "mtime": 1796027786.456566,
-    "seen": 1796027886.5533497,
-    "ast_hash": "d8a2476ab44be7f72891d35195f264fa",
+    "mtime": 1796105148.4177737,
+    "seen": 1796105418.695188,
+    "ast_hash": "34683eebb84d038a5d8db9cda4dcd5ec",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/realtime/RealtimeBridge.tsx": {
-    "mtime": 1796027723.289205,
-    "seen": 1796027760.3747652,
-    "ast_hash": "8ccd172106e984cf85a797a4053a9e71",
+    "mtime": 1796114504.293816,
+    "seen": 1796114507.169034,
+    "ast_hash": "8b278cec16ceda901a45d44c6535df3d",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/realtime/rooms.ts": {
@@ -9828,9 +9810,153 @@
     "semantic_hash": ""
   },
   "system-guide.html": {
-    "mtime": 1796031051.1670506,
-    "seen": 1796034148.7375278,
-    "ast_hash": "aa1bee39aaa6d9f967017a3157962886",
+    "mtime": 1796116875.9267488,
+    "seen": 1796116876.4296792,
+    "ast_hash": "3bb0527437e72e9c04f35ce70d661038",
+    "semantic_hash": ""
+  },
+  "project-docs/05-delivery/answer-sheet.md": {
+    "mtime": 1796092854.2893016,
+    "seen": 1796092870.0477893,
+    "ast_hash": "f490c0e4cfea7f29abcd750be422ab32",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/features/payments/usePayInvoice.ts": {
+    "mtime": 1796098657.1966605,
+    "seen": 1796098666.0065484,
+    "ast_hash": "eb3313a4f7038431369552125befe61b",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/app/+native-intent.tsx": {
+    "mtime": 1796098681.6464424,
+    "seen": 1796098692.832041,
+    "ast_hash": "d5142e02bd348c98f680179bf41c7dc6",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/features/payments/usePayInvoice.web.ts": {
+    "mtime": 1796098693.2796342,
+    "seen": 1796098703.38457,
+    "ast_hash": "dd892f6cc6ca89271c2cc359115ca315",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/invoices/InvoicePayment.tsx": {
+    "mtime": 1796098782.4874394,
+    "seen": 1796098792.3919163,
+    "ast_hash": "fd6b8bdbb1eb6775dbcbdf295a899f54",
+    "semantic_hash": ""
+  },
+  "QA_ANSWERS_BN.md": {
+    "mtime": 1796101595.802322,
+    "seen": 1796104943.229593,
+    "ast_hash": "39d4945f39973c035de63c76dff26f31",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/components/ui/PdfDownloadButton.tsx": {
+    "mtime": 1796114510.6075666,
+    "seen": 1796114520.432183,
+    "ast_hash": "7703316769f9b75e027e0a73e0319b13",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/lib/downloadPdf.ts": {
+    "mtime": 1796114497.5545766,
+    "seen": 1796114507.168884,
+    "ast_hash": "2fc823f262d81b2bbafc2bade0d45a1c",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/lib/googlePlaces.ts": {
+    "mtime": 1796105073.2655683,
+    "seen": 1796105082.8423085,
+    "ast_hash": "6ce4a94abd725209123dccb0234ac26f",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/onboarding/AddressAutocomplete.tsx": {
+    "mtime": 1796105094.0839846,
+    "seen": 1796105103.4091277,
+    "ast_hash": "44b5446df24a134ccb283f3c59926e17",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/lib/places.ts": {
+    "mtime": 1796105110.6221137,
+    "seen": 1796105123.0410445,
+    "ast_hash": "b6e611c84810b03db99bce614c6ddac8",
+    "semantic_hash": ""
+  },
+  "purepool_technician_app/src/features/realtime/useLocationHeartbeat.ts": {
+    "mtime": 1796105138.0780418,
+    "seen": 1796105418.6952257,
+    "ast_hash": "711e290185220da1ba059e1a42556e07",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/app/(mainLayout)/contact/page.tsx": {
+    "mtime": 1796114080.5326,
+    "seen": 1796114108.2775414,
+    "ast_hash": "0fd173de6b363ce712e1b219825e9f93",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/app/(mainLayout)/contracts-renewals/page.tsx": {
+    "mtime": 1796114096.540354,
+    "seen": 1796114108.2775428,
+    "ast_hash": "08babab92163f2bf9a6df4526bc287d4",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/app/(mainLayout)/notifications/page.tsx": {
+    "mtime": 1796114080.4403987,
+    "seen": 1796114108.277554,
+    "ast_hash": "dcc3a80a8242dcbc739b83d536244b15",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/contracts/RenewalsClient.tsx": {
+    "mtime": 1796114096.479053,
+    "seen": 1796114108.2775953,
+    "ast_hash": "f3673850d49029a78a0709b6e4963cdb",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/notifications/NotificationsClient.tsx": {
+    "mtime": 1796114080.3696842,
+    "seen": 1796114108.2776802,
+    "ast_hash": "e8eebde5b4f807d31f224b81331c3af6",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/app/(mainLayout)/equipment-manuals-warranties/page.tsx": {
+    "mtime": 1796114115.3789978,
+    "seen": 1796114160.5952804,
+    "ast_hash": "3023ef263874c76749aabbc512442f27",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/app/(mainLayout)/messages/page.tsx": {
+    "mtime": 1796114148.5232942,
+    "seen": 1796114160.5952914,
+    "ast_hash": "ad66e16ef74aa1c7c40218b0bd3c62bf",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/equipment/EquipmentWarrantiesClient.tsx": {
+    "mtime": 1796114115.3213692,
+    "seen": 1796114160.595388,
+    "ast_hash": "3445dd4b430f7cfade3d7a9eb75b071d",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/messages/MessageThread.tsx": {
+    "mtime": 1796114148.3181946,
+    "seen": 1796114160.595455,
+    "ast_hash": "45ad26d6b8ed44e498f74e9c87bccd6f",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/messages/MessagesClient.tsx": {
+    "mtime": 1796114148.4069414,
+    "seen": 1796114160.5954573,
+    "ast_hash": "3093145b876b61f0a95c6a297fc1ee56",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/figma-flow-analysis.md": {
+    "mtime": 1796118106.8793602,
+    "seen": 1796118115.637237,
+    "ast_hash": "c5b97efaa96ff93c5253042ab24afafe",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/figma-vs-project-mismatches.md": {
+    "mtime": 1796118421.4675398,
+    "seen": 1796118430.002491,
+    "ast_hash": "17a969449a00d535ef9ec66cf822e5c4",
     "semantic_hash": ""
   },
   "app-template/package-lock.json": {
@@ -9852,21 +9978,21 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/package-lock.json": {
-    "mtime": 1795339696.496029,
-    "seen": 1795413472.4889853,
-    "ast_hash": "e08fbefe4785436a747b45c59ab95b5e",
+    "mtime": 1796098514.9197395,
+    "seen": 1796098666.0074325,
+    "ast_hash": "f18d7ff81c1606be1aa967d036354a29",
     "semantic_hash": ""
   },
   "purepool_main_app/package-lock.json": {
-    "mtime": 1796027553.4395502,
-    "seen": 1796027735.5318353,
-    "ast_hash": "231beadf399e3a03ec26a91ea75e997b",
+    "mtime": 1796104907.139428,
+    "seen": 1796104943.2301002,
+    "ast_hash": "18393b284cba87f659bff40326e6fd9f",
     "semantic_hash": ""
   },
   "purepool_technician_app/package-lock.json": {
-    "mtime": 1796027557.5852544,
-    "seen": 1796027735.5318375,
-    "ast_hash": "6b4d4dd3a6d9d930acd6877a50d7e4fe",
+    "mtime": 1796104895.5517645,
+    "seen": 1796104943.2301028,
+    "ast_hash": "cac6dc84753e71c8965d685a578e63ce",
     "semantic_hash": ""
   }
 }

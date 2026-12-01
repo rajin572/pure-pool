@@ -11263,7 +11263,7 @@
                     "{{reportId}}"
                   ]
                 },
-                "description": "Customer owner can read approved reports; assigned technician and office may read authorized reports.\n\n**Access:** Any authenticated role; resource ownership/assignment checks apply.\n\n**Endpoint:** `GET /visit-reports/:id`\n\n**Variables:** `baseUrl`, `reportId`.\n\n**Successful status:** 200."
+                "description": "Customer owner can read approved reports; assigned technician and office may read authorized reports.\n\nCustomer view adds `technician {name, avatarUrl}`, `arrivedAt`, `departedAt`, per-chemical `description` and `recommendation` (approved reports only).\n\n**Access:** Any authenticated role; resource ownership/assignment checks apply.\n\n**Endpoint:** `GET /visit-reports/:id`\n\n**Variables:** `baseUrl`, `reportId`.\n\n**Successful status:** 200."
               },
               "response": [
                 {
@@ -11295,6 +11295,38 @@
                   ],
                   "cookie": [],
                   "body": "{\n  \"success\": true,\n  \"data\": {\n    \"_id\": \"6b0004643cd7e34131cf63e9\",\n    \"visitId\": \"6b0004633cd7e34131cf638b\",\n    \"poolId\": \"6b0004633cd7e34131cf6292\",\n    \"technicianId\": \"6b0004623cd7e34131cf6263\",\n    \"status\": \"TO_CHECK\",\n    \"version\": 2,\n    \"equipmentChanges\": [],\n    \"returnIssues\": [],\n    \"waterReadings\": [\n      {\n        \"name\": \"pH\",\n        \"value\": 7.4,\n        \"_id\": \"6b0004643cd7e34131cf640f\"\n      },\n      {\n        \"name\": \"Chlorine\",\n        \"value\": 1.5,\n        \"unit\": \"ppm\",\n        \"_id\": \"6b0004643cd7e34131cf6410\"\n      },\n      {\n        \"name\": \"Alkalinity\",\n        \"value\": 105,\n        \"unit\": \"ppm\",\n        \"_id\": \"6b0004643cd7e34131cf6411\"\n      }\n    ],\n    \"beforePhotos\": [\n      {\n        \"url\": \"/uploads/8b8289ca-77b6-4992-8f1d-2d4b75f2c8c5.png\",\n        \"_id\": \"6b0004643cd7e34131cf6413\"\n      },\n      {\n        \"url\": \"/uploads/8b8289ca-77b6-4992-8f1d-2d4b75f2c8c5.png\",\n        \"_id\": \"6b0004643cd7e34131cf6414\"\n      }\n    ],\n    \"afterPhotos\": [\n      {\n        \"url\": \"/uploads/8b8289ca-77b6-4992-8f1d-2d4b75f2c8c5.png\",\n        \"_id\": \"6b0004643cd7e34131cf6415\"\n      },\n      {\n        \"url\": \"/uploads/8b8289ca-77b6-4992-8f1d-2d4b75f2c8c5.png\",\n        \"_id\": \"6b0004643cd7e34131cf6416\"\n      }\n    ],\n    \"checklist\": [\n      {\n        \"task\": \"Skim the surface\",\n        \"done\": true,\n        \"_id\": \"6b0004643cd7e34131cf6417\"\n      }\n    ],\n    \"chemicals\": [],\n    \"parts\": [],\n    \"flags\": [],\n    \"history\": [\n      {\n        \"at\": \"2026-11-20T08:27:16.095Z\",\n        \"by\": \"6b0004623cd7e34131cf6263\",\n        \"action\": \"SUBMITTED\",\n        \"snapshot\": {\n          \"version\": 2\n        },\n        \"_id\": \"6b0004643cd7e34131cf641e\"\n      }\n    ],\n    \"createdAt\": \"2026-11-20T08:27:16.005Z\",\n    \"updatedAt\": \"2026-11-20T08:27:16.099Z\",\n    \"customerNotes\": \"Installation finished and water balanced.\",\n    \"durationMinutes\": 0,\n    \"internalNotes\": \"Old pump replaced with a variable speed model.\",\n    \"submittedAt\": \"2026-11-20T08:27:16.095Z\",\n    \"visit\": {\n      \"_id\": \"6b0004633cd7e34131cf638b\",\n      \"poolId\": {\n        \"_id\": \"6b0004633cd7e34131cf6292\",\n        \"customerId\": {\n          \"_id\": \"6b0004633cd7e34131cf627f\",\n          \"name\": \"Elena Marín\"\n        },\n        \"name\": \"Main Residence Pool\"\n      },\n      \"customerId\": \"6b0004633cd7e34131cf627f\",\n      \"quoteId\": \"6b0004633cd7e34131cf62b3\",\n      \"contractId\": \"6b0004635e6ece2471a399be\",\n      \"type\": \"INSTALLATION\",\n      \"status\": \"SUBMITTED\",\n      \"category\": \"INSTALLATION\",\n      \"urgency\": \"NORMAL\",\n      \"title\": \"Installation — Main Residence Pool\",\n      \"scheduledAt\": \"2026-11-23T08:00:00.000Z\",\n      \"plannedDurationMinutes\": 240,\n      \"sequence\": 0,\n      \"assignmentSource\": \"AUTO\",\n      \"lastStatusAt\": \"2026-11-20T08:27:16.095Z\",\n      \"createdAt\": \"2026-11-20T08:27:15.796Z\",\n      \"updatedAt\": \"2026-11-20T08:27:16.120Z\",\n      \"technicianId\": {\n        \"_id\": \"6b0004623cd7e34131cf6263\",\n        \"name\": \"Elena Torres\"\n      },\n      \"autoAssignAttemptedAt\": \"2026-11-20T08:27:15.908Z\",\n      \"enRouteAt\": \"2026-11-20T08:27:15.948Z\",\n      \"startedAt\": \"2026-11-20T08:27:15.980Z\",\n      \"fieldCompletedAt\": \"2026-11-20T08:27:16.117Z\",\n      \"installationCompletedAt\": \"2026-11-20T08:27:16.117Z\"\n    },\n    \"arrivedAt\": \"2026-11-20T08:27:15.980Z\",\n    \"leftAt\": \"2026-11-20T08:27:16.117Z\",\n    \"readingsTable\": [\n      {\n        \"key\": \"ph\",\n        \"name\": \"pH\",\n        \"value\": 7.4,\n        \"unit\": \"\",\n        \"range\": {\n          \"min\": 6.8,\n          \"goodFrom\": 7.2,\n          \"goodTo\": 7.6,\n          \"max\": 8.2\n        },\n        \"status\": \"GOOD\",\n        \"lastVisit\": null,\n        \"change\": null,\n        \"lastSix\": []\n      },\n      {\n        \"key\": \"chlorine\",\n        \"name\": \"Chlorine\",\n        \"value\": 1.5,\n        \"unit\": \"ppm\",\n        \"range\": {\n          \"min\": 0,\n          \"goodFrom\": 1,\n          \"goodTo\": 2,\n          \"max\": 5\n        },\n        \"status\": \"GOOD\",\n        \"lastVisit\": null,\n        \"change\": null,\n        \"lastSix\": []\n      },\n      {\n        \"key\": \"alkalinity\",\n        \"name\": \"Alkalinity\",\n        \"value\": 105,\n        \"unit\": \"ppm\",\n        \"range\": {\n          \"min\": 40,\n          \"goodFrom\": 80,\n          \"goodTo\": 120,\n          \"max\": 200\n        },\n        \"status\": \"GOOD\",\n        \"lastVisit\": null,\n        \"change\": null,\n        \"lastSix\": []\n      }\n    ],\n    \"queue\": {\n      \"position\": 1,\n      \"total\": 1\n    }\n  }\n}"
+                }
+              ]
+            },
+            {
+              "name": "Download Visit Report PDF",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/v1/visit-reports/{{reportId}}/pdf",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "v1",
+                    "visit-reports",
+                    "{{reportId}}",
+                    "pdf"
+                  ]
+                },
+                "description": "PDF of an approved service report. The owning customer may download approved reports only; office may download any report. Add `?inline=true` to display instead of download.\n\n**Access:** CUSTOMER (owner, approved reports) and office roles.\n\n**Endpoint:** `GET /visit-reports/:id/pdf`\n\n**Variables:** `baseUrl`, `reportId`.\n\n**Successful status:** 200 (`application/pdf`)."
+              },
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Download Visit Report PDF: expected status', () => pm.expect(pm.response.code).to.be.oneOf([200]));"
+                    ]
+                  }
                 }
               ]
             },

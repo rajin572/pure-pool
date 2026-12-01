@@ -35,7 +35,7 @@ Who "Backend", "UI" and "Owner" are / কারা Backend, UI, Owner: **Backend
 | ID | Topic / বিষয় | Ask / কাকে | How urgent / কতটা জরুরি | When we need the answer / উত্তর কখন দরকার |
 |---|---|---|---|---|
 | [D-01](#d-01) | NOT BUILT, needs the backend developer's answer. A customer adds a second pool or address / গ্রাহকের দ্বিতীয় pool বা ঠিকানা | Backend, UI, Owner | High | Before anyone plans multi-pool customers. Not blocking today's tests. / Multi-pool গ্রাহকের পরিকল্পনার আগে। আজকের test আটকাচ্ছে না। |
-| [D-02](#d-02) | NOT BUILT, no webhook secret or publishable key. Pay an invoice by card on the website / Website-এ কার্ডে invoice পরিশোধ | Backend, Owner | High | Before go-live, if customers should pay online. / Go-live-এর আগে, যদি গ্রাহক অনলাইনে দিতে চায়। |
+| [D-02](#d-02) | BUILT 1 Dec (website and customer app), waiting for a test payment. Pay an invoice by card on the website / Website-এ কার্ডে invoice পরিশোধ | Owner | High | Test before go-live. / Go-live-এর আগে test। |
 | [D-03](#d-03) | BUILT 29 Nov. Issue the repair balance invoice by hand / Repair balance invoice হাতে দেওয়া | Backend, UI | Medium | Before go-live check. / Go-live যাচাইয়ের আগে। |
 | [D-04](#d-04) | BUILT 29 Nov. Apply the free extra visit by hand / Free extra visit হাতে apply করা | Backend, UI | Medium | Only if the office will turn automatic mode off. / অফিস automatic mode বন্ধ করলে তবেই। |
 | [D-05](#d-05) | BUILT 29 Nov. Office adds a document to a customer / অফিস গ্রাহকের document যোগ করা | UI, Backend | Medium | Whenever convenient. / সুবিধামতো সময়ে। |
@@ -45,7 +45,7 @@ Who "Backend", "UI" and "Owner" are / কারা Backend, UI, Owner: **Backend
 | [D-09](#d-09) | MOBILE, DECIDED 30 Nov: build. Customer app screens the design leaves empty or does not have / Customer app-এর ফাঁকা বা না-থাকা screen | UI, Owner | High | Before the CA tracks of tasks 07, 10, 11. / CA task 07, 10, 11-এর আগে। |
 | [D-10](#d-10) | MOBILE. Customer app data the backend does not return / Customer app-এর যে data backend দেয় না | Backend, UI | Medium | Before CA task 09. / CA task 09-এর আগে। |
 | [D-11](#d-11) | MOBILE, DECIDED 30 Nov: build. Technician app visit-flow and quick-action gaps / Technician app-এর visit flow ও quick action-এর ঘাটতি | UI, Backend | High | Before TA tasks 06, 07, 09, 10. / TA task 06, 07, 09, 10-এর আগে। |
-| [D-13](#d-13) | MOBILE, NOT BUILT, needs the backend developer first. A new technician sets the first password / নতুন technician-এর প্রথম password | Backend, UI, Owner | High | Before real technicians are onboarded. Not blocking tests (use Forgot password or a password from Postman). / আসল technician onboard করার আগে। test আটকাচ্ছে না। |
+| [D-13](#d-13) | RESOLVED 1 Dec: the office sets the password. A new technician sets the first password / নতুন technician-এর প্রথম password | Backend, UI, Owner | High | Before real technicians are onboarded. Not blocking tests (use Forgot password or a password from Postman). / আসল technician onboard করার আগে। test আটকাচ্ছে না। |
 | [D-12](#d-12) | MOBILE. Technician app chat gaps / Technician app chat-এর ঘাটতি | Backend, UI | Low | Before TA task 11. / TA task 11-এর আগে। |
 
 "How much work" below is a rough feeling (small, medium, large), not an estimate. / নিচে "How much work" একটা মোটামুটি ধারণা (ছোট, মাঝারি, বড়), সঠিক হিসাব নয়।
@@ -133,6 +133,8 @@ Everything works, but customers have to contact the office to pay, and the offic
 4. The webhook marks the invoice paid; the window refreshes. Test with a Stripe test card. / Webhook invoice paid করে; window refresh হয়। Stripe test card দিয়ে test।
 
 **Where this is mentioned / কোথায় উল্লেখ আছে.** Task [08](tasks/08-billing.md) row #5, the "Pay" line in its screens list, test E08-05. Also [B-01](blockers.md) and [Q-03](../01-discovery/qa.md). Contract: [endpoints.md](endpoints.md) line 147; [api-spec.yaml](../04-architecture/api-spec.yaml) line 7351. Backend: `routes/billing.routes.js` 45, `services/billing.service.js` `checkout` 308 and `stripeWebhook` 339. Website: `src/components/invoices/InvoiceViewModal.tsx` line 135.
+
+**Status 2026-12-01: BUILT / তৈরি হয়েছে.** The webhook secret and the test publishable key are set; the website and the customer app take card payment with the backend's `clientSecret` (task 08). Left: the owner's test payment with a public webhook URL (blocker B-01). The 29 Nov note below is history.
 
 **Status 2026-11-29: still blocked / এখনো আটকে আছে.** Checked again (without reading the values): the backend has `STRIPE_SECRET_KEY` but `STRIPE_WEBHOOK_SECRET` is empty, and neither the backend nor the website has a Stripe publishable key or an `@stripe/stripe-js` package. A card form would collect a payment that is never confirmed, so it is not built. It needs the owner or backend to provide the webhook secret and the publishable key.
 আবার দেখা হয়েছে (মান না পড়ে): backend-এ `STRIPE_SECRET_KEY` আছে কিন্তু `STRIPE_WEBHOOK_SECRET` ফাঁকা, আর backend বা website কোথাও Stripe publishable key বা `@stripe/stripe-js` নেই। Card form এমন পেমেন্ট নিত যা কখনো confirm হয় না, তাই বানানো হয়নি। Owner বা backend-কে webhook secret ও publishable key দিতে হবে।
@@ -364,7 +366,7 @@ Screens to build / যে screen বানাতে হবে: Quotes (list, det
 
 **If we do nothing / কিছু না করলে.** The app hides what it cannot fill (no sample values). / app যা পূরণ করতে পারে না তা লুকিয়ে রাখবে (নমুনা মান দেখাবে না)।
 
-**Answer / উত্তর:** 2026-11-30, owner: everything the backend supports is shown. For fields the backend does not return, [Q-44](../01-discovery/qa.md) to the backend developer stays open; until then those parts stay hidden (no sample values). / Backend যা দেয় না সেগুলো Q-44-এর উত্তর না আসা পর্যন্ত লুকানো থাকবে।
+**Answer / উত্তর:** 2026-11-30, owner: everything the backend supports is shown. For fields the backend does not return, [Q-44](../01-discovery/qa.md) to the backend developer stays open; until then those parts stay hidden (no sample values). / Backend যা দেয় না সেগুলো Q-44-এর উত্তর না আসা পর্যন্ত লুকানো থাকবে। 2026-12-01: Q-44 answered, the backend now returns them; the History details screen shows the technician, arrival/departure, chemical descriptions, recommendation and a report PDF download (CA 09).
 
 ---
 
@@ -448,6 +450,8 @@ Nothing breaks. For our own tests we create technicians through Postman with a `
 - If the office types the password: a password field in the admin Create Technician modal (`POST /technicians {password}`), plus a line telling the technician to change it in Password & security.
 
 **Where this is mentioned / কোথায় উল্লেখ আছে.** Task [01](tasks/01-authentication.md) (TA track), [qa.md](../01-discovery/qa.md) Q-51, task [05](tasks/05-team.md) (Create Technician). Backend: `services/auth.service.js` `createTechnician` (about 600 to 660), `requestPasswordReset` 236, `resetPassword` 296.
+
+**Status 2026-12-01: RESOLVED.** The owner decided the office sets the technician's password: the admin "New technician" form has a password field and no email is sent. The 30 Nov note below is history.
 
 **Status 2026-11-30: NOT built, waiting for the backend developer.** The technician app's forgot-password flow is wired and works with the 6-digit code; that is the only first-password path today.
 **Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
