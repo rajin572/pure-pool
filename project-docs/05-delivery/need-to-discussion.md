@@ -1,7 +1,7 @@
 # Things we need to talk about with the backend and UI teams
 # Backend আর UI টিমের সাথে যে বিষয়গুলো নিয়ে কথা বলা দরকার
 
-Last updated 30 Nov 2026 (D-09 to D-13 for the mobile apps). / সর্বশেষ আপডেট ৩০ নভেম্বর ২০২৬ (mobile app-এর জন্য D-09 থেকে D-13)।
+Last updated 3 Dec 2026 (answers from the backend developer and the owner recorded; D-01 parked; all items below have a current status). / সর্বশেষ আপডেট ৩ ডিসেম্বর ২০২৬ (backend developer ও owner-এর উত্তর লেখা হয়েছে; D-01 স্থগিত)।
 
 ---
 
@@ -34,19 +34,19 @@ Who "Backend", "UI" and "Owner" are / কারা Backend, UI, Owner: **Backend
 
 | ID | Topic / বিষয় | Ask / কাকে | How urgent / কতটা জরুরি | When we need the answer / উত্তর কখন দরকার |
 |---|---|---|---|---|
-| [D-01](#d-01) | NOT BUILT, needs the backend developer's answer. A customer adds a second pool or address / গ্রাহকের দ্বিতীয় pool বা ঠিকানা | Backend, UI, Owner | High | Before anyone plans multi-pool customers. Not blocking today's tests. / Multi-pool গ্রাহকের পরিকল্পনার আগে। আজকের test আটকাচ্ছে না। |
+| [D-01](#d-01) | PARKED 1 Dec (owner: one pool per customer for now). A customer adds a second pool or address / গ্রাহকের দ্বিতীয় pool বা ঠিকানা | Backend, UI, Owner | Low now | Only if the client wants multi-pool customers; then ask the backend developer for the approve endpoint first. / Client multi-pool চাইলে তবেই। |
 | [D-02](#d-02) | BUILT 1 Dec (website and customer app), waiting for a test payment. Pay an invoice by card on the website / Website-এ কার্ডে invoice পরিশোধ | Owner | High | Test before go-live. / Go-live-এর আগে test। |
-| [D-03](#d-03) | BUILT 29 Nov. Issue the repair balance invoice by hand / Repair balance invoice হাতে দেওয়া | Backend, UI | Medium | Before go-live check. / Go-live যাচাইয়ের আগে। |
-| [D-04](#d-04) | BUILT 29 Nov. Apply the free extra visit by hand / Free extra visit হাতে apply করা | Backend, UI | Medium | Only if the office will turn automatic mode off. / অফিস automatic mode বন্ধ করলে তবেই। |
-| [D-05](#d-05) | BUILT 29 Nov. Office adds a document to a customer / অফিস গ্রাহকের document যোগ করা | UI, Backend | Medium | Whenever convenient. / সুবিধামতো সময়ে। |
-| [D-06](#d-06) | BUILT 29 Nov. Office opens a request for a customer / অফিস গ্রাহকের হয়ে request খোলা | Owner, UI | Low | Whenever convenient. / সুবিধামতো সময়ে। |
-| [D-07](#d-07) | NOTHING TO BUILD. Send a quote on its own / Quote আলাদা করে পাঠানো | Backend | Low | One quick question. / একটা ছোট প্রশ্ন। |
-| [D-08](#d-08) | 2 OF 3 BUILT 29 Nov. Three small gaps in the Leads page / Leads page-এর তিনটি ছোট ঘাটতি | Backend, UI | Low | Whenever convenient. / সুবিধামতো সময়ে। |
-| [D-09](#d-09) | MOBILE, DECIDED 30 Nov: build. Customer app screens the design leaves empty or does not have / Customer app-এর ফাঁকা বা না-থাকা screen | UI, Owner | High | Before the CA tracks of tasks 07, 10, 11. / CA task 07, 10, 11-এর আগে। |
-| [D-10](#d-10) | MOBILE. Customer app data the backend does not return / Customer app-এর যে data backend দেয় না | Backend, UI | Medium | Before CA task 09. / CA task 09-এর আগে। |
-| [D-11](#d-11) | MOBILE, DECIDED 30 Nov: build. Technician app visit-flow and quick-action gaps / Technician app-এর visit flow ও quick action-এর ঘাটতি | UI, Backend | High | Before TA tasks 06, 07, 09, 10. / TA task 06, 07, 09, 10-এর আগে। |
+| [D-03](#d-03) | BUILT 29 Nov, browser test pending. Issue the repair balance invoice by hand / Repair balance invoice হাতে দেওয়া | Owner (test) | Medium | Before go-live check. / Go-live যাচাইয়ের আগে। |
+| [D-04](#d-04) | BUILT, narrowed to Extra visits only on 3 Dec (Q-22), browser test pending. Apply the free extra visit by hand / Free extra visit হাতে apply করা | Owner (test), Client (Emergency?) | Medium | Only if the office will turn automatic mode off. / অফিস automatic mode বন্ধ করলে তবেই। |
+| [D-05](#d-05) | BUILT 29 Nov, browser test pending. Office adds a document to a customer / অফিস গ্রাহকের document যোগ করা | Owner (test) | Medium | Whenever convenient. / সুবিধামতো সময়ে। |
+| [D-06](#d-06) | BUILT 29 Nov, browser test pending. Office opens a request for a customer / অফিস গ্রাহকের হয়ে request খোলা | Owner (test) | Low | Whenever convenient. / সুবিধামতো সময়ে। |
+| [D-07](#d-07) | CLOSED 3 Dec (Q-25): no separate send. Send a quote on its own / Quote আলাদা করে পাঠানো | — | — | Nothing to do. / কিছু করার নেই। |
+| [D-08](#d-08) | 2 OF 3 BUILT 29 Nov. Removing an assignee is open: the backend rejects `null`. Three small gaps in the Leads page / Leads page-এর তিনটি ছোট ঘাটতি | Owner (yes to a backend change) | Low | Whenever convenient. / সুবিধামতো সময়ে। |
+| [D-09](#d-09) | BUILT 30 Nov (device test pending); add / edit pool stays off (D-01). Customer app screens the design leaves empty or does not have / Customer app-এর ফাঁকা বা না-থাকা screen | Owner (test) | High | Device test with the app tasks. / App task-এর device test-এর সাথে। |
+| [D-10](#d-10) | DONE 1 Dec (Q-44: the backend added the fields and the report PDF). Customer app data the backend does not return / Customer app-এর যে data backend দেয় না | Owner (test) | Medium | Device test of CA task 09. / CA task 09-এর device test। |
+| [D-11](#d-11) | BUILT 30 Nov to 1 Dec (device test pending). Technician app visit-flow and quick-action gaps / Technician app-এর visit flow ও quick action-এর ঘাটতি | Owner (test) | High | Device test of TA tasks 06, 07, 09, 10. / TA task 06, 07, 09, 10-এর device test। |
 | [D-13](#d-13) | RESOLVED 1 Dec: the office sets the password. A new technician sets the first password / নতুন technician-এর প্রথম password | Backend, UI, Owner | High | Before real technicians are onboarded. Not blocking tests (use Forgot password or a password from Postman). / আসল technician onboard করার আগে। test আটকাচ্ছে না। |
-| [D-12](#d-12) | MOBILE. Technician app chat gaps / Technician app chat-এর ঘাটতি | Backend, UI | Low | Before TA task 11. / TA task 11-এর আগে। |
+| [D-12](#d-12) | DONE 1 Dec (Q-46: the backend emits the event and a technician can start an office chat). Technician app chat gaps / Technician app chat-এর ঘাটতি | Owner (test) | Low | Device test of TA task 11. / TA task 11-এর device test। |
 
 "How much work" below is a rough feeling (small, medium, large), not an estimate. / নিচে "How much work" একটা মোটামুটি ধারণা (ছোট, মাঝারি, বড়), সঠিক হিসাব নয়।
 
@@ -94,7 +94,7 @@ Nothing breaks. Customers have their first pool and address from onboarding. The
 **Status 2026-11-29: NOT built, and why / কেন বানানো হয়নি.** We re-read the backend for the approval question and it is confirmed, not just a worry. `POST /pools` and `POST /onboarding/pool` both create the pool as `PENDING_VERIFICATION` / `PENDING_REVIEW` and attach it to a `Signup` only if one is `WAITING` (`pools.service.js` 48 to 64, `customers.service.js` 450 to 465). An already-approved customer has no waiting sign-up, so the pool gets no sign-up and `notifyOffice` is not called. The only code that moves a pool out of pending is `reviewSignup` (`customers.service.js` 337), which needs that sign-up. So an extra pool added from the website would sit pending forever and the office would never see it. A button that creates it would be a fake action (ADR-0006). **One question for the backend developer:** how should the office see and approve a second pool for an approved customer? Once they answer, the website part is the plan in 'How it would be built' below.
 আমরা backend আবার পড়েছি, এটা এখন নিশ্চিত, শুধু আশঙ্কা নয়। `POST /pools` আর `POST /onboarding/pool` দুটোই pool-কে `PENDING_VERIFICATION` / `PENDING_REVIEW` করে বানায় এবং শুধু `WAITING` sign-up থাকলে তাতে জোড়ে। আগেই approved গ্রাহকের কোনো waiting sign-up নেই, তাই pool কোনো sign-up পায় না আর `notifyOffice` ডাকা হয় না। Pool-কে pending থেকে বের করে শুধু `reviewSignup`, যার ওই sign-up লাগে। তাই website থেকে বাড়তি pool যোগ করলে চিরকাল pending থাকবে, অফিস কখনো দেখবে না। এমন button নকল কাজ হবে (ADR-0006)। **Backend developer-কে একটি প্রশ্ন:** আগেই approved গ্রাহকের দ্বিতীয় pool অফিস কীভাবে দেখবে ও approve করবে?
 
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** **2026-12-01, owner: one pool per customer for now**, no add-pool button in the website or the app (Q-53: skip). 2026-12-03, backend developer (QA_ANSWERS_BN.md): it is possible on the backend: `POST /properties`, then `POST /pools`; the new pool starts `PENDING_REVIEW`, the office approves it, and each pool then goes through its own quote, contract and installation. We still found no office screen or endpoint that approves an extra pool of an already approved customer (`pools.service.js` 57 to 58; `notifyOffice` is not called), so before anything is built the backend developer must name the approve step. Business question for the client: any discount on a second pool (none today).
 
 ---
 
@@ -139,7 +139,7 @@ Everything works, but customers have to contact the office to pay, and the offic
 **Status 2026-11-29: still blocked / এখনো আটকে আছে.** Checked again (without reading the values): the backend has `STRIPE_SECRET_KEY` but `STRIPE_WEBHOOK_SECRET` is empty, and neither the backend nor the website has a Stripe publishable key or an `@stripe/stripe-js` package. A card form would collect a payment that is never confirmed, so it is not built. It needs the owner or backend to provide the webhook secret and the publishable key.
 আবার দেখা হয়েছে (মান না পড়ে): backend-এ `STRIPE_SECRET_KEY` আছে কিন্তু `STRIPE_WEBHOOK_SECRET` ফাঁকা, আর backend বা website কোথাও Stripe publishable key বা `@stripe/stripe-js` নেই। Card form এমন পেমেন্ট নিত যা কখনো confirm হয় না, তাই বানানো হয়নি। Owner বা backend-কে webhook secret ও publishable key দিতে হবে।
 
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** **2026-12-01, owner: card payment with the backend's `clientSecret`, in both the website and the app** (Q-37, no RevenueCat). Built. Test card `4242 4242 4242 4242`; the invoice turns paid when the webhook arrives, so the screen re-fetches the invoice after paying (backend developer, Q-03). Locally: `stripe listen --forward-to localhost:5000/api/v1/webhooks/stripe`. Left: the owner's test payment (B-01).
 
 ---
 
@@ -172,7 +172,7 @@ Admin-এর repair quote page-এ quote accepted ও deposit invoiced হলে
 
 **Status 2026-11-29: BUILT.** The admin quote page shows 'Issue balance invoice' on an accepted repair quote whose deposit is invoiced. A window lists the pool's completed repair visits that belong to the quote and the office picks one. Needs the owner's browser test (task 07, E07-07, F07-04).
 
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** 2026-12-03, backend developer: a repair is billed 50 percent deposit and 50 percent at the end; the manual route for the balance is `POST /quotes/:id/repair-balance` (what we call). The developer also named `POST /invoices`, which creates a plain invoice and is not the repair-balance step. Built; browser test pending.
 
 ---
 
@@ -203,9 +203,9 @@ Visit drawer-এ একটা button, শুধু সম্পন্ন extra v
 
 **Where this is mentioned / কোথায় উল্লেখ আছে.** Task [08](tasks/08-billing.md) row #16 and test E08-16. Policy side: task [12](tasks/12-administration.md) (Business Policies, `complimentaryExtraVisitPolicy`). Contract: [endpoints.md](endpoints.md) line 158; [api-spec.yaml](../04-architecture/api-spec.yaml) line 8032. Backend: `routes/billing.routes.js` 10, `services/billing.service.js` `complimentaryVisitStatus` 551 and `applyExtraVisitAllowance` 574.
 
-**Status 2026-11-29: BUILT.** The Schedule visit drawer shows 'Apply free extra visit' for completed Extra and Emergency visits. The message says whether the free visit was used or a pending charge was queued. Needs the owner's browser test (task 08, E08-16).
+**Status 2026-12-03: BUILT, narrowed to Extra only (Q-22).** The Schedule visit drawer shows 'Apply free extra visit' for completed Extra visits only; Emergency is hidden because the default policy refuses it. Whether Emergency should also qualify is the client's business decision (backend developer, 2026-12-03); nothing changes in the frontend until the client confirms. (First built 2026-11-29 for Extra and Emergency.) The message says whether the free visit was used or a pending charge was queued. Needs the owner's browser test (task 08, E08-16).
 
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** 2026-12-03, backend developer (Q-22): the free visit applies to `EXTRA` visits only, and whether Emergency should qualify is the client's business decision. Done: the button shows only on completed Extra visits. Nothing changes for Emergency until the client confirms.
 
 ---
 
@@ -234,7 +234,7 @@ An "Add document" window: upload the file (`POST /uploads`), fill in kind, title
 
 **Status 2026-11-29: BUILT (one placement chosen).** Customer page > Pools tab > each pool now has a 'Documents' sub-tab with the list and an 'Add document' window (file, title, kind, who can see it, optional equipment). It is on the pool because the backend ties a document to a pool. If the designer wants it somewhere else, only the placement changes. Needs the owner's browser test (task 06, E06-12).
 
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** 2026-12-03, backend developer: `POST /documents` is for the office; kinds `MANUAL, WARRANTY, CERTIFICATE, REPORT, CONTRACT, INVOICE, OTHER` (stated by the developer, not checked in the code); upload the file first with `POST /uploads`. Placement (pool Documents tab) is built; no designer has asked for another place.
 
 ---
 
@@ -263,7 +263,7 @@ Requests page-এ "New request" button: গ্রাহকের pool, kind, urg
 
 **Status 2026-11-29: BUILT.** The admin Requests page has a 'New request' button. The office searches the customer's pool, picks what they need and the urgency, and writes the description. Urgent and emergency requests also open an emergency. Needs the owner's browser test (task 10).
 
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** 2026-12-03, backend developer: the office may call `POST /service-requests` with a `poolId`; the customer is taken from the pool. Built; browser test pending.
 
 ---
 
@@ -287,7 +287,7 @@ When the office prices a quote and presses "Send to customer", the screen calls 
 
 **Status 2026-11-29: nothing to build.** The backend does the send inside the price step (`send: true`), so a separate button would be a duplicate. Left as is unless the backend developer names a case that needs it.
 
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** **2026-12-03, backend developer (Q-25): closed.** Pricing and sending are one action (the price call with `send: true`). `TO_PRICE` opens the pricing step; `DRAFT` is priced but not yet sent and opens the editable preview. No separate Send button.
 
 ---
 
@@ -322,7 +322,7 @@ Backend lead-এ `customerId` জুড়তে দেয়, আর "Converted
 
 **Status 2026-11-29:** (1) Tab counts: BUILT on our side. The backend sends none, so each tab asks for one row of its status and reads the total (four small calls). (3) Customer picker: BUILT, the lead window searches customers and sets `customerId`. (2) Removing an assignee: NOT possible, the backend rejects `null`. Needs the owner's browser test (F04-06, F04-07).
 
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** 2026-12-03, backend developer: the lead's assignee can be set but not cleared (the validator accepts only an id); lead statuses are `NEW, CONTACTED, CONVERTED, CLOSED`. The developer offered to accept `null` (a very small change). Backend edits have been allowed since 1 Dec, so only the owner's yes is missing; then add a "Nobody" option to the assignee list. "Converted" stays a manual status; the customer picker covers linking.
 
 ---
 
@@ -348,6 +348,8 @@ App-এ Quotes আর Contracts না থাকলে installation quote accept
 **Answer / উত্তর:** **2026-11-30, owner: build them all**, matching the app's existing design exactly (the website screen is the model for data and actions). The backend's features are final from the client. / **২০২৬-১১-৩০, owner: সবগুলো বানাতে হবে**, app-এর বর্তমান design-এর সাথে হুবহু মিলিয়ে (data আর কাজের জন্য website-এর screen নমুনা)। Backend-এর feature client-এর কাছ থেকে চূড়ান্ত।
 Screens to build / যে screen বানাতে হবে: Quotes (list, detail, accept / decline, repair sign, reopen, PDF) · Contracts (list, detail, sign, PDF) · My plans · Notifications list · Notification settings toggles · Request detail + cancel · Support chat (AI assistant with "talk to a human", and message your technician) from the chat button and Contact us. Add / edit pool waits for the backend answer in [D-01](#d-01) (an extra pool of an approved customer cannot be approved today). / Add / edit pool [D-01](#d-01)-এর backend উত্তরের অপেক্ষায়।
 
+**Status 2026-12-03: BUILT 30 Nov in the customer app** (quotes, contracts, My plans, notifications, request detail and cancel, support chat, PDF download); add / edit pool stays off (D-01). Needs the owner's device test.
+
 ---
 
 <a id="d-10"></a>
@@ -367,6 +369,8 @@ Screens to build / যে screen বানাতে হবে: Quotes (list, det
 **If we do nothing / কিছু না করলে.** The app hides what it cannot fill (no sample values). / app যা পূরণ করতে পারে না তা লুকিয়ে রাখবে (নমুনা মান দেখাবে না)।
 
 **Answer / উত্তর:** 2026-11-30, owner: everything the backend supports is shown. For fields the backend does not return, [Q-44](../01-discovery/qa.md) to the backend developer stays open; until then those parts stay hidden (no sample values). / Backend যা দেয় না সেগুলো Q-44-এর উত্তর না আসা পর্যন্ত লুকানো থাকবে। 2026-12-01: Q-44 answered, the backend now returns them; the History details screen shows the technician, arrival/departure, chemical descriptions, recommendation and a report PDF download (CA 09).
+
+**Status 2026-12-03: DONE.** Q-44 was answered on 1 Dec: the backend now returns the technician (name, photo), arrival and departure times, a description per chemical and a recommendation, and a report PDF (`GET /visit-reports/:id/pdf`). The customer app shows them and has "Download report". Technician phone and file size are still not returned and stay hidden. Needs the owner's device test.
 
 ---
 
@@ -392,6 +396,8 @@ Screens to build / যে screen বানাতে হবে: Quotes (list, det
 **Answer / উত্তর:** **2026-11-30, owner: build them**, in the technician app's existing design. / **২০২৬-১১-৩০, owner: বানাতে হবে**, technician app-এর বর্তমান design-এ।
 1. Pool picker: search box + result list (existing list-tile style) for Request quote and Emergency. 2. Pool data verification opens from visit step 0 ("Confirm pool"); water types follow the backend values (Q-47). 3. A reason field in the Add Chemical sheet when the quantity is over the allowance. 4. A "Complete installation" step / button for installation visits. 5. A Notifications list (the bell opens it; Notification settings gets its toggles). 6. Small items: visit title instead of "Weekly maintenance", a "sent back" badge on Home, report flags in the submitted dialog.
 
+**Status 2026-12-03: BUILT.** Pool picker, Pool data verification (water types as in Q-47, `BROMINE` now valid), chemical reason (shown as soon as the draft says a chemical is over its allowance, because the backend now returns `allowanceQuantity`), complete installation, notifications list, equipment status chips (Q-54), recommendation field. Needs the owner's device test.
+
 ---
 
 <a id="d-12"></a>
@@ -406,6 +412,8 @@ Screens to build / যে screen বানাতে হবে: Quotes (list, det
 **If we do nothing / কিছু না করলে.** Chat works for office-started conversations; the dots are hidden. / অফিস শুরু করা chat চলবে; চিহ্নগুলো লুকানো থাকবে।
 
 **Answer / উত্তর:** 2026-11-30, owner: build what the backend supports (attachments with text, read ticks, live updates). Presence dots stay hidden and chats are started by the office, because the backend has no presence and no way for a technician to start one ([Q-46](../01-discovery/qa.md) open). / Backend যা সমর্থন করে তা বানানো হবে; presence আর নতুন chat backend-এ নেই, তাই Q-46-এর উত্তর পর্যন্ত লুকানো।
+
+**Status 2026-12-03: DONE.** Q-46 was answered on 1 Dec: the backend emits `conversation:updated`, and a technician starts an office chat with `POST /conversations {}` (the app has "Message the office"). Presence dots stay hidden (the backend has no presence). Needs the owner's device test.
 
 ---
 
@@ -454,7 +462,7 @@ Nothing breaks. For our own tests we create technicians through Postman with a `
 **Status 2026-12-01: RESOLVED.** The owner decided the office sets the technician's password: the admin "New technician" form has a password field and no email is sent. The 30 Nov note below is history.
 
 **Status 2026-11-30: NOT built, waiting for the backend developer.** The technician app's forgot-password flow is wired and works with the 6-digit code; that is the only first-password path today.
-**Answer / উত্তর:** _not answered yet / এখনো উত্তর আসেনি_
+**Answer / উত্তর:** **2026-12-01 (Q-51), resolved.** The admin "New technician" form has an optional password: filled, the technician signs in with it; empty, the backend uses `TECHNICIAN_DEFAULT_PASSWORD` from its `.env` (12 to 72 characters), and if that is empty it emails a setup code as before. The technician can also use the app's Forgot password (email, 6-digit code).
 
 ---
 
@@ -488,4 +496,10 @@ Fill this in when something is decided, so nobody has to remember. / কিছ�
 |---|---|---|---|---|
 | D-09, D-11 | 2026-11-30 | Owner | Build every app screen the backend supports but the app lacks, in the app's exact design (see the answers above; ADR-0007 amendment) | CA / TA tracks of tasks 02, 03, 07, 09, 10, 11 |
 | D-10, D-12 | 2026-11-30 | Owner | Show everything the backend supports; what the backend lacks stays hidden until Q-44 / Q-46 are answered | CA 09, TA 11 |
+| D-01 | 2026-12-01 | Owner | One pool per customer for now; no add-pool button (Q-53 skipped). Reopen only if the client wants multi-pool customers and the backend names the approve step | None |
+| D-02 | 2026-12-01 | Owner | Card payment in the website and the app with the backend's `clientSecret`, no RevenueCat (Q-37) | Task 08 (built; test payment left) |
+| D-04 | 2026-12-03 | Backend developer, owner | Free extra visit button on Extra visits only (Q-22); Emergency is the client's decision | Task 08 (button narrowed) |
+| D-07 | 2026-12-03 | Backend developer | No separate Send quote (Q-25) | None |
+| D-10, D-12 | 2026-12-01 | Owner, backend | Backend added the report fields and PDF (Q-44) and the `conversation:updated` event plus technician-started office chat (Q-46) | CA 09, TA 11 (built) |
+| D-13 | 2026-12-01 | Owner, backend developer | Office sets the technician's first password in the admin form, or a default password from the backend `.env`; Forgot password also works (Q-51) | Task 05 (built) |
 | | | | | |

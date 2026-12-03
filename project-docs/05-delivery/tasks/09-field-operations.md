@@ -4,7 +4,7 @@
 |---|---|---|---|
 | Testing | 2026-11-24 | — | `05-delivery/reports/09-field-operations.md` (write when done) |
 
-Postman folder **Field Operations**: 22 requests, **18 in scope**, 4 technician-app only (not wired in the web apps; wired in the technician app, see "Mobile apps" below).
+Postman folder **Field Operations**: 23 requests, **19 in scope** (the new report PDF, #19, was added 2026-12-03), 4 technician-app only (not wired in the web apps; wired in the technician app, see "Mobile apps" below).
 
 ## Depends on
 
@@ -50,6 +50,7 @@ Tick **Wired** when the call is live in the app and **Tested** when its browser 
 | 16 | ☑ | ☐ | BOTH (ADMIN used; website uses `GET /pools/:id` instead, see Notes) | GET | `/visit-reports/{{reportId}}` | Get Visit Report Details |  |
 | 17 | ☑ | ☐ | ADMIN | POST | `/visit-reports` | Create Report from Office | visitId, beforePhotos, afterPhotos, customerNotes |
 | 18 | ☑ | ☐ | ADMIN | POST | `/visit-reports/{{reportId}}/review` | Approve or Return Visit Report | approve |
+| 19 | ☑ | ☐ | BOTH (ADMIN: Download PDF on the report page; the customer app has the same button) | GET | `/visit-reports/{{reportId}}/pdf` | Download Visit Report PDF | the office may download any report, a customer only an approved one of their own pool (added 2026-12-03) |
 
 **Not wired in the web apps (technician app, see "Mobile apps" below)** — use these Postman requests (or, once its TA track is done, the technician app) to create test data when a screen above needs it:
 
@@ -147,6 +148,7 @@ Needs approved reports (customers see only `APPROVED` ones). **Screens:** `(tabs
 |---|---|---|---|---|---|
 | 1 | ☑ | ☐ | GET | `/visit-reports` | History list (month groups built on the phone), Home recent activity (`?limit=3`) |
 | 2 | ☑ | ☐ | GET | `/visit-reports/{{reportId}}` | History details (`customerReport`) |
+| 3 | ☑ | ☐ | GET | `/visit-reports/{{reportId}}/pdf` | History details → Download report (Q-44) |
 
 **Tasks**
 

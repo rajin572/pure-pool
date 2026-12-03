@@ -37,9 +37,9 @@ flowchart LR
 | [03](tasks/03-catalog.md) | Catalog | 9 / 10 | Done 2026-11-23 (12/12 pass by the owner's manual run) | [report](reports/03-catalog.md) |
 | [04](tasks/04-customers.md) | Customers | 13 / 15 wired (Leads added 2026-11-24; 2 properties endpoints in [need-to-discussion.md](need-to-discussion.md)) | Testing (built 2026-11-23, awaiting owner's browser run) | — |
 | [05](tasks/05-team.md) | Team | 12 / 14 | Testing (built 2026-11-23, awaiting owner's browser run) | — |
-| [06](tasks/06-pools.md) | Pools | 10 / 12 wired (2 deferred, see Notes) | Testing (built 2026-11-23, awaiting owner's browser run) | — |
-| [07](tasks/07-sales.md) | Sales | 17 / 19 wired (2 deferred, see Notes) | Testing (built 2026-11-23, awaiting owner's browser run) | — |
-| [08](tasks/08-billing.md) | Billing | 14 / 16 wired (2 deferred, see Notes) | Testing (built 2026-11-24, awaiting owner's browser run) | — |
+| [06](tasks/06-pools.md) | Pools | 11 / 12 wired (1 parked: D-01 extra pool; `POST /documents` wired 2026-11-29) | Testing (built 2026-11-23, awaiting owner's browser run) | — |
+| [07](tasks/07-sales.md) | Sales | 18 / 19 wired (`/repair-balance` wired 2026-11-29; `/send` closed, Q-25) | Testing (built 2026-11-23, awaiting owner's browser run) | — |
+| [08](tasks/08-billing.md) | Billing | 16 / 16 wired (`/complimentary-entitlement` 2026-11-29, card payment 2026-12-01; test payment left, B-01) | Testing (built 2026-11-24, awaiting owner's browser run) | — |
 | [09](tasks/09-field-operations.md) | Field Operations | 18 / 18 wired (4 technician-app out of scope) | Testing (built 2026-11-24, awaiting owner's browser run) | — |
 | [10](tasks/10-service-requests.md) | Service Requests | 11 / 12 | Testing (built 2026-11-24, awaiting owner's browser run) | — |
 | [11](tasks/11-support-ai.md) | Support & AI | 8 / 8 | Testing (built 2026-11-24, awaiting owner's browser run) | — |

@@ -149,7 +149,7 @@ Runs together with TA task 09: the equipment endpoints work **only while the vis
 | 1 | ☑ | ☐ | GET | `/pools?search=` | Pool picker for Request quote (task 07) and Emergency (task 10). Returns only pools with a visit assigned to this technician |
 | 2 | ☑ | ☐ | POST | `/equipment` | Add Equipment sheet `{poolId, type, brand, model, serialNumber, warrantyYears}` |
 | 3 | ☑ | ☐ | POST | `/equipment/{{equipmentId}}/replace` | Work Done → "Replace" opens the Add Equipment sheet in replace mode (new unit's details) |
-| 4 | ☐ | ☐ | PATCH | `/equipment/{{equipmentId}}` | Equipment status / notes (e.g. `REPAIR_NEEDED`): API hook exists, no control in the design to wire it to (Q-54) |
+| 4 | ☑ | ☐ | PATCH | `/equipment/{{equipmentId}}` | Wired 2026-12-01 (Q-54): status chips `REPAIR_NEEDED` / `REPLACED` and notes on the Work Done equipment rows, sent on step 3 Continue. |
 | 5 | ☑ | ☐ | POST | `/pools/{{poolId}}/corrections` | Pool data verification `{visitId, changes}` |
 
 **Tasks**

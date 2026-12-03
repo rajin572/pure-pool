@@ -125,7 +125,7 @@ Needs an approved customer with at least one issued invoice (pending customers g
 | 1 | ☑ | ☐ | GET | `/invoices` | Payments tabs: Outstanding `?tab=outstanding`, Paid `?tab=paid`, All (no tab); `meta.counts`; Home balance; Invoices (paid list) |
 | 2 | ☑ | ☐ | GET | `/invoices/{{invoiceId}}` | Invoice details: `lineItems`, `subtotal`, `taxAmount`, `total`, `dueAt`, `status`, `payments`, `events` |
 | 3 | ☑ | ☐ | POST | `/invoices/{{invoiceId}}/payment-intent` | Invoice details "Pay" → Stripe payment sheet (`features/payments/usePayInvoice.ts`) |
-| 4 | ☐ | ☐ | GET | `/invoices/{{invoiceId}}/pdf` | Invoices → download (needs Q-38) |
+| 4 | ☑ | ☐ | GET | `/invoices/{{invoiceId}}/pdf` | Wired 2026-12-01 (Q-38): Download PDF on the invoice details. |
 
 **Tasks**
 

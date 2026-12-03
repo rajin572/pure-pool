@@ -117,7 +117,7 @@ Needs app tasks 01–02 and a technician with visits today (admin Schedule, task
 | # | Wired | Tested | Method | Path | Screen / action |
 |---|---|---|---|---|---|
 | 1 | ☑ | ☐ | GET | `/technician/home` | Home: date, greeting, in-progress card, Up next, Completed, counts |
-| 2 | ☐ | ☐ | POST | `/technician/location` | **No UI in the design.** Location heartbeat, decided by [Q-39](../../01-discovery/qa.md) |
+| 2 | ☑ | ☐ | POST | `/technician/location` | Wired 2026-12-01 (Q-39): foreground heartbeat every 60 s while a visit is ASSIGNED, EN_ROUTE or IN_PROGRESS (`features/realtime/useLocationHeartbeat`, `expo-location`). |
 
 Response: `{date, greetingName, inProgress, upNext[], completed[], counts{total, done, unreadNotifications, reportsSentBack}, pools}`; visits come with pool (name, photos, address, location) and customer (name, phone, avatarUrl).
 

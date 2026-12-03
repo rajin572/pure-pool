@@ -33,7 +33,7 @@ Tick **Wired** when the call is live in the app and **Tested** when its browser 
 | 4 | ☑ | ☑ | ADMIN | GET | `/catalog` | List Catalog Items | kind=PART/CHEMICAL/EQUIPMENT_TYPE/EQUIPMENT_BRAND/CHECKLIST_TASK |
 | 5 | ☑ | ☑ | ADMIN | POST | `/catalog` | Create Catalog Item | kind, name |
 | 6 | ☑ | ☑ | ADMIN | PATCH | `/catalog/{{catalogItemId}}` | Update Catalog Item | active |
-| 7 | ☑ | ☑ | ADMIN | GET | `/water-ranges` | List Water Ranges | Read-only display (see Notes, qa.md Q-36) |
+| 7 | ☑ | ☑ | ADMIN | GET | `/water-ranges` | List Water Ranges | Display plus an Edit button per row through `PATCH /catalog/:id` (2026-12-03, qa.md Q-36; see Notes) |
 | 8 | ☑ | ☑ | ADMIN | PUT | `/catalog/order` | Reorder Catalog Items | ids (visit checklist up/down arrows) |
 | 9 | ☑ | ☑ | ADMIN | DELETE | `/catalog/{{catalogItemId}}` | Delete Unused Catalog Item | Added a delete action (trash icon) to parts, chemicals, equipment types/brands and checklist tasks |
 
@@ -86,7 +86,8 @@ Run against the local backend with the dev-browser skill. Record Pass/Fail plus 
 
 - [x] Admin `deletePlan` → no `DELETE /plans/:id`; there never was a delete button in this tab, only the active/inactive `Switch`, which now calls `PATCH /plans/:id {active}`. Nothing to relabel.
 - [x] Admin `deletePart/deleteEquipment/deleteChemical/deleteChecklistItem` → `DELETE /catalog/:id` (unused items only). Added a delete action (trash icon) next to each row's Edit button/switch so this endpoint is reachable and testable.
-- [x] Admin `updateWaterRanges` → only `GET /water-ranges` exists, and the example response shows `catalogItemId` on `ph` only, not on the other three readings — see [qa.md Q-36](../../01-discovery/qa.md). Decision: keep this tab **read-only** (table + a preview card computed from the live ranges) until the backend confirms all four are editable `WATER_RANGE` catalog items. No fake save button was kept.
+- **Update 2026-12-03 (Q-36 answered):** the four ranges are editable `WATER_RANGE` catalog items (the backend seed `scripts/setup.js` creates all four). The Water ranges tab now has an Edit button per row: lowest, good from, good to and highest, checked in order before saving, sent with `PATCH /catalog/:id` (only the changed fields), the backend message is shown on error, and a range without a catalog item shows "Not editable". Values are still the design defaults; the client has not confirmed them. Needs the owner's browser test (new case F03-water-edit: edit pH good-to, save, reload, value stays; enter good-from above good-to, expect the order message).
+- [x] (superseded by the update above) Admin `updateWaterRanges` → only `GET /water-ranges` exists, and the example response shows `catalogItemId` on `ph` only, not on the other three readings — see [qa.md Q-36](../../01-discovery/qa.md). Decision: keep this tab **read-only** (table + a preview card computed from the live ranges) until the backend confirms all four are editable `WATER_RANGE` catalog items. No fake save button was kept.
 - [x] Admin `updateLabourRate` → `PUT /settings/labourRate {value:{hourlyRateEUR}}` (Administration folder). Current value is read via `GET /settings/policies` (`data.labourRate.hourlyRateEUR`), also Administration-owned; wiring only the field use here, not the rest of that folder.
 
 ## Website

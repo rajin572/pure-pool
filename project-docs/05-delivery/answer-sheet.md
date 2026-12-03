@@ -6,6 +6,16 @@ Toiri: 1 Dec 2026. Source: [qa.md](../01-discovery/qa.md), [need-to-discussion.m
 
 🔴 = kono kaj atke ache ba go-live er age lagbe. Baki gulo te ekhon ekta default cholche.
 
+> **Update 3 Dec 2026.** Prai shob proshner uttor [qa.md](../01-discovery/qa.md) e likha hoyeche (owner er 1 Dec uttor, backend developer er `QA_ANSWERS_BN.md` ar 3 Dec er PDF). Ei sheet ta ekhon shudhu ittihas. **Ekhono sotti baki:**
+> - **2** Live backend URL (Q-07): deploy er por apni dibben.
+> - **3** Website domain (placeholder `beyondstyles.co.uk` bodlate hobe).
+> - **21, 22** Asol contact info, FAQ, Terms, Privacy (Q-43): apatoto dummy text rakhar decision, go-live er age client theke nite hobe.
+> - **26** Emergency visit e free extra visit hobe kina (Q-22): client er decision, ekhon shudhu Extra.
+> - **40** Lead assignee soranor jonno backend e `null` allow korbo kina (D-08): apnar yes lagbe.
+> - **41** Exposed credential (MongoDB, Stripe, OpenAI, Gmail) bodlano, deploy er age.
+> - Water range value (Q-36): client confirm kore ni, seed default cholche.
+> Baki sob (1, 4 theke 20, 23 theke 25, 27 theke 39, 42 theke 56) uttor pawa gechhe, qa.md te dekhun.
+
 | Part | Ke uttor dibe | Proshno |
 |---|---|---|
 | A | Apni (owner) | 1 – 20 |

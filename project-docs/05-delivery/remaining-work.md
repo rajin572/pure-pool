@@ -1,7 +1,7 @@
 # What is still pending
 # যা এখনো বাকি আছে
 
-Updated 30 Nov 2026 (item 10, mobile apps). / ৩০ নভেম্বর ২০২৬ (১০ নম্বর, mobile app)।
+Updated 3 Dec 2026 (items 2, 3, 4, 8, 9, 10 brought up to date; the 1 to 3 Dec answers are recorded). / ৩ ডিসেম্বর ২০২৬ (২, ৩, ৪, ৮, ৯, ১০ নম্বর হালনাগাদ; ১ থেকে ৩ ডিসেম্বরের উত্তর লেখা হয়েছে)।
 
 This file lists the work that is not finished yet. Endpoints that have no screen are in [need-to-discussion.md](need-to-discussion.md).
 এই ফাইলে বাকি কাজের তালিকা। যে endpoint-এর screen নেই সেগুলো [need-to-discussion.md](need-to-discussion.md)-এ।
@@ -14,15 +14,15 @@ We made this list by reading the task files and searching the code. We did not o
 | # | Problem / সমস্যা | Can we start now? / এখন শুরু করা যায়? |
 |---|---|---|
 | [1](#r-01) | Admin bell shows fake notifications / Admin bell-এ নকল notification | **Built 29 Nov**, needs the owner's test / বানানো হয়েছে |
-| [2](#r-02) | Help Center shows made-up phone numbers and FAQ / Help Center-এ বানানো ফোন নম্বর ও FAQ | No, we need real info from the owner / না, owner-এর কাছ থেকে আসল তথ্য লাগবে |
-| [3](#r-03) | New staff cannot accept an invite by link / নতুন staff link দিয়ে invite accept করতে পারে না (page exists, the email has no link) | Backend only / শুধু backend |
-| [4](#r-04) | 3 website pages not built / ৩টি website page বানানো হয়নি | Only if the owner wants them / Owner চাইলে |
+| [2](#r-02) | Help Center shows made-up phone numbers and FAQ / Help Center-এ বানানো ফোন নম্বর ও FAQ | Parked: owner said keep the dummy text for now (Q-43) / স্থগিত: owner বলেছেন এখন dummy লেখাই থাকুক |
+| [3](#r-03) | New staff cannot accept an invite by link / নতুন staff link দিয়ে invite accept করতে পারে না | **Done 1 Dec** (page and email link) |
+| [4](#r-04) | 3 website pages not built / ৩টি website page বানানো হয়নি | **Done 1 Dec** (built), owner's test pending |
 | [5](#r-05) | Tasks 04 to 12 are not tested yet / Task 04 থেকে 12 test হয়নি | Waiting for the owner / Owner-এর অপেক্ষায় |
 | [6](#r-06) | Task 02: 2 test cases not run / Task 02-এর ২টি test চালানো হয়নি | **Yes** / হ্যাঁ |
 | [7](#r-07) | Two small checks not done / ২টি ছোট check বাকি | Later, during tests / পরে, test-এর সময় |
-| [8](#r-08) | Things blocked by others / অন্যের কারণে আটকে আছে | No / না |
-| [9](#r-09) | Questions nobody answered / যে প্রশ্নের উত্তর আসেনি | No / না |
-| [10](#r-10) | The two mobile apps are not connected to the backend yet / দুটি mobile app এখনো backend-এ জোড়া হয়নি | **Yes**, app task 00 first / হ্যাঁ, আগে app task 00 |
+| [8](#r-08) | Things blocked by others / অন্যের কারণে আটকে আছে | Mostly closed; see the table / বেশিরভাগ বন্ধ, table দেখুন |
+| [9](#r-09) | Questions nobody answered / যে প্রশ্নের উত্তর আসেনি | Almost all answered; see the list / প্রায় সবই উত্তর পেয়েছে |
+| [10](#r-10) | The two mobile apps / দুটি mobile app | **Built 30 Nov to 1 Dec**, waiting for the owner's device tests |
 
 ---
 
@@ -92,7 +92,7 @@ Put the real information in one static file and delete the made-up text. If the 
 
 **Files / ফাইল.** `src/service/HelpCenterService/HelpCenterServiceApi.ts` (`EMERGENCY_INFO` and `MOCK_HELP_FAQS`). Question Q-11 in `qa.md`.
 
-**Status / অবস্থা:** Waiting for the owner's real information. / Owner-এর আসল তথ্যের অপেক্ষায়।
+**Status / অবস্থা:** PARKED 1 Dec (Q-43, owner: skip for now, keep the dummy text). The made-up numbers and FAQ are still in the website and both apps, so they **must be replaced with the client's real contact details, FAQ, Terms and Privacy text before go-live**. The contact form now always posts a public lead (`POST /public/leads`) and the office gets an email. / স্থগিত: owner বলেছেন এখন dummy লেখা থাকুক। Go-live-এর আগে আসল তথ্য বসাতেই হবে।
 
 ---
 
@@ -120,7 +120,7 @@ Admin-এ `/accept-invite` page বানানো। URL থেকে token প
 
 **Correction 29 Nov 2026:** the admin page already exists, built in task 05: `pure_pool_backoffice_admin_dashboard/src/pages/Auth/AcceptInvite.tsx`, route `/staff/accept-invite` (the original text above is out of date). What is still open is only the backend side: the email carries a raw token, not a link (B-02, Q-08), so the person must paste the token. / সংশোধন: Admin page আগেই আছে (task 05), উপরের লেখা পুরনো। এখনো খোলা শুধু backend-এর দিক: email-এ link নয়, raw token আসে।
 
-**Status / অবস্থা:** Page built. Waiting for the backend to put a link in the email. / Page বানানো আছে। Email-এ link আসার অপেক্ষায়।
+**Status / অবস্থা:** DONE 1 Dec. The page is public at `/accept-invite` (also `/staff/accept-invite`); the invite email now links to `<ADMIN_URL>/accept-invite?token=...` (backend env `ADMIN_URL`; without it the old raw-token text is sent); the password rule is 12 to 72 characters everywhere (Q-35). Set `ADMIN_URL` to the live admin address at deploy time. Needs the owner's test. / ১ ডিসেম্বর শেষ। Deploy-এর সময় `ADMIN_URL` live admin ঠিকানায় বসাতে হবে।
 
 ---
 
@@ -145,7 +145,7 @@ They may not be needed any more, because other pages now do the same job:
 
 **If we do nothing / কিছু না করলে.** Nothing breaks. / কিছু ভাঙে না।
 
-**Status / অবস্থা:** Waiting for the owner. (`qa.md` Q-13) / Owner-এর অপেক্ষায়।
+**Status / অবস্থা:** DONE 1 Dec (Q-13: the backend supports what these pages show, so all three were built, plus `/notifications` and `/messages`). `/contracts-renewals` is a read-only view over `GET /contracts` because customers have no renewal endpoint. Static gates pass; not browser tested. / ১ ডিসেম্বর শেষ। Browser test বাকি।
 
 ---
 
@@ -222,10 +222,10 @@ We cannot fix these ourselves. / এগুলো আমরা নিজে ঠ�
 
 | Problem / সমস্যা | What it blocks / কী আটকায় | Who can fix / কে ঠিক করবে |
 |---|---|---|
-| **B-01.** No Stripe keys (webhook secret and publishable key). / Stripe key নেই। | Customers cannot pay by card. We use admin "Mark as paid". See D-02. / গ্রাহক কার্ডে দিতে পারেন না। আমরা admin "Mark as paid" ব্যবহার করি। D-02 দেখুন। | Owner, Backend |
-| **B-02.** No accept-invite page. / Accept-invite page নেই। | New staff need Postman. See item 3. / নতুন staff-এর Postman লাগে। ৩ নম্বর দেখুন। | Owner, Backend |
-| **B-03.** The local backend runs background jobs on the shared database. It can assign technicians, expire quotes and send overdue-invoice emails while we test. / Local backend shared database-এ background job চালায়। Test-এর সময় technician assign করতে, quote-এর মেয়াদ শেষ করতে, বকেয়া invoice-এর email পাঠাতে পারে। | Test data may change and emails may go out. Turning it off needs the owner's approval to change the backend `.env`. We keep sessions short and use our own inboxes. / Test data বদলাতে পারে, email বেরোতে পারে। বন্ধ করতে backend `.env` বদলাতে owner-এর অনুমতি লাগে। আমরা session ছোট রাখি ও নিজেদের inbox ব্যবহার করি। | Owner |
-| **B-04.** No Figma links. / Figma link নেই। | We cannot compare screens with the real design. / আসল design-এর সঙ্গে screen মেলানো যায় না। | Owner |
+| **B-01.** Stripe: the webhook secret and the test publishable key are set (1 Dec); card payment is built in the website and the app. Left: the owner's test payment through a public webhook URL. / Webhook secret ও publishable key বসানো, card payment বানানো। বাকি: owner-এর test payment। | Nothing until the test payment passes. See D-02. / Test payment পাশ না হওয়া পর্যন্ত যাচাই হয়নি। | Owner |
+| ~~**B-02.** No accept-invite page.~~ **Closed 1 Dec.** | Page and email link done, see item 3. | — |
+| ~~**B-03.** Local backend background jobs on the shared database.~~ **Closed 1 Dec** (Q-01: the database is development data only and the workers stay on). At deploy time production gets its own database. | — | Owner |
+| ~~**B-04.** No Figma links.~~ **Closed 1 Dec** (Q-05: one Figma file for the website and the dashboard). | — | — |
 | **Old passwords and keys.** An old `.env.example` once contained the MongoDB password and Stripe, OpenAI and Gmail keys. They were removed from the file, but they should be **changed**. / পুরনো `.env.example`-এ MongoDB password ও Stripe, OpenAI, Gmail key ছিল। ফাইল থেকে সরানো হয়েছে, কিন্তু সেগুলো **বদলে ফেলা** উচিত। | Anything that was in a shared file may be exposed. This is not ours to do, we only remind. / যা কখনো shared ফাইলে ছিল তা ফাঁস হয়ে থাকতে পারে। এটা আমাদের করার নয়, আমরা শুধু মনে করাই। | Owner, Backend |
 
 ---
@@ -236,7 +236,9 @@ We cannot fix these ourselves. / এগুলো আমরা নিজে ঠ�
 Full text is in [qa.md](../01-discovery/qa.md). When a question is answered, write the answer there and set it to `Answered`. Below is a short version and what we assumed meanwhile.
 পূর্ণ লেখা [qa.md](../01-discovery/qa.md)-তে। উত্তর এলে সেখানে লিখে `Answered` করুন। নিচে সংক্ষেপে আর ততদিন আমরা কী ধরেছি।
 
-### Questions for the owner / Owner-এর জন্য
+**Update 3 Dec 2026.** Almost every question is now answered in [qa.md](../01-discovery/qa.md); the table below is the 23 Nov assumption list and is kept as history. **Still open:** only Q-07 (live backend URL; the owner will send it after the backend is deployed). Q-01 is answered: the database holds development data only, production is a separate setup, and the local workers stay on. **Waiting on the client, not on us:** real contact details, FAQ, Terms and Privacy text (Q-43, item 2), whether Emergency visits also get the free extra visit (Q-22), the water-range values (Q-36, defaults in use). / প্রায় সব প্রশ্নের উত্তর এখন qa.md-তে। নিচের table ২৩ নভেম্বরের অনুমান, ইতিহাস হিসেবে রাখা।
+
+### Questions for the owner (history) / Owner-এর জন্য (ইতিহাস)
 
 | Q | Question / প্রশ্ন | What we assumed / আমরা যা ধরেছি |
 |---|---|---|
@@ -256,11 +258,13 @@ Items 2, 3 and 4 above are also open questions (Q-11, Q-08, Q-13). / উপর�
 
 ### Questions for the backend team / Backend টিমের জন্য
 
-There are about 17 small technical questions (Q-20 to Q-33, Q-35, Q-36). Examples: what is the difference between quote `TO_PRICE` and `DRAFT`, which unit pool sizes use, and whether `CAUTION` and `HIGH` are the same severity. None of them stops us today. We chose the safest reading and wrote it in the task Notes. Full list: [qa.md](../01-discovery/qa.md), section B.
+**All answered by 3 Dec 2026** (Q-20 to Q-33, Q-35, Q-36, Q-44 to Q-47; the backend developer's PDF of 3 Dec plus the owner's overrides: Sunday = 0, use the values the code sends, keep the seeded water ranges). Original text: there were about 17 small technical questions (Q-20 to Q-33, Q-35, Q-36). Examples: what is the difference between quote `TO_PRICE` and `DRAFT`, which unit pool sizes use, and whether `CAUTION` and `HIGH` are the same severity. None of them stops us today. We chose the safest reading and wrote it in the task Notes. Full list: [qa.md](../01-discovery/qa.md), section B.
 প্রায় ১৭টি ছোট technical প্রশ্ন আছে (Q-20 থেকে Q-33, Q-35, Q-36)। যেমন: quote-এর `TO_PRICE` ও `DRAFT`-এর পার্থক্য কী, pool-এর মাপ কোন এককে, `CAUTION` ও `HIGH` কি একই severity। কোনোটাই আজ আমাদের আটকাচ্ছে না। আমরা নিরাপদ ব্যাখ্যা বেছে task-এর Notes-এ লিখেছি। পূর্ণ তালিকা: [qa.md](../01-discovery/qa.md), section B।
 
 <a id="r-10"></a>
 ## 10. Mobile apps not connected yet / Mobile app এখনো জোড়া হয়নি
+
+**Status 3 Dec 2026: BUILT.** Both apps were connected to the backend on 30 Nov and 1 Dec (all tracks of tasks 00 to 12 that apply to them, see the app status board in [implementation-plan.md](implementation-plan.md)). Nothing is device tested yet: the owner runs the checklists on a phone. Open for the apps: card payment test (B-01), real contact text (item 2), the add-pool screens (parked, D-01). The text below is the original 30 Nov plan, kept as history.
 
 **English.** `purepool_main_app` (customers) and `purepool_technician_app` (technicians) show the client's Flutter design with sample data. The plan to connect them was written on 30 Nov 2026 (ADR-0007): each task file has a "Mobile apps" section, the app status board is in [implementation-plan.md](implementation-plan.md#mobile-apps-added-2026-11-30), and device testing is in [test-plan.md](test-plan.md#mobile-apps). Start with app task 00 (fix the template API layer). Owner decisions needed along the way: Q-37 to Q-43, Q-48 to Q-50; design gaps: D-09 to D-12.
 
@@ -276,3 +280,5 @@ Write here when something changes. / কিছু বদলালে এখা�
 |---|---|---|
 | 1 | 2026-11-29 | Built the admin bell (item 1) and the buttons that were missing for D-03, D-04, D-05, D-06 and two of the three Leads gaps (D-08), see [need-to-discussion.md](need-to-discussion.md) and the [changelog](changelog.md). Not built: D-01 (an extra pool cannot be approved by the office on the backend, question for the backend developer) and D-02 (no Stripe webhook secret or publishable key). Item 2 (Help Center) still needs the owner's real contact details. Admin `tsc -b` passes. |
 | 2 | 2026-11-30 | Wrote the plan to connect the two mobile apps (item 10): ADR-0007, a "Mobile apps" section in every task file, the App column in endpoints.md, the app status board, device testing in the test plan, Q-37 to Q-50, D-09 to D-12. No code changed. |
+| 3 | 2026-12-01 | Owner answers (Q-01 to Q-59), backend edits allowed; staff invite link, public lead email, 12-character passwords, card payment, report PDF, `conversation:updated`, pool enums; website pages `/notifications`, `/contact`, `/contracts-renewals`, `/equipment-manuals-warranties`, `/messages`. Items 3 and 4 closed; B-02, B-03, B-04 closed; see the [changelog](changelog.md). |
+| 4 | 2026-12-03 | Backend developer's answers Q-20 to Q-33 and Q-36 recorded with the owner's overrides (Sunday = 0, use the code's values, keep the seeded water ranges). Free extra visit button narrowed to Extra (Q-22). Water ranges editable (Q-36). Docs brought up to date: need-to-discussion.md, remaining-work.md, implementation-plan.md, answer-sheet.md. |

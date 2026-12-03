@@ -132,13 +132,13 @@ Run against the local backend with the dev-browser skill. Record Pass/Fail plus 
 | 1 | ☑ | ☐ | GET | `/contracts` | Contracts list, My plans current plan, Profile plan line, Pool detail plan row |
 | 2 | ☑ | ☐ | GET | `/contracts/{{contractId}}` | Contract details (new screen `(main)/contract-details?contractId=`) |
 | 3 | ☑ | ☐ | POST | `/contracts/{{contractId}}/sign` | Sign form on Contract details |
-| 4 | ☐ | ☐ | GET | `/contracts/{{contractId}}/pdf` | Not built: needs `expo-file-system` + `expo-sharing` (Q-38) |
+| 4 | ☑ | ☐ | GET | `/contracts/{{contractId}}/pdf` | Wired 2026-12-01 (Q-38): Download PDF on the contract details (`expo-file-system` + `expo-sharing`). |
 | 5 | ☑ | ☐ | GET | `/quotes` | Quotes list (new screen `(main)/quotes`, Home quick action "Quotes"), tabs Pending / Accepted / Past |
 | 6 | ☑ | ☐ | GET | `/quotes/{{quoteId}}` | Quote details (new screen `(main)/quote-details?quoteId=`) |
 | 7 | ☑ | ☐ | POST | `/quotes/{{quoteId}}/respond` | Accept / Decline (reason + note dialog) |
 | 8 | ☑ | ☐ | POST | `/quotes/{{quoteId}}/repair-sign` | Sign form for an accepted repair quote |
 | 9 | ☑ | ☐ | POST | `/quotes/{{quoteId}}/reopen` | Reopen a declined quote |
-| 10 | ☐ | ☐ | GET | `/quotes/{{quoteId}}/pdf` | Not built: needs `expo-file-system` + `expo-sharing` (Q-38) |
+| 10 | ☑ | ☐ | GET | `/quotes/{{quoteId}}/pdf` | Wired 2026-12-01 (Q-38): Download PDF on the quote details (`expo-file-system` + `expo-sharing`). |
 
 **Tasks**
 
