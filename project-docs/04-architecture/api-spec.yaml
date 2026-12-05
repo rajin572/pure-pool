@@ -1662,6 +1662,50 @@ paths:
                         text: Prefers visits before 11:00. Follow up on heat pump in September.
                         createdAt: '2026-11-20T08:27:15.459Z'
                         updatedAt: '2026-11-20T08:27:15.459Z'
+    delete:
+      tags:
+      - Customers
+      summary: Delete Customer Account
+      operationId: deleteCustomerAccount
+      x-consumer: ADMIN
+      x-phase: '04'
+      x-postman-folder: Customers / Accounts
+      description: 'Confirms a customer''s "delete my account" request (`POST /auth/me/deletion-request`, see `deletionRequestedAt`).
+        The account is anonymized, not removed: name, email, phone, photo, password and sessions are wiped, property/pool
+        personal details are cleared, future visits and open service requests are cancelled, and contracts, invoices and visit
+        reports stay for billing history under "Deleted customer". Refused with 409 while the customer has an open contract
+        (ACTIVE, SIGNED, AWAITING_SIGNATURE) or an unpaid (ISSUED) invoice. Deleted customers no longer appear in `GET /customers`;
+        `GET /customers?deletionRequested=true` lists the pending requests.
+
+
+        **Access:** ADMIN, MANAGER.
+
+
+        **Endpoint:** `DELETE /customers/:customerId`
+
+
+        **Variables:** `baseUrl`, `customerId`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: customerId
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              examples:
+                200_OK_example:
+                  value:
+                    success: true
+                    data:
+                      id: 64f000000000000000000001
+                      deletedAt: '2026-12-05T09:00:00.000Z'
   /api/v1/signups:
     get:
       tags:
@@ -6247,8 +6291,8 @@ paths:
       x-consumer: ADMIN
       x-phase: '07'
       x-postman-folder: Sales / Quotes
-      description: '"Change and resend": takes a sent, declined or expired quote back to DRAFT. Then Price Quote with "send":
-        true.
+      description: '"Change and resend": takes a sent, declined, expired or cancelled quote back to DRAFT. Then Price Quote
+        with "send": true.
 
 
         **Access:** ADMIN, MANAGER, BACK_OFFICE.

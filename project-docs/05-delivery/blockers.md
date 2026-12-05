@@ -18,6 +18,7 @@ Add a row whenever live behaviour differs from the Postman contract or is clearl
 | ID | Found in task | Endpoint | Problem (expected vs actual) | Reproduce (request + response, no secrets) | Frontend workaround | Severity | Status |
 |---|---|---|---|---|---|---|---|
 | — | | | | | | blocker / major / minor | Open / Sent / Fixed by backend |
+| BI-01 | Owner flow test 3 (2026-12-05) | `POST /signups/:id/review` (approve) | Expected: approve sets the sign-up and user to APPROVED, the pools to APPROVED and creates one INSTALLATION quote per pool. Actual (once, customer "wepowo2011"): sign-up and user APPROVED, pool still `PENDING_VERIFICATION / PENDING_REVIEW`, no quote, no audit row. The steps in `reviewSignup` (`customers.service.js`) are separate writes with no transaction, so a request that dies midway (a network drop to Atlas happened that morning) leaves a half-approved customer, and the sign-up can no longer be approved again (409 "Already reviewed"). | Read-only DB check: signup `reviewedAt` 08:03:58Z, pool `updatedAt` 05:43Z (earlier), no `SIGNUP_REVIEW` audit for that sign-up. | Owner deleted the account and signed up again; the second approve worked. Proposed fix (needs owner approval): run the review in one transaction. | minor | Open |
 
 ## 3. Known backend limitations (from the backend's own docs, 2026-11-23)
 

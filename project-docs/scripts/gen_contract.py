@@ -83,6 +83,7 @@ TAGS = {
     ("GET", "/search"): "ADMIN",
     ("GET", "/signups/{{signupId}}"): "ADMIN",
     ("PATCH", "/customers/{{customerId}}/status"): "ADMIN",
+    ("DELETE", "/customers/{{customerId}}"): "ADMIN",
     ("GET", "/customers/{{customerId}}/notes"): "ADMIN",
     ("POST", "/customers/{{customerId}}/notes"): "ADMIN",
     ("POST", "/properties"): "WEB?",

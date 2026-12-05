@@ -4,7 +4,7 @@
 
 Paths are relative to `{{baseUrl}}/api/v1`. Consumer: **ADMIN** = Back Office dashboard, **WEB** = customer website, **BOTH**, **TECH** = technician-app only (never wired in the web apps). `?` = no screen confirmed yet; settle it when the phase starts. Tags come from the backend's screen guide and were cross-checked against the route `authorize(...)` guards.
 
-**160 endpoints**: ADMIN 86, WEB 27, BOTH 36, TECH 11. 13 still need a screen confirmed.
+**161 endpoints**: ADMIN 87, WEB 27, BOTH 36, TECH 11. 13 still need a screen confirmed.
 
 App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integration.md)): **CA** = customer app (`purepool_main_app`), **TA** = technician app (`purepool_technician_app`), **CA+TA** = both, `?` = waiting on a decision (D-01 extra pool, Q-39 location); missing app screens are built (ADR-0007 amendment). Blank = no app uses it. Set in the `APPS` map of the script.
 
@@ -57,7 +57,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | PUT | `/catalog/order` | Reorder Catalog Items |  | ids |
 | ADMIN |  | DELETE | `/catalog/{{catalogItemId}}` | Delete Unused Catalog Item |  |  |
 
-## 04 · Customers (15): task [tasks/04-customers.md](tasks/04-customers.md)
+## 04 · Customers (16): task [tasks/04-customers.md](tasks/04-customers.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -68,6 +68,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | GET | `/search` | Search Back Office | Accounts | query: q |
 | ADMIN |  | GET | `/signups/{{signupId}}` | Get Signup Application | Accounts |  |
 | ADMIN |  | PATCH | `/customers/{{customerId}}/status` | Block or Unblock Customer | Accounts | accountStatus, reason |
+| ADMIN |  | DELETE | `/customers/{{customerId}}` | Delete Customer Account | Accounts |  |
 | ADMIN |  | GET | `/customers/{{customerId}}/notes` | List Customer Notes | Accounts |  |
 | ADMIN |  | POST | `/customers/{{customerId}}/notes` | Add Customer Note | Accounts | text |
 | WEB? | CA? | POST | `/properties` | Create Property | Properties | name, address |

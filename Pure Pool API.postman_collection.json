@@ -2534,6 +2534,69 @@
               ]
             },
             {
+              "name": "Delete Customer Account",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/v1/customers/{{customerId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "v1",
+                    "customers",
+                    "{{customerId}}"
+                  ]
+                },
+                "description": "Confirms a customer's \"delete my account\" request (`POST /auth/me/deletion-request`, see `deletionRequestedAt`). The account is anonymized, not removed: name, email, phone, photo, password and sessions are wiped, property/pool personal details are cleared, future visits and open service requests are cancelled, and contracts, invoices and visit reports stay for billing history under \"Deleted customer\". Refused with 409 while the customer has an open contract (ACTIVE, SIGNED, AWAITING_SIGNATURE) or an unpaid (ISSUED) invoice. Deleted customers no longer appear in `GET /customers`; `GET /customers?deletionRequested=true` lists the pending requests.\n\n**Access:** ADMIN, MANAGER.\n\n**Endpoint:** `DELETE /customers/:customerId`\n\n**Variables:** `baseUrl`, `customerId`.\n\n**Successful status:** 200."
+              },
+              "response": [
+                {
+                  "name": "200 OK — example",
+                  "originalRequest": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/v1/customers/{{customerId}}",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "v1",
+                        "customers",
+                        "{{customerId}}"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"success\": true,\n  \"data\": {\n    \"id\": \"64f000000000000000000001\",\n    \"deletedAt\": \"2026-12-05T09:00:00.000Z\"\n  }\n}"
+                }
+              ],
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Delete Customer Account: expected status', () => pm.expect(pm.response.code).to.be.oneOf([200]));"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "name": "List Customer Notes",
               "event": [
                 {
@@ -7615,7 +7678,7 @@
                     "revise"
                   ]
                 },
-                "description": "\"Change and resend\": takes a sent, declined or expired quote back to DRAFT. Then Price Quote with \"send\": true.\n\n**Access:** ADMIN, MANAGER, BACK_OFFICE.\n\n**Endpoint:** `POST /quotes/:quoteId/revise`\n\n**Variables:** `baseUrl`, `quoteId`.\n\n**Successful status:** 200."
+                "description": "\"Change and resend\": takes a sent, declined, expired or cancelled quote back to DRAFT. Then Price Quote with \"send\": true.\n\n**Access:** ADMIN, MANAGER, BACK_OFFICE.\n\n**Endpoint:** `POST /quotes/:quoteId/revise`\n\n**Variables:** `baseUrl`, `quoteId`.\n\n**Successful status:** 200."
               },
               "response": [
                 {
