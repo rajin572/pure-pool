@@ -3288,9 +3288,9 @@
     "semantic_hash": ""
   },
   "backend_purepool/src/services/providers/mail.js": {
-    "mtime": 1796458858.2852623,
-    "seen": 1796527710.6423464,
-    "ast_hash": "c0de1213f62023781b2e793b4135209b",
+    "mtime": 1796547824.091467,
+    "seen": 1796547833.1085465,
+    "ast_hash": "4068245c1da8df37ac1244a33c056641",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/providers/stripe.js": {

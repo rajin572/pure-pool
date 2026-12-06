@@ -4,6 +4,12 @@ Newest first. One entry per finished task, plus any doc or contract change that 
 
 ## 2026-12-06
 
+- **Go-live preparation (owner chose Render free + Brevo):**
+  - **Backend change, approved by the owner:** `src/services/providers/mail.js` now sends through the Brevo HTTPS API when `BREVO_API_KEY` is set. `MAIL_FROM` is the verified sender (falls back to `SMTP_FROM`, then `SMTP_USER`); the timeout is 15 s. Without the key it uses SMTP as before. Both keys are added to `.env.example`.
+  - Checked: a mocked Brevo call sent the right URL, header and body, and a 401 returned "not delivered" without throwing; `npm run check` and Prettier are clean. Backend tests: 84 pass, 2 fail, the same 2 as before (technician invite; customer-deletion file timeout).
+  - Committed as `23b3db4` and pushed to `rajin572/pure-pool-backend`.
+  - New **[deploy-guide.md](deploy-guide.md)**: Render settings, which env values to copy or change (names only), Atlas network access, UptimeRobot, the Stripe webhook, the website/admin/app env, and a hand-over checklist.
+
 - **Backend moved to the owner's own GitHub repo for deployment** (owner's request; the old repo's open pull request is not taken).
   - In `backend_purepool`, the old remote is kept as `old-origin` (`FSDTeam-SAA/backend_purepool`; nothing pulled or merged). The new `origin` is `github.com/rajin572/pure-pool-backend`.
   - The previous 2-commit history is kept locally on branch `old-main`.
