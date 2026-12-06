@@ -4,6 +4,14 @@ Newest first. One entry per finished task, plus any doc or contract change that 
 
 ## 2026-12-06
 
+- **Deployment plan changed to a client-provided VPS** (owner's decision). The Render + Brevo plan is dropped.
+  - The Render web-service form was closed without creating a service.
+  - The Brevo phone verification failed for the owner's number.
+  - Backend commit `b8f920a` "Remove Brevo mail support" reverts `23b3db4`. The code is back to SMTP only, with the 10–15 s timeouts kept, and the tree matches `af2f9db`. It is pushed to `rajin572/pure-pool-backend`.
+  - [deploy-guide.md](deploy-guide.md) is rewritten for the VPS plan.
+  - Messages to the client asking for the VPS and a meeting were drafted for the owner.
+  - Left for the owner: the Render GitHub app on the `rajin572` account and the Brevo account can be removed in those services' settings if no longer wanted.
+
 - **Go-live preparation (owner chose Render free + Brevo):**
   - **Backend change, approved by the owner:** `src/services/providers/mail.js` now sends through the Brevo HTTPS API when `BREVO_API_KEY` is set. `MAIL_FROM` is the verified sender (falls back to `SMTP_FROM`, then `SMTP_USER`); the timeout is 15 s. Without the key it uses SMTP as before. Both keys are added to `.env.example`.
   - Checked: a mocked Brevo call sent the right URL, header and body, and a 401 returned "not delivered" without throwing; `npm run check` and Prettier are clean. Backend tests: 84 pass, 2 fail, the same 2 as before (technician invite; customer-deletion file timeout).

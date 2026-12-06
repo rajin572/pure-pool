@@ -3810,9 +3810,9 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/changelog.md": {
-    "mtime": 1796547384.2099886,
-    "seen": 1796547395.164258,
-    "ast_hash": "68175b7057312681578908e5d4e5a4ec",
+    "mtime": 1796547884.6610074,
+    "seen": 1796547893.8593578,
+    "ast_hash": "a88ddc485072a40a605b2daebfc98ede",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/endpoints.md": {
@@ -9999,6 +9999,12 @@
     "mtime": 1796467926.7305324,
     "seen": 1796467954.2239172,
     "ast_hash": "7df434347e80573e090b749f6043e21b",
+    "semantic_hash": ""
+  },
+  "project-docs/05-delivery/deploy-guide.md": {
+    "mtime": 1796547884.5587163,
+    "seen": 1796547893.8593602,
+    "ast_hash": "fc259db96ad62ea49940152b5942905c",
     "semantic_hash": ""
   },
   "app-template/package-lock.json": {

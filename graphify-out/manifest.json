@@ -3288,9 +3288,9 @@
     "semantic_hash": ""
   },
   "backend_purepool/src/services/providers/mail.js": {
-    "mtime": 1796547824.091467,
-    "seen": 1796547833.1085465,
-    "ast_hash": "4068245c1da8df37ac1244a33c056641",
+    "mtime": 1796549445.8294244,
+    "seen": 1796549483.59627,
+    "ast_hash": "c0de1213f62023781b2e793b4135209b",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/providers/stripe.js": {
@@ -3810,9 +3810,9 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/changelog.md": {
-    "mtime": 1796547884.6610074,
-    "seen": 1796547893.8593578,
-    "ast_hash": "a88ddc485072a40a605b2daebfc98ede",
+    "mtime": 1796549473.429304,
+    "seen": 1796549483.5977514,
+    "ast_hash": "0a8901f7ba63ebcd26dba486c7525c47",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/endpoints.md": {
@@ -10002,9 +10002,9 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/deploy-guide.md": {
-    "mtime": 1796547884.5587163,
-    "seen": 1796547893.8593602,
-    "ast_hash": "fc259db96ad62ea49940152b5942905c",
+    "mtime": 1796549473.238647,
+    "seen": 1796549483.5977526,
+    "ast_hash": "4d6c7711034af93c818c5ee34c9c2643",
     "semantic_hash": ""
   },
   "app-template/package-lock.json": {
