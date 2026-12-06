@@ -224,45 +224,56 @@ Tracker rows: Task 08 #15; Task 10 #1–#7. (Task 08 #16, the manual "Apply free
 
 Tracker rows: Task 07 #2, #5 (Postman only), #7, #8, #12, #13; Task 08 #16 (6.8).
 
+**Result 2026-12-06:** owner reported Flow 6 works (technician quote, pricing with fractional labour, repair sign, deposit, repair job, automatic balance, change and resend, cancel, apply free extra visit). Task 07 #5 stays open: it is Postman only.
+
 ---
 
 ## Flow 7 · Emergency (Journey 6)
 
-- [ ] 7.1 **Web/CA:** create a service request with urgency **Emergency** → **Admin:** the red emergency banner shows and the **Emergency** badge goes up.
-- [ ] 7.2 **TA:** visit detail → **Report Issue** → severity **Critical**, description, photo → sent → it appears in **Admin → Emergency**.
-- [ ] 7.3 **Admin → Emergency:** open it → **Send technician** (the list loads, no endless spinner) → pick a time → the incident shows as being handled, and the job is on the **Schedule**.
-- [ ] 7.4 **TA:** the emergency job is in the Schedule → do it and submit.
-- [ ] 7.5 **Admin:** **Mark as sorted** with a note → it moves to Sorted, and the banner goes away when none is open.
+**Timing:** technicians work Mon–Fri 08:00–17:00 **Madrid time** (13:00–22:00 in Bangladesh). In "Send technician", **When? → As soon as possible** books now + 5 minutes (only inside those hours; outside them every technician is "Not available"), **Pick a time** books a chosen date and time (in the browser's time, so from Bangladesh pick 13:00–21:00 on a weekday). The admin has no screen to change a technician's days or hours.
+
+- [ ] 7.1 **Web** (customer A): Service Request → kind **Emergency leak or flood**, urgency Normal → **Admin:** the red banner ("Emergency at … — Emergency leak or flood"), the sidebar **Emergency** badge +1 (30 s poll), office notification "Emergency — Emergency leak or flood"; **Admin → Emergency → Emergencies** has it as **Caution** (HIGH) and **Open**; it is also in **Requests → New**.
+- [ ] 7.2 **Admin → Requests → New → Assign** it (technician, a weekday shift time) → the incident becomes **Being handled**, "Send technician" is gone and "Assigned to …" shows.
+- [ ] 7.3 **CA** (customer B): Request Service → **Emergency maintenance** → submit (dialog with SR number) → a second emergency appears in Admin → then cancel it in **My Request** → the incident moves to **Sorted** by itself (note "Cancelled by customer").
+- [ ] 7.4 **TA:** "+" → **Report Incident** (or Service Details → Report Issue) → empty description gives "Check the report / Describe what happened." → customer A's pool, severity **Critical**, Emergency Type **Electrical failure**, description, a photo → **Submit** → toast "Emergency Request Submitted / Reference EM-…". **Admin → Emergency:** a red **Critical** row; office notification "Emergency at …". Open it → **Send technician** → When? (**As soon as possible** inside shift hours, otherwise **Pick a time**) → the list loads (Suggested / Everyone else) → pick → **Dispatch** → "Technician dispatched — they have been notified"; the technician gets "Emergency job assigned", the customer "A technician is on the way"; the job ("Electrical failure") is on today's **Schedule**.
+- [ ] 7.5 **TA:** the job in Schedule/Home → the 7 steps → submit; **Admin** approves the report. The incident stays **Being handled** (completing the job does not sort it).
+- [ ] 7.6 **Admin → the incident → Mark as sorted** → "Mark as sorted?" with a resolution note → **Yes, mark as sorted** → "Marked as sorted", it is in **Sorted** with the note. Do the same for customer A's incident (and any older open ones) → the banner disappears when no Caution/Critical incident is left open; the sidebar badge follows within 30 s.
 
 Tracker rows: Task 10 #8–#12.
+
+**Result 2026-12-06:** owner reported Flow 7 works (customer emergencies from Web and CA, technician Critical report, dispatch with the new "When?" choice, emergency job, Mark as sorted, banner cleared).
 
 ---
 
 ## Flow 8 · Invoices by hand and card payment (Journey 8)
 
-- [ ] 8.1 **Admin → Invoices → New:** the next number is shown (`INV-…`) → customer, 2 lines, tax → the total is right → save as Draft.
-- [ ] 8.2 **Issue** → the customer sees it on Web/CA with the notification.
-- [ ] 8.3 **Remind** → success. On a Draft, remind is refused.
-- [ ] 8.4 Create another one → **Void** → it cannot be paid or reminded any more.
-- [ ] 8.5 **Admin → Invoices:** the summary cards (total owed, collected this month) change after the payments of Flows 3–6. The list counts match ("1–5 of 5", not "1–6 of 5").
-- [ ] 8.6 **Web → Invoices / Billing:** Paid and Outstanding tabs, sort (newest, oldest, amount), the PDF opens.
-- [ ] 8.7 **Card payment, full path (needs `stripe listen` running on the PC):** pay one invoice with `4242 4242 4242 4242` on **Web**, another on **CA** → after a few seconds both show **Paid** in Admin.
+- [ ] 8.1 **Admin → Invoices → New invoice** ("Create New Invoice"): "Next number: INV-…" shows → customer A, pool, What For **Extra work** (only Manual / Extra work / Repair are offered), **Initial Status: Draft (send later)** (the default is Issued), one line 2 × €35 → **Create Invoice** → the detail shows DRAFT, Subtotal 70, Tax 14.70 (21 %, set by the backend), Total 84.70; only "Send invoice", "Void invoice" and "Download PDF" are shown (no reminder on a draft). The customer does not see the draft.
+- [ ] 8.2 **Send invoice** → "Send this invoice to the customer?" → "Invoice sent to the customer" → badge WAITING, history "Invoice sent". Customer A: bell "New invoice", Web Invoices → Outstanding.
+- [ ] 8.3 **Send reminder** (no confirm) → "Payment reminder sent to customer", history "Reminder sent"; customer A's bell "Payment reminder".
+- [ ] 8.4 A second invoice (Initial Status Issued) → **Void invoice** with a reason → VOID; only "Download PDF" is left; the customer sees it as VOID under All, without a notification.
+- [ ] 8.5 **Admin → Invoices** summary cards (TOTAL OWED, OWED OVER 30 DAYS, COLLECTED THIS MONTH, PAYMENT RATE) change after the payments of Flows 3–6 and 8.7; the tab counts add up (All = Paid + Waiting + Overdue; drafts and voided invoices are listed under All but not counted).
+- [ ] 8.6 **Web → Invoices** (the navbar "Billing" goes here too): All / Paid / Outstanding, the four sorts (Newest first, Oldest first, Amount: High to low, Amount: Low to high), search, **View** modal, **Download**/Download PDF.
+- [ ] 8.7 **Card payment, full path:** the Stripe webhook must reach the local backend: start the public tunnel set up on 2026-12-01 (blocker B-01), or the Stripe CLI (`stripe listen --forward-to localhost:5000/api/v1/webhooks/stripe`, not installed; its printed secret must then be put in `STRIPE_WEBHOOK_SECRET` with the owner's approval). Pay the 8.1 invoice on **Web** and an issued invoice for customer B on **CA** with `4242 4242 4242 4242` → after a few seconds both are **Paid** in Admin (history "Payment received · Card payment"), and the customer gets "Payment confirmed". Without the webhook they stay WAITING: record that as Blocked (B-01), not Fail.
 
 Tracker rows: Task 08 #3, #6, #7, #8, #9, #10.
+
+**Result 2026-12-06:** owner reported Flow 8 fully works, including the card payments of 8.7 (blocker B-01 closed).
 
 ---
 
 ## Flow 9 · Chat: AI → human, office, technician (Journey 9)
 
-- [ ] 9.1 **Web** chatbot: ask a question → the AI answers.
-- [ ] 9.2 **Talk to a person** (handoff) → **Admin → Messages → Customer chats:** the chat is there with the handoff note → reply → the reply shows on Web (live or after refocus).
-- [ ] 9.3 **CA → Support chat:** send a text and a **photo** → Admin shows the image (not just the word "Photo").
-- [ ] 9.4 **TA → Chat:** send a text and a photo to the office → Admin sees both → reply → TA gets it.
-- [ ] 9.5 **Admin:** create a **group** with your technician → rename it → close it. A closed chat cannot get new messages.
-- [ ] 9.6 Unread badges on every side go to 0 once the chat is opened.
-- [ ] 9.7 **Admin → Customers → this customer → Message** → the chat appears on Web `/messages`. **Web `/messages` → Message the office** → it reaches Admin.
+- [ ] 9.1 **Web** (customer A): the round button with "Ask Pure Pool AI" → "Pure Pool AI" window with the greeting → ask a question → three dots, then the AI answers. Reload the page, open the bubble again → the AI still answers and "Talk to a human" is still in the footer.
+- [ ] 9.2 **Talk to a human** → header "Pure Pool Support / Connected to our team"; the office gets "Customer needs assistance". **Admin → Messages → CUSTOMER CHATS:** the chat ("Handed over to the office") with the handoff note → reply → it appears in the chatbot live.
+- [ ] 9.3 **CA** (customer B): the floating **Support chat** button → **Support → Support team** → send a text, then a photo **with a text** (a photo alone is not sent) → Admin shows the image under the text → Admin reply → the CA shows it.
+- [ ] 9.4 **TA → Chat** → the office chat (or "Message the office" when there is none) → a text and a photo (a photo alone is sent as "Photo") → Admin **TECHNICIANS** has both → reply → TA gets it live.
+- [ ] 9.5 **Admin → New message → Create a group** (name, add your technician) → it is under **GROUPS** → in the right panel (wide window): **Rename group** (pencil) → **Close group** → "Close this group?" → "Group closed": the composer says "This conversation is closed", TA shows "This conversation is closed." → **Reopen group** works.
+- [ ] 9.6 Unread counts: Admin list rows, TA chat list and Web `/messages` show a count for new messages and drop to 0 once the chat is opened (the CA has no unread badge).
+- [ ] 9.7 **Admin → Customers → A → Message** → Messages opens that chat → send → it is on Web **`/messages`** (A replies there). **Web `/messages` → Message the office** → the office chat reaches Admin under CUSTOMER CHATS.
 
 Tracker rows: Task 11 #1–#8.
+
+**Result 2026-12-06:** owner reported Flow 9 fully works (AI chat and reload, handoff, CA photo, TA chat, group create/rename/close/reopen, unread counts, office ↔ customer messages), after the three chat fixes of that day.
 
 ---
 

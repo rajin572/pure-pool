@@ -2,6 +2,79 @@
 
 Newest first. One entry per finished task, plus any doc or contract change that affects the plan.
 
+## 2026-12-06
+
+- **Backend moved to the owner's own GitHub repo for deployment** (owner's request; the old repo's open pull request is not taken).
+  - In `backend_purepool`, the old remote is kept as `old-origin` (`FSDTeam-SAA/backend_purepool`; nothing pulled or merged). The new `origin` is `github.com/rajin572/pure-pool-backend`.
+  - The previous 2-commit history is kept locally on branch `old-main`.
+  - `main` is a fresh single commit `af2f9db` "Pure Pool backend" with all current code, including every local backend change, and was pushed with `-u origin main`.
+  - `.claude/` (a tool settings file that was in the old first commit) is left out and added to `.gitignore` (owner's choice: clean history).
+  - Checked before pushing: `.env`, `uploads/` and `node_modules/` are ignored, and no secret-looking strings are in the pushed files.
+  - Next for going live, decided with the owner: backend on Render (free plan, Frankfurt) with UptimeRobot keep-alive and an HTTPS email provider (Brevo), because Render free blocks SMTP. The website stays on Vercel and the admin on Netlify; the database stays the same Atlas DB (the client tests on it).
+
+- **Owner flow test, Flow 9 (chat):** the owner reported "9 is fully ok". This also confirms the three chat fixes of the day in the browser. Tracker Owner manual ticks: Task 11 #1–#8 (total 109 of 160). Next: Flow 10 (contract renewal).
+
+- **Chat fixes before Flow 9** (frontends only):
+  - **Admin Messages: blank title and unread counts that never cleared.** The open chat was read from `meta.conversation` of the messages call, which is the raw record without `title`, `section` or `unreadCount`. The header was empty, and the "mark as read" call only ran when that missing count was > 0, i.e. never. `pages/Messages/MessagesPage.tsx` now takes the list row first and the raw record only fills gaps.
+  - **Admin Messages: Close / Reopen group.** The backend allowed `PATCH /conversations/:id {status}` but there was no button. The group panel now has **Close group** (confirm "Close this group?", toast "Group closed") and **Reopen group** (toast "Group reopened").
+  - **Website chatbot after a reload.** The restored chat kept only its id and lost `handledBy`. The AI stopped answering (texts went to the office endpoint) and "Talk to a human" disappeared. `components/chatbot/ChatBotWindow.tsx` now restores the chat from `meta.conversation`, falling back to AI.
+  - Gates: admin `tsc -b`; website `tsc --noEmit` and eslint on the changed file; all clean. Not yet clicked through in a browser; Flow 9 covers it.
+- **Flow 9 test steps rewritten to match the real screens** (owner-flow-tests.md 9.1–9.7). Gaps found, not fixed yet (owner to decide):
+  - Admin chat:
+    - no attach button;
+    - no Messages sidebar badge;
+    - the group panel shows only on wide screens;
+    - clicking a "New message" notification goes nowhere.
+  - CA: a photo needs a text; there is no unread badge; a DIRECT chat started by the office from a customer page has no tab in the CA (the customer answers on Web `/messages`).
+  - The handoff note is not pushed live.
+  - Office users see every customer AI chat even before handoff.
+  - CUSTOMER_SUPPORT and technician office chats go to the first office user found, who alone gets the "New message" notification.
+
+- **Admin Messages: who sent each message.** In a customer ↔ technician chat the office only watches, every bubble was on the left with no name. `MessagesPage.tsx` now shows the sender on each incoming bubble whenever the office is not a participant or there are more than two people ("Din Islam Razin · Customer", "Tech Razin · Technician"; names in groups also carry the role), and the header reads "Din Islam Razin (Customer) and Tech Razin (Technician) · you are viewing". `tsc -b` clean; not browser-tested.
+- **Owner flow test, Flow 8 (invoices by hand, card payment):** the owner reported "8 full ok". Tracker Owner manual ticks: Task 08 #3, #6–#10 (total 101 of 160). Blocker B-01 (card payment testing) closed on that report. Next: Flow 9 (chat).
+
+- **Admin Invoices: "Payment rate" explained.** The card showed "—": the backend (`invoiceSummary`) counts only invoices whose due date has passed and returns `null` when there are none (all test invoices are due 17-20 Dec). Not a bug. The card now has a small line under the value: "No invoice is past its due date yet", or "Paid on time, of invoices past due" when there is a figure. `InvoicesPage.tsx`; `tsc -b` clean.
+- **Admin "Create New Invoice": only the kinds the backend accepts.** The "What For" list offered Repair deposit, Repair balance, Installation and Renewal, but `POST /invoices` accepts only MANUAL, EXTRA and REPAIR (the others are issued by their own workflows), so those four always failed with 422. `Components/Invoices/CreateInvoiceModal.tsx` now offers Manual / other, Extra work and Repair. Admin `tsc -b` clean.
+- **Flow 8 test steps rewritten to match the real screens** (owner-flow-tests.md 8.1–8.7). Gaps found, not fixed yet (owner to decide):
+  - Admin invoice create: one line item only; no tax field or live total (the backend applies 21 %).
+  - Admin: no search on Invoices; badges show raw words (WAITING, VOID…); the OVERDUE history entry shows raw "OVERDUE".
+  - Tab counts leave out drafts and voided invoices that the All tab lists.
+  - Voiding sends the customer no notification.
+  - The Web "View" modal does not record "Viewed by customer" (only the CA detail does).
+  - Stripe CLI is not installed. Card payments need the owner's tunnel (B-01) running.
+
+- **Owner flow test, Flow 7 (emergency):** the owner reported that every step works. Tracker Owner manual ticks: Task 10 #8–#12 (total 95 of 160). Next: Flow 8 (invoices by hand, card payment).
+
+- **Admin Emergency "Send technician": a "When?" choice** (owner's decision). On a Sunday the owner could not dispatch: the modal always booked now + 5 min, and every technician was outside the Mon–Fri Madrid shift.
+  - `Components/Emergency/DispatchTechnicianModal.tsx` now has **When?** with two options:
+    - **As soon as possible**: the old behaviour; no `scheduledAt` is sent.
+    - **Pick a time**: date and 24 h time pickers, the same controls as the Requests Assign modal; default tomorrow 09:00. It sends `scheduledAt`, which the backend already accepted.
+  - The technician suggestions are fetched for the chosen time, and changing the option clears the picked technician.
+  - No backend change. Admin `tsc -b` clean.
+  - Checked in Chrome without dispatching: Monday 7 Dec 09:00 Bangladesh (04:00 Madrid) leaves both technicians "Not available"; 15:00 makes one "Suggested".
+  - **Follow-up fix: crash.** The owner hit "Unexpected Application Error / RangeError: Invalid time value". Clicking the already selected day in the calendar clears the date value, and `toISOString()` then threw.
+    - Now an empty or invalid date or time is put back to the last valid one, so the field and what is sent always match.
+    - While no valid value exists, the suggestions call is skipped, Dispatch is disabled, and "Pick a date and a time." shows.
+    - Checked in Chrome: re-clicking the selected day no longer crashes.
+    - The restore-last-value step was then checked in Chrome on an old open QA incident, without dispatching: re-clicking the selected day leaves "December 7th, 2026" in place, with no error message and no crash.
+    - The owner briefly saw "useRef is not defined": the page hot-reloaded between two edits of the file. The final file is correct and the pages load; a reload (F5) clears that screen.
+
+- **Flow 7 test steps rewritten to match the real screens** (owner-flow-tests.md 7.1–7.6).
+  - **Testing constraint:** "Send technician" always books now + 5 min, and shifts are checked in Madrid time (default Mon–Fri 08:00–17:00), so dispatch only works inside those hours (13:00–22:00 Bangladesh time). The admin has no screen to change a technician's working days or hours.
+  - Gaps found, not fixed yet (owner to decide):
+    - no time picker in the dispatch modal;
+    - no "Acknowledge" button;
+    - completing or approving the emergency job does not sort the incident;
+    - the customer gets no message when it is sorted;
+    - the EM number is not shown in Admin;
+    - HIGH shows as "Caution";
+    - customers can never raise "Critical";
+    - every office alert gives two admin toasts;
+    - the Emergency page text "Issues your technicians have reported" also covers customer emergencies.
+
+- **Owner flow test, Flow 6 (repair):** the owner reported that every step works. Tracker Owner manual ticks: Task 07 #2, #7, #8, #12, #13; Task 08 #16 (total 90 of 160). Task 07 #5 (`POST /quotes/:id/send`) is Postman only and stays open. Next: Flow 7 (emergency).
+- **Admin Invoices: Draft tab.** New **Draft** tab after All (`InvoicesPage.tsx`), listing `GET /invoices?status=DRAFT`. The list's `meta.counts` has no draft figure, so the tab count comes from a one-row draft query (`meta.total`). Context: drafts have no `issuedAt`, and the backend's default sort (`issuedAt` desc) puts them at the end of "All"; changing that sort is a backend change waiting for the owner's approval. `tsc -b` clean; not browser-tested.
+
 ## 2026-12-05
 
 - **Technician app: "Customer Name" field showed the pool name.** In Request a quote and Emergency (`features/quick-action/PoolPicker.tsx`) the picked value was `pool.name` ("Main Pool"). The field now shows "<customer> · <pool>" (e.g. "Din Islam Razin · Main Pool"), and each search result lists the customer name first, the pool name under it, then the address. The picked pool id sent to the API is unchanged. `tsc` and `expo lint` clean; not device-tested.
