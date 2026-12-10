@@ -7,7 +7,49 @@ The earlier plan (Render free + Brevo + UptimeRobot) is dropped:
 - the Brevo mail code was reverted (backend commit `b8f920a`);
 - mail goes through the existing SMTP settings, which work on a VPS.
 
-The steps below are filled in once the client gives access.
+## Live links (2026-12-10)
+
+| App | URL | Host |
+|---|---|---|
+| Website (customers) | `https://pure-pool-backoffice-website.vercel.app` | Vercel project `pure-pool-backoffice-website`, now connected to `github.com/rajin572/pure-pool-website` (auto-deploy on push to `main`) |
+| Admin (office) | `https://pure-pool-admin.vercel.app` (also `pure-pool-backoffice-admin-dashboar.vercel.app`, the auto name Vercel cut short) | Vercel project `pure-pool-backoffice-admin-dashboard`, connected to `github.com/rajin572/pure_pool_backoffice_admin_dashboard`. Netlify is no longer used. |
+| Backend API | `https://purepool-api.187-77-187-56.sslip.io` | VPS (below) |
+
+- **Website env (Production):** `NEXT_PUBLIC_BASE_API`, `NEXT_PUBLIC_SERVER_API`, `NEXT_PUBLIC_SOCKET_API`, `NEXT_PUBLIC_SITE_URL`, plus `NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY` and `NEXT_PUBLIC_GOOGLE_MAP_API_KEY`, which the owner entered.
+- **Admin env (Production and Preview):** `VITE_PUBLIC_SERVER_URL`, `VITE_PUBLIC_IMAGE_URL`, `VITE_PUBLIC_SOCKET_API`.
+- **Admin `vercel.json`:** SPA rewrite to `index.html`, so deep links and refresh work. Netlify's `_redirects` is not read by Vercel.
+- **Case-sensitive build fixes:** the first admin build failed on Linux because Git tracked `SetupScheduleModal.tsx` while the import and the file on disk use `SetUpScheduleModal.tsx` (Windows ignores case). The website had the same problem with `AuthServiceAPi.ts` / `AuthServiceApi.ts`. Both were renamed in Git. A scan found no other path or import with a case mismatch.
+- **Backend env:** `CORS_ORIGINS` = website + both admin addresses; `ADMIN_URL=https://pure-pool-admin.vercel.app`.
+- **Checked in Chrome (no login was done):**
+  - both sites load;
+  - their bundles contain the live API URL and no `localhost:5000`;
+  - a request from each site's origin to the API returns 200;
+  - `/admin/customers` opened directly does not 404.
+- **Vercel Hobby limit:** the account had used 3h34m of 4h "Fluid Active CPU" this month, shared by all its projects. Going over can pause projects.
+
+## Backend: live since 2026-12-10
+
+- **URL:** `https://purepool-api.187-77-187-56.sslip.io`. There is no domain yet, so the free sslip.io name points to the VPS IP. API base `…/api/v1`, health `…/health`, Stripe webhook `…/api/v1/webhooks/stripe`.
+- **Server:** VPS `187.77.187.56`, Ubuntu 24.04, shared with about 27 other PM2 apps (RAM is tight, about 0.7 GB free before deploy). Node v24 through nvm, PM2 7.
+- **Code:** `/var/www/pure-pool-backend`, cloned from the public repo `github.com/rajin572/pure-pool-backend`.
+- **Process:** PM2 app `pure-pool-backend` (`npm start`, which runs `setup.js` first), **port 5110** (5000 is another app's), single instance. It is in `pm2 save`, and `pm2-root` is enabled at boot.
+- **`.env`:** copied from the local one; `NODE_ENV=production`, `PORT=5110`, `CORS_ORIGINS` = Vercel website + Netlify admin, `APP_BASE_URL`, `ADMIN_URL`. Mode 600.
+- **Nginx:** separate site `/etc/nginx/sites-available/pure-pool-api` (WebSocket headers, 40 MB uploads), Let's Encrypt certificate through `certbot --nginx` with the HTTP→HTTPS redirect. No other site was touched.
+- **Access:** SSH key `~/.ssh/purepool_vps` on the owner's PC (public key added to root's `authorized_keys`).
+- **Checked from outside:**
+  - health returns ok;
+  - a wrong login returns 401;
+  - public plans load from the database;
+  - the Socket.IO handshake works with a websocket upgrade;
+  - the webhook route answers "Stripe signature missing";
+  - CORS allows the website origin;
+  - HTTP redirects to HTTPS.
+- **Still to do:**
+  - `STRIPE_WEBHOOK_SECRET` from the new Stripe endpoint (owner sets it in the server `.env`, then `pm2 restart pure-pool-backend`);
+  - website, admin and app env pointed to the new API URL;
+  - stop the local backend while the client tests;
+  - the owner changes the root password, which was shared in chat.
+- **Update:** `cd /var/www/pure-pool-backend && git pull && npm ci --omit=dev && pm2 restart pure-pool-backend` (load nvm first in a non-login shell).
 
 Never paste secret values into this file, chat, screenshots or commits.
 

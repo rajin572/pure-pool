@@ -2,6 +2,24 @@
 
 Newest first. One entry per finished task, plus any doc or contract change that affects the plan.
 
+## 2026-12-10
+
+- **Owner confirmed the live stack:** login and card payment (through the VPS webhook) work on the live website and admin. Next: mobile app builds (EAS) pointed to the live API.
+
+- **Website and admin live on Vercel** (owner: no Netlify).
+  - Website: `https://pure-pool-backoffice-website.vercel.app`. The existing project is now connected to its GitHub repo.
+  - Admin: `https://pure-pool-admin.vercel.app`, a new project.
+  - Pushed:
+    - admin `vercel.json` (`b89fd09`);
+    - two case-only file renames that broke the Linux builds: admin `1fe2488`, website `d61341c`.
+  - The backend CORS and `ADMIN_URL` were updated on the VPS.
+  - The owner entered the Stripe publishable and Google Maps keys and did Vercel's email verification.
+  - Details are in [deploy-guide.md](deploy-guide.md) ("Live links").
+
+- **Backend deployed on the VPS** (`https://purepool-api.187-77-187-56.sslip.io`). Details and remaining steps are in [deploy-guide.md](deploy-guide.md) ("Backend: live since 2026-12-10").
+  - The owner made `rajin572/pure-pool-backend` public instead of adding a deploy key; the temporary server deploy key was removed.
+  - The server is shared with about 27 other apps; only a new folder, one PM2 process (port 5110) and one Nginx site were added.
+
 ## 2026-12-06
 
 - **Deployment plan changed to a client-provided VPS** (owner's decision). The Render + Brevo plan is dropped.
