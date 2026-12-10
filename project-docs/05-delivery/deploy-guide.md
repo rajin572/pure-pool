@@ -27,6 +27,19 @@ The earlier plan (Render free + Brevo + UptimeRobot) is dropped:
   - `/admin/customers` opened directly does not 404.
 - **Vercel Hobby limit:** the account had used 3h34m of 4h "Fluid Active CPU" this month, shared by all its projects. Going over can pause projects.
 
+## Mobile apps: local release APKs (2026-12-10)
+
+- **Built locally with Gradle, not EAS** (owner's choice), into `D:\ppb\apk\PurePool.apk` (customer) and `PurePool-Technician.apk`. Both point to the live API.
+- **Build only from the short copies** `D:\ppb\ca` and `D:\ppb\ta`. In the real project folder the C++ (CMake/ninja) paths reach 270 characters, Windows long paths are off, and the build fails with "ninja: manifest 'build.ninja' still dirty after 100 tries". A `subst` drive letter also fails, because codegen mixes the two roots.
+- **Refresh a copy:** `robocopy "<project>\purepool_main_app" D:\ppb\ca /MIR /XD .git android .cxx`. Then build with `cd D:\ppb\ca\android && .\gradlew.bat assembleRelease`. The output is `android\app\build\outputs\apk\release\app-release.apk`.
+- **After an icon or `app.json` change:** run `npx expo prebuild -p android --no-install` inside the copy (`D:\ppb\ca` or `D:\ppb\ta`) before Gradle, so the new icons reach `android/`.
+- **App config:**
+  - `.env` URLs point to the live API;
+  - `eas.json` preview profile builds an APK;
+  - `.easignore` lets `.env` be uploaded if EAS is used later.
+- **Signing:** the release APKs use the template's debug keystore. Fine for direct install; the Play Store needs a real upload key and an AAB.
+- **Size:** about 125–135 MB each (all four CPU types). `-PreactNativeArchitectures=arm64-v8a` would cut that to roughly a third for modern phones.
+
 ## Backend: live since 2026-12-10
 
 - **URL:** `https://purepool-api.187-77-187-56.sslip.io`. There is no domain yet, so the free sslip.io name points to the VPS IP. API base `…/api/v1`, health `…/health`, Stripe webhook `…/api/v1/webhooks/stripe`.

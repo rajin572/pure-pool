@@ -4,6 +4,14 @@ Newest first. One entry per finished task, plus any doc or contract change that 
 
 ## 2026-12-10
 
+- **Stay signed in after closing the app** (owner's request, both apps): the "Remember me" checkbox on Sign in is removed and the session is always stored in SecureStore until logout. Before, the box was off by default, so the tokens lived in memory only and every app restart asked to sign in again. Live tokens: access 15 days, refresh 30 days (renewed on use), so a user who opens the app at least once a month stays signed in. `tsc` passes in both apps.
+
+- **Mobile APK fixes from the owner's device test** (code only; the owner rebuilds):
+  - **Blank app icon:** both apps still had Expo's placeholder icons (white on white). `icon.png` and `adaptive-icon.png` are now made from the client's Flutter launcher icons; adaptive background `#1397FB` (customer) and `#F5FAFF` (technician).
+  - **Pull-to-refresh:** new `src/lib/pullRefresh.tsx` (`usePullRefresh`, reloads every query on screen through `TAG_TYPES` exported from `baseApi.ts`). Added to the screens that had none: customer Home, Pool detail, Contracts, Contract details, My pools, My pool detail, Profile, My plans; technician Profile.
+  - **Photo preview:** new `src/components/ui/ImageViewer.tsx` (`ImageViewer`, `Previewable`). Tapping a photo opens it full screen, swipe between photos. Customer: quote and request photos, chat images, pool photo. Technician: chat images, before/after and pool photos on service details. The photo URLs themselves were fine (all https Cloudinary).
+  - `tsc` passes in both apps; lint has only the old `tailwind.ts` warning. Not tested on a device yet.
+
 - **Owner confirmed the live stack:** login and card payment (through the VPS webhook) work on the live website and admin. Next: mobile app builds (EAS) pointed to the live API.
 
 - **Website and admin live on Vercel** (owner: no Netlify).

@@ -1,17 +1,17 @@
 # Graph Report - Pure Pool Backoffice(purepool)  (2026-12-10)
 
 ## Corpus Check
-- 1402 files · ~773,820 words
+- 1402 files · ~774,008 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 113 file(s) not represented in the graph (top: .ttf 31, .xml 20, (none) 18)
+- Unclassified: 115 file(s) not represented in the graph (top: .ttf 31, (none) 20, .xml 20)
 
 ## Summary
-- 9478 nodes · 24352 edges · 443 communities (243 shown, 200 thin omitted)
+- 9479 nodes · 24353 edges · 459 communities (256 shown, 203 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 207 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d15c4140`
+- Built from commit: `d05f0e37`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -24,32 +24,32 @@
 - MessagesPage.tsx
 - requests.type.ts
 - web-client-f00.mjs
-- purepool_technician_app/src/components/ui/AppText.tsx
+- errorMsg
 - Color
 - cn
 - purepool_technician_app/src/api/types.ts
 - signUp_controller.dart
 - auth.service.js
 - purepool_main_app/src/features/home/HomeScreen.tsx
-- AuthServiceApi.ts
+- next
 - purepool_technician_flutter/lib/feature/navigation_bar/NavigationBar.dart
-- SchedulePage.tsx
+- Components/ui/button.tsx
 - GetxController
 - QuoteDetailsScreen.tsx
-- serviceVisitStore.ts
+- OnboardingServiceApi.ts
 - scheduling.service.js
 - sales.service.js
 - visit.type.ts
-- ProfileDetailsTab.tsx
+- pool.type.ts
 - purepool_flutter/lib/feature/authentication/controller/forgot_password_controller.dart
 - purepool_flutter/lib/feature/profile/controller/password_security_controller.dart
 - chemistry_reading.dart
 - Admin Dev Dependencies
-- Components/ui/pagination.tsx
+- errorMessage
 - Dashboard Charts
 - workflow-validation.js
 - pure_pool_backoffice_website/package.json
-- apiRequest.ts
+- PoolSettingsView.tsx
 - Admin Architecture Docs
 - TechTabBar.tsx
 - Website Dev Dependencies
@@ -58,9 +58,9 @@
 - dependencies
 - NotificationCard.tsx
 - InvoicesClient.tsx
-- tw
+- AppText
 - emergency_controller.dart
-- Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md))
+- apiRequest.ts
 - tw
 - Components/ui/CustomUi/ReuseForm/Form.tsx
 - compilerOptions
@@ -79,12 +79,12 @@
 - implementation-plan.md
 - models/index.js
 - SpinLoader
-- service_details_screen.dart
+- service_details_controller.dart
 - errorMsg
 - purepool_technician_app/src/features/home/HomeScreen.tsx
-- ref_expo_router
+- service_visit_screen.dart
 - ref_zod
-- purepool_main_app/src/api/types.ts
+- purepool_main_app/src/api/baseApi.ts
 - ServiceDetailsScreen.tsx
 - ServiceRequestFormScreen.tsx
 - clientFetch.ts
@@ -98,7 +98,7 @@
 - sales.controller.js
 - vite.config.ts
 - Full route inventory (159)
-- ChatDetailsScreen.tsx
+- purepool_technician_app/src/api/baseApi.ts
 - invoice.type.ts
 - purepool_flutter/lib/feature/profile/controller/password_security_controller.dart
 - vite-env.d.ts
@@ -110,16 +110,16 @@
 - scripts
 - auth.controller.js
 - GetView
-- antd@^6.3.5
+- ContractDetailsScreen.tsx
 - stripHtmlTags.ts
-- file-saver@^2.0.5
+- postman-examples.js
 - @hookform/resolvers@^5.2.2
 - Compact backend structure
-- my_pool_detail_controller.dart
+- components/ui/CustomUi/ReuseForm/Form.tsx
 - String?
 - puppeteer-core
 - visits.controller.js
-- AnimatedMarque.tsx
+- gsap
 - @radix-ui/react-dialog
 - যা এখনো বাকি আছে
 - gen_contract.py
@@ -131,33 +131,33 @@
 - Q&A — open questions and answers
 - backend_purepool/package.json
 - app-template/src/app/index.tsx
-- @radix-ui/react-popover
+- ChatDetailsScreen.tsx
 - Phase 05 — Team
 - web-logout-ui-check.mjs
 - purepool_flutter/lib/feature/profile/model/file_item.dart
 - ৪. টাকা-পয়সার নিয়ম
 - fetchWithAuth
-- RequestQuoteScreen.tsx
-- ChatBotWindow.tsx
+- tw
+- Navbar.tsx
 - Test tracker: all 160 endpoints, two kinds of check
 - 00-INDEX.md
 - Pure Pool Postman
 - onboarding-blank-check.mjs
 - schedule_screen.dart
 - pricesServicesApi.ts
-- Phase 01 — Authentication
+- pool_detail_controller.dart
 - postcss.config.mjs
 - app-template/src/api/baseApi.ts
 - TagTypes.ts
 - global.d.ts
 - react-dom@^19.0.0
-- react-hook-form@^7.69.0
+- RenewalsClient.tsx
 - 1. Admin dashboard (`pure_pool_backoffice_admin_dashboard`)
 - Glossary
 - purepool_technician_flutter/lib/config/imagesUrl.dart
 - purepool_technician_app/package.json
 - administration.type.ts
-- react-redux@^9.2.0
+- ServiceRequestClient.tsx
 - pool_data_verification_controller.dart
 - {
   useGetQuotesQuery,
@@ -169,10 +169,10 @@
 - history_details_screen.dart
 - SpinLoader
 - ref_react
-- SignupDetailView.tsx
-- Components/ui/field.tsx
+- pure_pool_backoffice_website/src/lib/utils.ts
+- Components/ui/CustomUi/ReuseForm/Form.tsx
 - purepool_flutter/lib/config/imagesUrl.dart
-- react-responsive-masonry@^2.7.1
+- service_request_form_screen.dart
 - web-f01.mjs
 - customers.controller.js
 - {
@@ -185,7 +185,7 @@
 - my_requests_screen.dart
 - Flutter
 - auth-fields-check.mjs
-- redux-persist@^6.0.0
+- purepool_technician_app/src/features/profile/screens/ProfileScreen.tsx
 - requests.service.js
 - RxString
 - Phase 07 — Sales
@@ -200,9 +200,9 @@
 - DocumentsClient.tsx
 - LeadDetailModal.tsx
 - Product requirements summary
-- postman-missing.js
-- purepool_main_app/src/components/ui/QueryState.tsx
-- LegalPage
+- support.service.js
+- HistoryDetailsScreen.tsx
+- app-template/src/api/authApi.ts
 - VALIDATION_AND_GAPS.md
 - Chronological log
 - message_model.dart
@@ -221,7 +221,8 @@
 - expo
 - Phase NN — <Postman folder> · Report
 - Data model
-- my_works_controller.dart
+- components/ui/select.tsx
+- billing.controller.js
 - Phase 03 — Catalog
 - Phase 04 — Customers
 - Blockers and backend issues
@@ -247,8 +248,10 @@
   useGetAuditLogsQuery,
 }
 - dependencies
+- components/ui/CustomUi/ReuseImagePreview.tsx
 - react-native-gesture-handler@~2.32.0
-- sheet_shell.dart
+- my-pool/page.tsx
+- StatelessWidget
 - {
   useGetMeQuery,
   useLoginMutation,
@@ -261,6 +264,8 @@
 - purepool_flutter â†’ purepool_main_app (React Native) conversion guide
 - { useUpdateProfileMutation, useChangePasswordMutation }
 - support.controller.js
+- components/ui/dropdown-menu.tsx
+- components/ui/sheet.tsx
 - lucide-react@^0.562.0
 - purepool_technician_app/tsconfig.json
 - {
@@ -291,13 +296,14 @@
   useMarkTechnicianAvailableMutation,
   useRemoveTechnicianMutation,
 }
+- purepool_flutter/test/widget_test.dart
 - scripts
 - purepool_main_app/package.json
 - chat_models.dart
 - dependencies
 - axios@^1.8.4
 - lucide-react@^1.30.0
-- package:flutter/material.dart
+- invoice_details_screen.dart
 - {
   useGetPlansQuery,
   useCreatePlanMutation,
@@ -313,11 +319,14 @@
 }
 - Phase 06 — Pools
 - messagesApi.ts
+- InvoiceDetailView.tsx
+- components/ui/pagination.tsx
 - {
   useGetPendingChargesQuery,
   useReviewPendingChargeMutation,
   useInvoicePendingChargeMutation,
 }
+- App Template (Expo SDK 57 · Expo Router · RTK Query · twrnc)
 - { useGetStaffListQuery, useInviteStaffMutation, useUpdateStaffMutation }
 - {
   useGetQuotesQuery,
@@ -344,6 +353,8 @@
 - clsx@^2.1.1
 - jodit-react@^5.2.19
 - js-cookie@^3.0.5
+- pure_pool_backoffice_website/src/hooks/use-mobile.ts
+- Pure Pool — project docs (start here)
 - Phase 08 — Billing
 - {
   useGetInvoicesQuery,
@@ -366,14 +377,20 @@
 }
 - purepool_technician_app/docs/ANALYSIS.md
 - app-template/package.json
+- 10. Admin — `admin.model.js`
+- useInfiniteScroll.ts
 - Phase 11 — Support & AI
 - react-day-picker@^9.13.0
 - requests.controller.js
 - 2. Accounts — `accounts.model.js`
 - purepool_flutter/lib/config/app_colors.dart
 - reactNativeDirectoryCheck
+- upload.js
 - { useGetLeadsQuery, useUpdateLeadMutation }
+- @base-ui/react
 - Open question ar discussion: answer sheet
+- browser-tests/README.md
+- date-fns@^4.1.0
 - button@^1.1.1
 - expo-image@~57.0.5
 - dayjs@^1.11.21
@@ -398,7 +415,9 @@
 - scripts
 - scripts
 - app-template/docs/ANALYSIS.md
+- jwt-decode@^4.0.0
 - web-proxy-f00.mjs
+- @radix-ui/react-label
 - {
   useGetServiceRequestsQuery,
   useGetServiceRequestQuery,
@@ -411,9 +430,9 @@
 - purepool_technician_flutter/analysis_options.yaml
 - visit_item.dart
 - js-cookie@^3.0.8
-- pure_pool_backoffice_website/src/utils/tryCatchWrapper.ts
+- @radix-ui/react-scroll-area
 - expo-splash-screen@~57.0.9
-- pure_pool_backoffice_admin_dashboard/src/types/index.ts
+- @radix-ui/react-switch
 - react-dom@19.2.8
 - reactNativeDirectoryCheck
 - 3. Pools — `pools.model.js`
@@ -461,8 +480,9 @@
   useSubmitReportMutation,
   useCompleteInstallationMutation,
 }
+- @radix-ui/react-tooltip
 - react-hook-form@^7.84.0
-- catalog.controller.js
+- react@^19.0.0
 - @tailwindcss/postcss@^4.1.4
 - react-native-reanimated@4.5.1
 - Phase 12 — Administration
@@ -473,7 +493,8 @@
 - Phase 09 — Field Operations
 - 9. Support — `support.model.js`
 - expo-system-ui@~57.0.4
-- ref_react
+- @react-pdf/renderer@^4.3.1
+- HelpCenterClient.tsx
 - react-native-screens@~4.26.0
 - socket.io-client@^4.8.3
 - @stripe/react-stripe-js@^7.1.0
@@ -502,7 +523,7 @@
 }
 - expo-status-bar@~57.0.1
 - react@19.2.8
-- postcss@^8.5.3
+- @reduxjs/toolkit@^2.6.1
 - expo-constants@~57.0.7
 - expo-image-manipulator@^57.0.21
 - Frontend Q&A: উত্তর ও সিদ্ধান্ত
@@ -526,6 +547,7 @@
   useMarkAllNotificationsReadMutation,
 }
 - purepool_technician_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+- socket.io-client@^4.8.1
 - {
   useLoginMutation,
   useRegisterMutation,
@@ -554,8 +576,9 @@
   useCreateRenewalMutation,
 }
 - expo-router@~57.0.22
-- @radix-ui/react-separator
+- sonner@^2.0.3
 - expo-image-manipulator@^57.0.21
+- tailwindcss@^4.1.18
 - { useGetContractsQuery, useGetContractQuery, useSignContractMutation }
 - react-dom@19.2.3
 - react-native-safe-area-context@~5.7.0
@@ -592,9 +615,7 @@
 - expo-image-picker@~57.0.19
 - @reduxjs/toolkit@^2.12.0
 - expo-linear-gradient@~57.0.2
-- swiper@^11.2.6
 - @react-native-masked-view/masked-view@0.3.2
-- zod@^4.2.1
 - expo-sharing@~57.0.27
 - usePayInvoice.web.ts
 - react-native-reanimated@4.5.1
@@ -607,7 +628,6 @@
 - expo-location@~57.0.24
 - expo-splash-screen@~57.0.9
 - react-native@0.86.3
-- account-settings.tsx
 - react-native-screens@~4.26.0
 - {
   useGetCustomersQuery,
@@ -620,7 +640,6 @@
   useLazyGlobalSearchQuery,
 }
 - scripts
-- PendingChargesPage.tsx
 - 8. Billing — `billing.model.js`
 - {
   useGetPoolsQuery,
@@ -652,9 +671,7 @@
   useGenerateScheduleMutation,
 }
 - { useGetTechnicianHomeQuery, useSendLocationMutation }
-- invoice_details_screen.dart
-- Phase 02 — User
-- contact_us_controller.dart
+- Phase 02 — User · Report
 - otp-verify.tsx
 
 ## God Nodes (most connected - your core abstractions)
@@ -670,10 +687,10 @@
 10. `tryCatchWrapper()` - 92 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `2026-11-23` --references--> `VisitReport`  [INFERRED]
-  project-docs/05-delivery/changelog.md → purepool_main_app/src/api/visitReportTypes.ts
 - `VisitReport (`VisitReport`)` --references--> `VisitReport`  [INFERRED]
   project-docs/04-architecture/data-model.md → purepool_main_app/src/api/visitReportTypes.ts
+- `2026-11-23` --references--> `VisitReport`  [INFERRED]
+  project-docs/05-delivery/changelog.md → purepool_main_app/src/api/visitReportTypes.ts
 - `Invoice (`Invoice`)` --references--> `Invoice`  [INFERRED]
   project-docs/04-architecture/data-model.md → purepool_main_app/src/api/invoiceTypes.ts
 - `CA — customer app (`purepool_main_app`)` --references--> `Invoice`  [INFERRED]
@@ -689,11 +706,11 @@
 - **Admin API request flow (baseApi, tag types, token cookie, tryCatchWrapper)** — claude_admin_api_layer, claude_admin_redux_store, claude_admin_env_config, claude_trycatchwrapper [INFERRED 0.75]
 - **Website data flow (services, auth token, env config)** — claude_website_data_layer, claude_website_auth_token, claude_website_env_config, claude_website_route_groups [INFERRED 0.75]
 
-## Communities (443 total, 200 thin omitted)
+## Communities (459 total, 203 thin omitted)
 
 ### Community 0 - "purepool_main_app/src/features/home/HomeScreen.tsx"
-Cohesion: 0.06
-Nodes (62): visitReportApi, ReportChecklistItem, ReportChemical, ReportPart, ReportPhoto, ReportReading, ReportTechnician, VisitReport (+54 more)
+Cohesion: 0.03
+Nodes (89): baseApi, catalogApi, ENDPOINTS, invoiceApi, InvoiceDisplayStatus, InvoiceEvent, InvoiceKind, InvoiceLineItem (+81 more)
 
 ### Community 1 - "purepool_flutter/lib/routes/routes.dart"
 Cohesion: 0.02
@@ -708,96 +725,96 @@ Cohesion: 0.03
 Nodes (66): categories, descriptionController, isSubmitting, maxPhotos, onClose, onSubmit, onUploadPhoto, openCategory (+58 more)
 
 ### Community 4 - "cn"
-Cohesion: 0.02
-Nodes (198): { format }, ParameterGauge(), ParameterGaugeProps, DeleteAccountModal(), DeleteAccountModalProps, LanguageModal(), LanguageModalProps, LogoutModal() (+190 more)
+Cohesion: 0.07
+Nodes (49): Avatar(), AvatarBadge(), AvatarFallback(), AvatarGroup(), AvatarGroupCount(), AvatarImage(), ChromaticLens(), SplitLinesReveal() (+41 more)
 
 ### Community 5 - "MessagesPage.tsx"
-Cohesion: 0.10
-Nodes (16): CreateGroupModalProps, NewDirectMessageModal(), Props, IPersonOption, usePeopleOptions(), SocketContext, useSocket(), initialsOf() (+8 more)
+Cohesion: 0.11
+Nodes (15): CreateGroupFormValues, CreateGroupModalProps, NewDirectMessageModal(), Props, IPersonOption, usePeopleOptions(), initialsOf(), isAutoPhotoText() (+7 more)
 
 ### Community 6 - "requests.type.ts"
-Cohesion: 0.08
-Nodes (35): Props, CancelAssignmentModal(), nameOf(), Props, CancelRequestModal(), nameOf(), Props, getInitials() (+27 more)
+Cohesion: 0.05
+Nodes (46): AssignJobFormValues, AssignJobModal(), idOf(), isSameDay(), Props, TechCard(), techWarning(), CancelAssignmentModal() (+38 more)
 
 ### Community 7 - "web-client-f00.mjs"
 Cohesion: 0.18
 Nodes (6): consoleErrors, env, nav, net, results, w07
 
-### Community 8 - "purepool_technician_app/src/components/ui/AppText.tsx"
-Cohesion: 0.05
-Nodes (32): Locale, NotificationItem, NotificationPreferences, { useUploadFilesMutation }, AppTextProps, FAMILY, Font, Weight (+24 more)
+### Community 8 - "errorMsg"
+Cohesion: 0.07
+Nodes (39): endSession(), AuthUser, Locale, NotificationPreferences, PoolCorrectionChanges, QueryState(), QueryStateProps, ADR-0007 (+31 more)
 
 ### Community 9 - "Color"
-Cohesion: 0.03
-Nodes (66): build, dependencies, ForgotPasswordBinding, dependencies, PoolRegistrationBinding, dependencies, SignInBinding, dependencies (+58 more)
+Cohesion: 0.02
+Nodes (107): build, dependencies, ForgotPasswordBinding, dependencies, PoolRegistrationBinding, dependencies, SignInBinding, dependencies (+99 more)
 
 ### Community 10 - "cn"
-Cohesion: 0.05
-Nodes (88): AppSidebar(), AppTitle(), ToggleSidebar(), COUNT_BY_URL, withLiveBadges(), checkIsActive(), NavBadge(), NavGroup() (+80 more)
+Cohesion: 0.04
+Nodes (99): AllImages, DashboardLayout(), LiveEmergencyBanner(), nameOf(), NotificationBell(), RESOURCE_PATH, timeAgo(), Topbar() (+91 more)
 
 ### Community 11 - "purepool_technician_app/src/api/types.ts"
-Cohesion: 0.04
-Nodes (77): Built 2026-11-30, authApi, ApiExtraOptions, baseApi, baseQueryWithAuth(), endSession(), Query, rawBaseQuery (+69 more)
+Cohesion: 0.05
+Nodes (58): catalogApi, ENDPOINTS, incidentApi, IncidentCreated, IncidentReportBody, notificationApi, poolsApi, quotesApi (+50 more)
 
 ### Community 12 - "signUp_controller.dart"
 Cohesion: 0.04
 Nodes (45): agreeToTerms, canResendOtp, clearOtpFields, confirmPasswordController, confirmPasswordError, confirmPasswordFocusNode, continueSignUp, emailController (+37 more)
 
 ### Community 13 - "auth.service.js"
-Cohesion: 0.08
-Nodes (44): acceptInvite(), ACTIVE_VISIT, availabilityImpact(), bookedVisits(), changePassword(), clearUnavailability(), consumeResetCode(), createTechnician() (+36 more)
+Cohesion: 0.09
+Nodes (39): acceptInvite(), ACTIVE_VISIT, availabilityImpact(), bookedVisits(), changePassword(), consumeResetCode(), createTechnician(), DONE (+31 more)
 
 ### Community 14 - "purepool_main_app/src/features/home/HomeScreen.tsx"
-Cohesion: 0.07
-Nodes (54): PoolDetails, PoolEquipment, PoolWater, BarChart(), Chemistry(), Equipment(), EquipmentRow(), fmt() (+46 more)
+Cohesion: 0.06
+Nodes (61): Built 2026-11-30 (CA and TA, `tsc` and `expo lint` pass with 0 errors), CA — customer app (`purepool_main_app`), Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), TA — technician app (`purepool_technician_app`), BarChart(), Chemistry(), Equipment(), EquipmentRow() (+53 more)
 
-### Community 15 - "AuthServiceApi.ts"
-Cohesion: 0.02
-Nodes (147): ForgotEmailSentContent(), ForgotEmailSentPage(), ForgotPasswordPage(), metadata, ForgotVerifyPage(), metadata, LoginPage(), metadata (+139 more)
+### Community 15 - "next"
+Cohesion: 0.04
+Nodes (81): nextConfig, ForgotEmailSentContent(), ForgotEmailSentPage(), ForgotPasswordPage(), metadata, ForgotVerifyPage(), metadata, LoginPage() (+73 more)
 
 ### Community 16 - "purepool_technician_flutter/lib/feature/navigation_bar/NavigationBar.dart"
 Cohesion: 0.05
 Nodes (21): dependencies, NavigationBinding, build, _buildBottomNav, _buildNavItem, NavigationScreen, _screens, dependencies (+13 more)
 
-### Community 17 - "SchedulePage.tsx"
-Cohesion: 0.05
-Nodes (64): DispatchTechnicianModal(), idOf(), Props, TechRow(), techWarning(), AssignJobFormValues, AssignJobModal(), idOf() (+56 more)
+### Community 17 - "Components/ui/button.tsx"
+Cohesion: 0.12
+Nodes (26): pad(), Props, ScheduleCalendarPopover(), toISODate(), WEEKDAYS, buttonVariants, Calendar(), CalendarDayButton() (+18 more)
 
 ### Community 18 - "GetxController"
-Cohesion: 0.03
-Nodes (63): ForgotPasswordController, HistoryController, historyGroups, onHistoryItemTap, alkalinity, balanceDue, balanceDueDate, chlorine (+55 more)
+Cohesion: 0.02
+Nodes (76): ForgotPasswordController, HistoryController, historyGroups, onHistoryItemTap, build, _buildGroup, _buildHistoryRow, HistoryScreen (+68 more)
 
 ### Community 19 - "QuoteDetailsScreen.tsx"
-Cohesion: 0.05
-Nodes (67): invoiceApi, Invoice, InvoiceDisplayStatus, InvoiceEvent, InvoiceKind, InvoiceLineItem, InvoiceListQuery, InvoicePayment (+59 more)
+Cohesion: 0.09
+Nodes (26): Built 2026-11-30 (CA and TA, `tsc` and `expo lint` pass with 0 errors), quoteApi, Quote, QuoteDeclineReason, QuoteKind, QuoteLineItem, QuoteListQuery, QuoteRespondBody (+18 more)
 
-### Community 20 - "serviceVisitStore.ts"
-Cohesion: 0.06
-Nodes (33): EquipmentChange, EquipmentStatus, ReportFlag, UploadedFile, WaterRange, buildUploadForm(), MAX_FILES_PER_UPLOAD, uploadApi (+25 more)
+### Community 20 - "OnboardingServiceApi.ts"
+Cohesion: 0.05
+Nodes (77): dynamic, metadata, OnboardingPage(), AddressAutocomplete(), AddressAutocompleteProps, OnboardingActionRow(), OnboardingActionRowProps, OnboardingClient() (+69 more)
 
 ### Community 21 - "scheduling.service.js"
-Cohesion: 0.09
-Nodes (57): TechnicianProfile, Schedule, activatePaidService(), completeInstallation(), createInstallationJob(), fallbackWeekday(), officeAlert(), scheduleMaintenance() (+49 more)
+Cohesion: 0.07
+Nodes (68): env, validateEnv(), TechnicianProfile, User, Pool, Contract, Quote, Schedule (+60 more)
 
 ### Community 22 - "sales.service.js"
 Cohesion: 0.06
-Nodes (97): AppError, requestAccountDeletion(), setUnavailability(), announceInvoice(), applyExtraVisitAllowance(), chargeInvoice(), checkout(), complimentaryVisitStatus() (+89 more)
+Nodes (111): AppError, ONBOARDING_ROUTES, restrictPendingCustomers(), setSetting(), clearUnavailability(), releaseVisits(), removeTechnician(), requestAccountDeletion() (+103 more)
 
 ### Community 23 - "visit.type.ts"
-Cohesion: 0.05
-Nodes (54): visitReportsApi, visitsApi, IAssignVisitBody, IBulkAssignBody, IBulkAssignResponse, IBulkAssignResultRow, ICreateScheduleBody, ICreateScheduleResponse (+46 more)
+Cohesion: 0.04
+Nodes (61): NewJobFormValues, Sparkline(), WaterReadingsTable(), WaterReadingsTableProps, visitReportsApi, visitsApi, IAssignVisitBody, IBulkAssignBody (+53 more)
 
-### Community 24 - "ProfileDetailsTab.tsx"
-Cohesion: 0.07
-Nodes (34): DOCUMENT_KIND_LABEL, Props, Props, addressOf(), customerName(), NewRequestModal(), URGENCY_LABEL, poolsApi (+26 more)
+### Community 24 - "pool.type.ts"
+Cohesion: 0.04
+Nodes (47): DOCUMENT_KIND_LABEL, Props, CustomerPoolsTab(), dims(), PoolCard(), PoolSubTab, Props, Props (+39 more)
 
 ### Community 25 - "purepool_flutter/lib/feature/authentication/controller/forgot_password_controller.dart"
 Cohesion: 0.03
 Nodes (58): canResendOtp, clearOtpFields, confirmNewPasswordController, confirmNewPasswordError, emailController, emailError, getOtp, isConfirmNewPasswordVisible (+50 more)
 
 ### Community 26 - "purepool_flutter/lib/feature/profile/controller/password_security_controller.dart"
-Cohesion: 0.04
-Nodes (40): dependencies, PasswordSecurityBinding, build, _bullet, _cancelButton, canDelete, confirmDelete, confirmWord (+32 more)
+Cohesion: 0.07
+Nodes (24): dependencies, PasswordSecurityBinding, build, _bullet, _cancelButton, canDelete, confirmDelete, confirmWord (+16 more)
 
 ### Community 27 - "chemistry_reading.dart"
 Cohesion: 0.13
@@ -807,9 +824,9 @@ Nodes (13): ChemistryReading, displayValue, label, max, min, optimalMax, optimal
 Cohesion: 0.06
 Nodes (31): devDependencies, eslint@^9.21.0, @eslint/js@^9.21.0, eslint-plugin-react-hooks@^5.1.0, eslint-plugin-react-refresh@^0.4.19, globals@^15.15.0, tw-animate-css@^1.4.0, @types/file-saver@^2.0.7 (+23 more)
 
-### Community 30 - "Components/ui/pagination.tsx"
-Cohesion: 0.28
-Nodes (13): buttonVariants, Calendar(), CalendarDayButton(), ReusablePagination(), ReusablePaginationProps, Pagination(), PaginationContent(), PaginationEllipsis() (+5 more)
+### Community 30 - "errorMessage"
+Cohesion: 0.09
+Nodes (54): DeleteAccountModal(), DeleteAccountModalProps, EditProfileFormData, EditProfileModal(), EditProfileModalProps, editProfileSchema, LanguageModal(), LanguageModalProps (+46 more)
 
 ### Community 31 - "Dashboard Charts"
 Cohesion: 0.08
@@ -823,9 +840,9 @@ Nodes (24): catalogItem, date, dateOrDay, draftReport, equipment, items, locatio
 Cohesion: 0.05
 Nodes (54): dependencies, add@^2.0.9, @base-ui/react@^1.7.0, class-variance-authority@^0.7.1, clsx@^2.1.1, date-fns@^4.4.0, file-saver@^2.0.5, gsap@^3.15.0 (+46 more)
 
-### Community 34 - "apiRequest.ts"
-Cohesion: 0.04
-Nodes (91): metadata, NotificationsPage(), metadata, PoolSettingsPage(), ISSUE_OPTIONS, RequestServiceModal(), RequestServiceModalProps, ServiceFormValues (+83 more)
+### Community 34 - "PoolSettingsView.tsx"
+Cohesion: 0.09
+Nodes (35): metadata, PoolSettingsPage(), EquipmentCard(), EquipmentCardProps, LocationAccessCard(), LocationAccessCardProps, NeedAHandCard(), NeedAHandCardProps (+27 more)
 
 ### Community 35 - "Admin Architecture Docs"
 Cohesion: 0.09
@@ -833,7 +850,7 @@ Nodes (27): Admin API layer (baseApi, RTK Query injectEndpoints, tagTypes, token
 
 ### Community 36 - "TechTabBar.tsx"
 Cohesion: 0.13
-Nodes (14): SplashScreen(), BottomTabBarProps, GradientIcon(), ITEMS, TechTabBar(), GradientText(), GradientTextProps, GradientViewProps (+6 more)
+Nodes (14): TabsLayout(), BottomTabBarProps, GradientIcon(), ITEMS, TechTabBar(), GradientText(), GradientTextProps, GradientViewProps (+6 more)
 
 ### Community 37 - "Website Dev Dependencies"
 Cohesion: 0.09
@@ -841,43 +858,39 @@ Nodes (23): devDependencies, cross-env@^10.1.0, eslint@^9, tailwindcss@^4, @tail
 
 ### Community 38 - "ChatThread.tsx"
 Cohesion: 0.08
-Nodes (31): MessagesResponse, prependTo(), supportApi, AiReplyResult, ChatMessage, ChatUser, Conversation, ConversationKind (+23 more)
+Nodes (33): MessagesResponse, prependTo(), supportApi, AiReplyResult, ChatMessage, ChatUser, Conversation, ConversationKind (+25 more)
 
 ### Community 39 - "login.tsx"
-Cohesion: 0.14
-Nodes (31): ChangePassword(), PasswordForm, EditProfile(), ProfileForm, EmailVerify(), Login(), LoginForm, ProfileSetup() (+23 more)
+Cohesion: 0.15
+Nodes (31): ChangePassword(), PasswordForm, EditProfile(), ProfileForm, EmailVerify(), Login(), LoginForm, OtpVerify() (+23 more)
 
 ### Community 40 - "dependencies"
 Cohesion: 0.06
-Nodes (31): dependencies, date-fns@^4.1.0, @radix-ui/react-dropdown-menu@^2.1.16, @radix-ui/react-label@^2.1.8, @radix-ui/react-scroll-area@^1.2.10, @radix-ui/react-select@^2.2.6, @radix-ui/react-switch@^1.2.6, @radix-ui/react-tooltip@^1.2.8 (+23 more)
-
-### Community 41 - "NotificationCard.tsx"
-Cohesion: 0.36
-Nodes (4): NotificationItem, NotificationCard(), formatDate(), timeAgo()
+Nodes (31): dependencies, antd@^6.3.5, class-variance-authority@^0.7.1, postcss@^8.5.3, @radix-ui/react-avatar@^1.1.11, @radix-ui/react-dropdown-menu@^2.1.16, @radix-ui/react-popover@^1.1.15, @radix-ui/react-select@^2.2.6 (+23 more)
 
 ### Community 42 - "InvoicesClient.tsx"
 Cohesion: 0.06
 Nodes (45): 2026-11-23, 2026-11-24, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-03, 2026-12-06, 2026-12-10 (+37 more)
 
-### Community 43 - "tw"
-Cohesion: 0.08
-Nodes (86): AppText(), FlutterIcon(), GradientView(), ResendRow(), ChatDetailsScreen(), DateSeparator(), Header(), ImageBubble() (+78 more)
+### Community 43 - "AppText"
+Cohesion: 0.06
+Nodes (69): EquipmentChange, FieldCatalog, AppText(), BUTTON_TEXT, C, CheckBox(), ChemicalRow(), ChemicalsCard() (+61 more)
 
 ### Community 44 - "emergency_controller.dart"
 Cohesion: 0.06
 Nodes (29): dependencies, EmergencyBinding, addPhoto, customerNameController, descriptionController, EmergencyController, emergencyTypes, isSubmitting (+21 more)
 
-### Community 45 - "Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md))"
-Cohesion: 0.29
-Nodes (7): Pool (`Pool`), Built 2026-11-30 (`tsc` and `expo lint` pass with 0 errors; no socket.io, Q-40 not approved), CA — customer app, Live updates with Socket.IO (added 2026-11-30, owner approved `socket.io-client`, Q-40), Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), TA — technician app (`purepool_technician_app`), Pool
+### Community 45 - "apiRequest.ts"
+Cohesion: 0.09
+Nodes (51): MessagesPage(), metadata, metadata, NotificationsPage(), appendNew(), ChatBotWindow(), ChatBotWindowProps, senderIdOf() (+43 more)
 
 ### Community 46 - "tw"
-Cohesion: 0.04
-Nodes (120): { useGetPlansQuery }, contractApi, Contract, ContractDisplayStatus, ContractInvoiceRef, ContractKind, ContractPlan, ContractStatus (+112 more)
+Cohesion: 0.05
+Nodes (116): Invoice, NotificationPreferences, AppText(), AppTextProps, FAMILY, Font, fontFamily(), Weight (+108 more)
 
 ### Community 47 - "Components/ui/CustomUi/ReuseForm/Form.tsx"
 Cohesion: 0.03
-Nodes (146): REVIEW_FIELD_OPTIONS, VISIT_TYPE_OPTIONS, AllowanceRow, ChemicalAllowancePolicyCard(), FormValues, Props, PolicyCard(), PolicyCardProps (+138 more)
+Nodes (152): Notes / decisions, AllowanceRow, ChemicalAllowancePolicyCard(), FormValues, Props, PolicyCard(), TPolicyFieldType, CreateRenewalModal() (+144 more)
 
 ### Community 48 - "compilerOptions"
 Cohesion: 0.10
@@ -888,16 +901,16 @@ Cohesion: 0.09
 Nodes (21): aliases, components, hooks, lib, ui, utils, iconLibrary, menuAccent (+13 more)
 
 ### Community 50 - "AppText"
-Cohesion: 0.05
-Nodes (92): GradientView(), StepProgressIndicator(), API_URL, ASSET_URL, GOOGLE_MAPS_API_KEY, SOCKET_URL, STRIPE_PUBLISHABLE_KEY, BackButton() (+84 more)
+Cohesion: 0.04
+Nodes (100): BottomTabBarProps, FloatingTabBar(), ITEMS, GradientText(), GradientTextProps, GradientView(), GradientViewProps, StepProgressIndicator() (+92 more)
 
 ### Community 51 - "expo"
 Cohesion: 0.07
 Nodes (26): backgroundColor, foregroundImage, adaptiveIcon, package, predictiveBackGestureEnabled, reactCompiler, typedRoutes, expo (+18 more)
 
 ### Community 52 - "tw"
-Cohesion: 0.12
-Nodes (31): AccountSettings(), DetailsExample(), NotFound(), Explore(), Home(), Filter, Notifications(), Profile() (+23 more)
+Cohesion: 0.11
+Nodes (33): About(), Terms(), DetailsExample(), NotFound(), Explore(), Home(), Filter, Notifications() (+25 more)
 
 ### Community 53 - "pure_pool_backoffice_admin_dashboard/components.json"
 Cohesion: 0.11
@@ -936,56 +949,56 @@ Cohesion: 0.28
 Nodes (4): ADR-0006: Real data only; no mock fallbacks or fake actions, ADR-0007: The two mobile apps join the integration, Things we need to talk about with the backend and UI teams, What is still pending
 
 ### Community 62 - "models/index.js"
-Cohesion: 0.09
-Nodes (44): CustomerNote, Lead, LOCALES, Signup, User, AuditLog, Counter, Setting (+36 more)
+Cohesion: 0.11
+Nodes (34): CustomerNote, Lead, Signup, AuditLog, Counter, Setting, ExtraVisitEntitlement, Invoice (+26 more)
 
 ### Community 63 - "SpinLoader"
-Cohesion: 0.04
-Nodes (92): Screens and files, RegisterVerifyContent(), RegisterVerifyPage(), ContractPage(), ContractPageProps, metadata, ContractsPage(), metadata (+84 more)
+Cohesion: 0.08
+Nodes (54): Screens and files, metadata, ServiceHistoryPage(), MyPoolClientWrapper(), MyPoolClientWrapperProps, MyPoolTabKey, MyPoolEquipmentTab(), MyPoolHeroSection() (+46 more)
 
-### Community 64 - "service_details_screen.dart"
-Cohesion: 0.03
-Nodes (71): dependencies, ServiceDetailsBinding, address, afterImage, alkalinity, arrivedTime, avatarUrl, beforeImage (+63 more)
+### Community 64 - "service_details_controller.dart"
+Cohesion: 0.05
+Nodes (35): dependencies, ServiceDetailsBinding, address, afterImage, alkalinity, arrivedTime, avatarUrl, beforeImage (+27 more)
 
 ### Community 65 - "errorMsg"
-Cohesion: 0.09
-Nodes (49): parseSession(), AuthBackButton(), AuthButton(), AuthCheckbox(), AuthLabel(), AuthScaffold(), AuthTextField(), ButtonProps (+41 more)
+Cohesion: 0.07
+Nodes (52): authApi, parseSession(), SplashScreen(), ImagesLink, APP_ROLE, isAllowedRole(), AuthBackButton(), AuthButton() (+44 more)
 
 ### Community 66 - "purepool_technician_app/src/features/home/HomeScreen.tsx"
-Cohesion: 0.07
-Nodes (43): HomeVisit, QueryState(), QueryStateProps, ADR-0007, API_URL, ASSET_URL, SOCKET_URL, ChatScreen() (+35 more)
+Cohesion: 0.06
+Nodes (27): HomeVisit, HomeScreen(), isDone(), NetImage(), Props, dateLabel(), greeting(), MONTHS (+19 more)
 
-### Community 67 - "ref_expo_router"
-Cohesion: 0.09
-Nodes (8): TabsLayout(), BottomTabBarProps, FloatingTabBar(), ITEMS, GradientText(), GradientTextProps, GradientViewProps, brandGradient
+### Community 67 - "service_visit_screen.dart"
+Cohesion: 0.03
+Nodes (59): _border, build, _buildBottomButton, _buildChemicalsCard, _buildConfirmPool, _buildEquipmentCard, _buildHeader, _buildNotes (+51 more)
 
 ### Community 68 - "ref_zod"
-Cohesion: 0.14
-Nodes (34): roles, authenticate, authorize(), assetUrl, id, pagination, validate(), workflowValidation (+26 more)
+Cohesion: 0.11
+Nodes (38): flat(), have, inventory(), missing, postman, roles, assetUrl, id (+30 more)
 
-### Community 69 - "purepool_main_app/src/api/types.ts"
-Cohesion: 0.03
-Nodes (109): authApi, ApiExtraOptions, baseApi, baseQueryWithAuth(), endSession(), Query, rawBaseQuery, refreshTokens() (+101 more)
+### Community 69 - "purepool_main_app/src/api/baseApi.ts"
+Cohesion: 0.05
+Nodes (64): ApiExtraOptions, baseQueryWithAuth(), endSession(), Query, rawBaseQuery, refreshTokens(), parseTokens(), NotificationItem (+56 more)
 
 ### Community 70 - "ServiceDetailsScreen.tsx"
-Cohesion: 0.08
-Nodes (33): EvaluatedReading, PoolCorrectionChanges, ReportWaterReading, VisitPool, FIELD_LABEL, known(), labelOf(), Option (+25 more)
+Cohesion: 0.16
+Nodes (20): EvaluatedReading, ReportWaterReading, VisitPool, ChemValues, fromReadings(), OPEN, RoutineTasksCard(), ServiceDetailsScreen() (+12 more)
 
 ### Community 71 - "ServiceRequestFormScreen.tsx"
-Cohesion: 0.09
-Nodes (31): Tasks, serviceRequestApi, CreateServiceRequestBody, CreateServiceRequestResult, ServiceRequest, ServiceRequestCustomerStatus, ServiceRequestDetail, ServiceRequestKind (+23 more)
+Cohesion: 0.12
+Nodes (22): serviceRequestApi, CreateServiceRequestBody, CreateServiceRequestResult, ServiceRequest, ServiceRequestCustomerStatus, ServiceRequestDetail, ServiceRequestKind, ServiceRequestListQuery (+14 more)
 
 ### Community 72 - "clientFetch.ts"
-Cohesion: 0.07
-Nodes (40): 1. Summary, 2. Done, 3. Remaining, 4. Problems found and how they were handled, 5. Test results (browser), 6. Contract deviations, 7. Notes for the next task (01 Authentication), Task 00 — Foundation · Report (+32 more)
+Cohesion: 0.06
+Nodes (47): 1. Summary, 2. Done, 3. Remaining, 4. Problems found and how they were handled, 5. Test results (browser), 6. Contract deviations, 7. Notes for the next task (01 Authentication), Task 00 — Foundation · Report (+39 more)
 
 ### Community 73 - "Figma flow analysis (all four design pages)"
 Cohesion: 0.06
 Nodes (34): 1. Actors and surfaces, 2. End-to-end lifecycle (the spine), 3.1 Registration and approval, 3.2 Home (app) / My Pool overview (website), 3.3 Service requests (customer → office), 3.4 Quotes, 3.5 Visits, payments, documents, 3.6 Profile and settings (+26 more)
 
 ### Community 74 - "QuotePricingView.tsx"
-Cohesion: 0.05
-Nodes (44): CustomerPoolsTab(), dims(), PoolCard(), PoolSubTab, Props, IssueRepairBalanceModal(), poolIdOf(), Props (+36 more)
+Cohesion: 0.04
+Nodes (55): CreateContractFormValues, CreateContractModal(), CreateContractModalProps, EditContractFormValues, EditContractModal(), EditContractModalProps, CreateInvoiceFormValues, CreateInvoiceModal() (+47 more)
 
 ### Community 75 - "CustomUi/RichTextEditor.tsx"
 Cohesion: 0.24
@@ -997,7 +1010,7 @@ Nodes (44): ChatBinding, dependencies, ChatDetailsBinding, dependencies, _border
 
 ### Community 77 - "purepool_technician_flutter/lib/feature/homepage/home_screen.dart"
 Cohesion: 0.03
-Nodes (66): AllSetScreen, build, _DashedBorderPainter, build, WelcomeScreen, dependencies, HomeBinding, build (+58 more)
+Nodes (63): dependencies, HomeBinding, build, _buildActivityRow, _buildBalanceSection, _buildHeader, _buildMaintenanceSection, _buildMyPoolCard (+55 more)
 
 ### Community 78 - "pool_registration_controller.dart"
 Cohesion: 0.04
@@ -1019,17 +1032,17 @@ Nodes (6): @tailwindcss/vite@^4.1.18, vite@^6.2.0, @vitejs/plugin-react@^4.3.4, 
 Cohesion: 0.06
 Nodes (36): audit-logs, auth, catalog, contracts, conversations, customers, dashboard, documents (+28 more)
 
-### Community 83 - "ChatDetailsScreen.tsx"
+### Community 83 - "purepool_technician_app/src/api/baseApi.ts"
 Cohesion: 0.06
-Nodes (61): chatApi, LIST_TAG, ChatUser, Conversation, ConversationKind, ConversationMessage, ConversationUpdatedEvent, MessagesArg (+53 more)
+Nodes (59): ApiExtraOptions, baseApi, baseQueryWithAuth(), Query, rawBaseQuery, refreshTokens(), parseTokens(), AuthSession (+51 more)
 
 ### Community 84 - "invoice.type.ts"
 Cohesion: 0.08
 Nodes (30): invoicesApi, pendingChargesApi, ICreateInvoiceLineItemInput, ICreateInvoicePayload, ICreateInvoiceResponse, IGetInvoicesParams, IGetInvoicesResponse, IGetInvoiceSummaryResponse (+22 more)
 
 ### Community 85 - "purepool_flutter/lib/feature/profile/controller/password_security_controller.dart"
-Cohesion: 0.02
-Nodes (74): emailController, emailError, emailFocusNode, isLoading, isPasswordVisible, navigateToForgotPassword, navigateToSignUp, onClose (+66 more)
+Cohesion: 0.03
+Nodes (69): emailController, emailError, emailFocusNode, isLoading, isPasswordVisible, navigateToForgotPassword, navigateToSignUp, onClose (+61 more)
 
 ### Community 86 - "vite-env.d.ts"
 Cohesion: 0.33
@@ -1040,16 +1053,16 @@ Cohesion: 0.40
 Nodes (4): compilerOptions, paths, files, references
 
 ### Community 88 - "ref_react"
-Cohesion: 0.10
-Nodes (35): metadata, QuoteDetailPage(), QuoteDetailPageProps, DeclineFormValues, DeclineQuoteModal(), DeclineQuoteModalProps, QuoteBreakdownCard(), QuoteBreakdownCardProps (+27 more)
+Cohesion: 0.09
+Nodes (37): metadata, QuoteDetailPage(), QuoteDetailPageProps, DeclineFormValues, DeclineQuoteModal(), DeclineQuoteModalProps, QuoteBreakdownCard(), QuoteBreakdownCardProps (+29 more)
 
 ### Community 89 - "scripts"
 Cohesion: 0.40
 Nodes (5): scripts, build, dev, lint, preview
 
 ### Community 90 - "Phase 01 — Authentication · Report"
-Cohesion: 0.29
-Nodes (7): 1. Summary, 2. Done, 3. Remaining, 4. Problems found and how they were handled, 5. Test results (browser), 6. Contract deviations, Phase 01 — Authentication · Report
+Cohesion: 0.25
+Nodes (8): 1. Summary, 2. Done, 3. Remaining, 4. Problems found and how they were handled, 5. Test results (browser), 6. Contract deviations, 7. Notes for the next phase, Phase 01 — Authentication · Report
 
 ### Community 91 - "purepool_main_app/eslint.config.js"
 Cohesion: 0.18
@@ -1065,15 +1078,23 @@ Nodes (28): acceptInvite, availabilityImpact, changePassword, clearUnavailabilit
 
 ### Community 94 - "GetView"
 Cohesion: 0.03
-Nodes (58): PoolRegistrationController, EquipmentNotesScreen, PoolLocationScreen, PoolPhotosScreen, PoolShapeScreen, PoolSpecificationsScreen, ChangePasswordBinding, dependencies (+50 more)
+Nodes (72): PoolRegistrationController, EquipmentNotesScreen, PoolLocationScreen, PoolPhotosScreen, PoolShapeScreen, PoolSpecificationsScreen, dependencies, DocumentsBinding (+64 more)
+
+### Community 95 - "ContractDetailsScreen.tsx"
+Cohesion: 0.11
+Nodes (38): { useGetPlansQuery }, contractApi, Contract, ContractDisplayStatus, ContractInvoiceRef, ContractKind, ContractPlan, ContractStatus (+30 more)
+
+### Community 97 - "postman-examples.js"
+Cohesion: 0.06
+Nodes (25): walk(), call(), collection, examples, flat(), inventory(), mails, missing (+17 more)
 
 ### Community 99 - "Compact backend structure"
 Cohesion: 0.33
 Nodes (5): Compact backend structure, Models, Setup and checks, Shared business helpers (18 November 2026), Shared code
 
-### Community 100 - "my_pool_detail_controller.dart"
-Cohesion: 0.07
-Nodes (27): accessInstructions, address, city, depth, equipmentNotes, length, MyPoolDetailController, onInit (+19 more)
+### Community 100 - "components/ui/CustomUi/ReuseForm/Form.tsx"
+Cohesion: 0.10
+Nodes (32): buttonVariants, Calendar(), CalendarDayButton(), Checkbox(), CalendarDropdown(), FieldVariant, FormBase(), FormBaseProps (+24 more)
 
 ### Community 101 - "String?"
 Cohesion: 0.29
@@ -1087,9 +1108,9 @@ Nodes (8): dependencies, puppeteer-core@23.11.1, description, name, private, typ
 Cohesion: 0.08
 Nodes (23): assign, bulkAssign, completeInstallationVisit, createSchedule, createVisit, customerVisits, generate, officeCreateReport (+15 more)
 
-### Community 104 - "AnimatedMarque.tsx"
-Cohesion: 0.36
-Nodes (7): isTextItem(), MarqueeItem, MarqueeProps, ParallaxMarquee(), TextItem, textStyle(), wrap()
+### Community 104 - "gsap"
+Cohesion: 0.10
+Nodes (17): isTextItem(), MarqueeItem, MarqueeProps, ParallaxMarquee(), TextItem, textStyle(), wrap(), IMAGES (+9 more)
 
 ### Community 106 - "যা এখনো বাকি আছে"
 Cohesion: 0.14
@@ -1101,23 +1122,27 @@ Nodes (13): _body_keys(), check(), load(), walk(), main(), _op_id(), _parse_json
 
 ### Community 108 - "service_details_screen.dart"
 Cohesion: 0.02
-Nodes (126): _animationController, build, createState, dispose, _fadeAnimation, initState, SplashScreen, _SplashScreenState (+118 more)
+Nodes (103): _animationController, build, createState, dispose, _fadeAnimation, initState, SplashScreen, _SplashScreenState (+95 more)
 
 ### Community 109 - "pools.service.js"
 Cohesion: 0.04
-Nodes (99): isOffice(), ownCustomer(), Document, Equipment, Pool, PoolCorrection, Property, auditLogs() (+91 more)
+Nodes (84): isOffice(), ownCustomer(), auditLogs(), catalog(), CHEMICAL_UNITS, createPlan(), fieldCatalog(), ITEM_FIELDS (+76 more)
 
 ### Community 114 - "Q&A — open questions and answers"
 Cohesion: 0.67
 Nodes (3): A. Decisions for the owner, Answered, Q&A — open questions and answers
 
 ### Community 115 - "backend_purepool/package.json"
-Cohesion: 0.03
-Nodes (90): dependencies, bcryptjs@^2.4.3, cloudinary@^2.5.1, compression@^1.7.4, cors@^2.8.5, dotenv@^16.4.5, express@^4.21.2, express-rate-limit@^7.5.0 (+82 more)
+Cohesion: 0.05
+Nodes (49): dependencies, bcryptjs@^2.4.3, cloudinary@^2.5.1, compression@^1.7.4, cors@^2.8.5, dotenv@^16.4.5, express@^4.21.2, express-rate-limit@^7.5.0 (+41 more)
 
 ### Community 116 - "app-template/src/app/index.tsx"
-Cohesion: 0.11
-Nodes (17): App Template (Expo SDK 57 · Expo Router · RTK Query · twrnc), Backend contract (Node.js) - defaults you can change in minutes, Common tasks, Conventions (the "rules" that keep it consistent), Make it *your* app (checklist), Notes / known limits, Optional modules (deliberately NOT included - add only when needed), Quick start (+9 more)
+Cohesion: 0.21
+Nodes (10): Index(), Onboarding(), Slide, SLIDES, appConfig, isProfileComplete(), getHomeRoute(), roleToRoute (+2 more)
+
+### Community 117 - "ChatDetailsScreen.tsx"
+Cohesion: 0.08
+Nodes (30): chatApi, LIST_TAG, ChatUser, Conversation, ConversationKind, ConversationMessage, ConversationUpdatedEvent, MessagesArg (+22 more)
 
 ### Community 118 - "Phase 05 — Team"
 Cohesion: 0.18
@@ -1139,21 +1164,21 @@ Nodes (7): ৪. টাকা-পয়সার নিয়ম, ৪.১ Install
 Cohesion: 0.08
 Nodes (25): 1. Back-office admin dashboard (`pure_pool_backoffice_admin_dashboard`), 2. Customer website (`pure_pool_backoffice_website`), 3. Guide screens with no page yet, 4. Pages with no guide screen, 5.1 Customer app (`purepool_main_app`, track CA), 5.2 Technician app (`purepool_technician_app`, track TA), 5. Mobile apps, Screens (+17 more)
 
-### Community 123 - "RequestQuoteScreen.tsx"
-Cohesion: 0.10
-Nodes (31): IncidentReportBody, { useReportIncidentMutation }, { useRequestQuoteMutation }, QuoteCategory, QuoteRequestBody, QuoteUrgency, fontFamily(), Props (+23 more)
+### Community 123 - "tw"
+Cohesion: 0.07
+Nodes (70): { useReportIncidentMutation }, { useRequestQuoteMutation }, PoolListItem, AppTextProps, FAMILY, Font, fontFamily(), Weight (+62 more)
 
-### Community 124 - "ChatBotWindow.tsx"
-Cohesion: 0.05
-Nodes (73): MainLayout(), MessagesPage(), metadata, ChatBot(), ChatBotTrigger(), ChatBotTriggerProps, appendNew(), ChatBotWindow() (+65 more)
+### Community 124 - "Navbar.tsx"
+Cohesion: 0.06
+Nodes (43): Browser test cases, Built 2026-11-30 (CA and TA, `tsc` and `expo lint` pass with 0 errors), CA — customer app (`purepool_main_app`), Depends on, Endpoint checklist, Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Notes / decisions, Phase 01 — Authentication (+35 more)
 
 ### Community 125 - "Test tracker: all 160 endpoints, two kinds of check"
 Cohesion: 0.11
 Nodes (19): Count, Findings from the first full API run (2026-12-03), Phone apps on the Android emulator (2026-12-03, second run), Task 01 · Authentication (10), Task 02 · User (12), Task 03 · Catalog (10), Task 04 · Customers (15), Task 05 · Team (14) (+11 more)
 
 ### Community 126 - "00-INDEX.md"
-Cohesion: 0.18
-Nodes (11): Folders, Freshness, Hard rules, Pure Pool — project docs (start here), What to read for a given job, ADR-0001: The backend is read-only for the frontend team, ADR-0002: The root Postman collection is the integration contract, ADR-0003: Bearer-token auth, no credentialed requests (+3 more)
+Cohesion: 0.26
+Nodes (6): ADR-0001: The backend is read-only for the frontend team, ADR-0002: The root Postman collection is the integration contract, ADR-0003: Bearer-token auth, no credentialed requests, ADR-0004: Technician-app endpoints are not wired, ADR-0005: One delivery task per Postman folder, gated by browser tests and a report, Architecture decision records
 
 ### Community 127 - "Pure Pool Postman"
 Cohesion: 0.40
@@ -1168,20 +1193,24 @@ Cohesion: 0.05
 Nodes (33): dependencies, ScheduleBinding, _dateKey, hasVisits, nextMonth, onVisitTap, previousMonth, ScheduleController (+25 more)
 
 ### Community 130 - "pricesServicesApi.ts"
-Cohesion: 0.09
-Nodes (31): ChemicalFormValues, PlanFormValues, API_FIELD, CARD_STYLE, PreviewCard(), RANGE_FIELDS, RangeField, RangesTable() (+23 more)
+Cohesion: 0.10
+Nodes (28): API_FIELD, CARD_STYLE, PreviewCard(), RANGE_FIELDS, RangeField, RangesTable(), VALUE_COLOR, WaterRangesTab() (+20 more)
 
-### Community 131 - "Phase 01 — Authentication"
-Cohesion: 0.18
-Nodes (11): Browser test cases, Built 2026-11-30 (CA and TA, `tsc` and `expo lint` pass with 0 errors), CA — customer app (`purepool_main_app`), Depends on, Endpoint checklist, Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Notes / decisions, Phase 01 — Authentication (+3 more)
+### Community 131 - "pool_detail_controller.dart"
+Cohesion: 0.06
+Nodes (32): dependencies, PoolDetailBinding, address, currentHistoryValues, dimensions, equipment, EquipmentItem, historyDates (+24 more)
 
 ### Community 133 - "app-template/src/api/baseApi.ts"
-Cohesion: 0.11
-Nodes (31): authApi, ApiExtraOptions, baseApi, baseQueryWithAuth(), Query, rawBaseQuery, refreshTokens(), ENDPOINTS (+23 more)
+Cohesion: 0.12
+Nodes (24): ApiExtraOptions, baseApi, baseQueryWithAuth(), Query, rawBaseQuery, refreshTokens(), AccountSettings(), API_URL (+16 more)
+
+### Community 140 - "RenewalsClient.tsx"
+Cohesion: 0.10
+Nodes (26): ContractPage(), ContractPageProps, metadata, ContractsPage(), metadata, ContractsRenewalsPage(), metadata, ContractsClient() (+18 more)
 
 ### Community 141 - "1. Admin dashboard (`pure_pool_backoffice_admin_dashboard`)"
-Cohesion: 0.10
-Nodes (21): 1.1 Setup, 1.2 Brand color tokens (`@theme`, `index.css` L7–19), 1.3 shadcn semantic tokens (`:root` L111–168, mapped by `@theme inline` L69–108), 1.4 Typography, 1.5 Radius, 1.6 Shadows, custom utilities, global rules, 1.7 Dark mode, 1.8 Breakpoints (+13 more)
+Cohesion: 0.07
+Nodes (27): 1.1 Setup, 1.2 Brand color tokens (`@theme`, `index.css` L7–19), 1.3 shadcn semantic tokens (`:root` L111–168, mapped by `@theme inline` L69–108), 1.4 Typography, 1.5 Radius, 1.6 Shadows, custom utilities, global rules, 1.7 Dark mode, 1.8 Breakpoints (+19 more)
 
 ### Community 142 - "Glossary"
 Cohesion: 0.22
@@ -1197,35 +1226,43 @@ Nodes (15): react-dom@19.2.3, devDependencies, eslint@^9.39.5, eslint-config-exp
 
 ### Community 145 - "administration.type.ts"
 Cohesion: 0.05
-Nodes (49): ageColor(), AttentionList(), AttentionListProps, urgencyDot, StatCards(), StatCardsProps, TeamList(), TeamListProps (+41 more)
+Nodes (51): REVIEW_FIELD_OPTIONS, VISIT_TYPE_OPTIONS, PolicyCardProps, PolicyFieldConfig, ageColor(), AttentionList(), AttentionListProps, urgencyDot (+43 more)
+
+### Community 146 - "ServiceRequestClient.tsx"
+Cohesion: 0.12
+Nodes (25): metadata, ServiceRequestPage(), formatDate(), nameOf(), ServiceRequestCard(), ServiceRequestCardProps, FILTERS, matchesFilter() (+17 more)
 
 ### Community 147 - "pool_data_verification_controller.dart"
 Cohesion: 0.07
 Nodes (24): dependencies, PoolDataVerificationBinding, address, dimensions, onApprove, onClose, PoolDataVerificationController, poolType (+16 more)
 
 ### Community 149 - "history_details_screen.dart"
-Cohesion: 0.02
-Nodes (102): dependencies, HistoryDetailsBinding, afterImage, beforeImage, chemicals, date, HistoryDetailsController, observations (+94 more)
+Cohesion: 0.03
+Nodes (70): dependencies, HistoryDetailsBinding, afterImage, beforeImage, chemicals, date, HistoryDetailsController, observations (+62 more)
 
 ### Community 150 - "SpinLoader"
 Cohesion: 0.03
-Nodes (117): 3.1 Admin: `src/Components/ui/CustomUi/`, 3. Reusable component catalogue, AuditLogTab(), BusinessPoliciesTab(), CustomerContractsTab(), Props, CustomerMoneyTab(), MoneySubTab (+109 more)
+Nodes (134): 3.1 Admin: `src/Components/ui/CustomUi/`, AuditLogTab(), BusinessPoliciesTab(), CustomerContractsTab(), Props, CustomerMoneyTab(), MoneySubTab, Props (+126 more)
 
 ### Community 151 - "ref_react"
 Cohesion: 0.03
-Nodes (108): nextConfig, AllImages, metadata, onest, AboutDifferentSection, AboutStandardSection, AboutTeamSection, AboutUsPage() (+100 more)
+Nodes (100): RatingProps, AllImages, metadata, AboutDifferentSection, AboutStandardSection, AboutTeamSection, AboutUsPage(), metadata (+92 more)
 
-### Community 152 - "SignupDetailView.tsx"
-Cohesion: 0.21
-Nodes (10): AccountCard(), AccountCardProps, TurnDownFormValues, MissingBadge(), PoolDetailsCard(), PoolDetailsCardProps, sizeOf(), SignupDetailView() (+2 more)
+### Community 152 - "pure_pool_backoffice_website/src/lib/utils.ts"
+Cohesion: 0.10
+Nodes (18): AccordionProps, PageWraper(), PageWraperProps, ReuseSearchInput(), ReuseSearchInputProps, Tag(), TagProps, TagTheme (+10 more)
 
-### Community 153 - "Components/ui/field.tsx"
-Cohesion: 0.06
-Nodes (35): @radix-ui/react-slot@^1.2.4, DashboardLayout(), LiveEmergencyBanner(), nameOf(), NotificationBell(), RESOURCE_PATH, timeAgo(), Topbar() (+27 more)
+### Community 153 - "Components/ui/CustomUi/ReuseForm/Form.tsx"
+Cohesion: 0.05
+Nodes (55): FormValues, SetUpScheduleModal(), Badge(), badgeVariants, Checkbox(), FileUpload(), FileUploadProps, FileWithPreview (+47 more)
 
 ### Community 154 - "purepool_flutter/lib/config/imagesUrl.dart"
 Cohesion: 0.06
 Nodes (33): assistanceIcon, chat, checkIcon, circular, cleaningIcon, equipmentIcon, gallery, history (+25 more)
+
+### Community 155 - "service_request_form_screen.dart"
+Cohesion: 0.08
+Nodes (21): _DashedBorderPainter, dependencies, ServiceRequestBinding, ServiceRequestController, build, _buildDescriptionField, _buildPhotoThumbnails, _buildPoolDropdown (+13 more)
 
 ### Community 157 - "customers.controller.js"
 Cohesion: 0.10
@@ -1247,17 +1284,21 @@ Nodes (9): Flutter, AppDelegate, SceneDelegate, RunnerTests, AppDelegate, SceneD
 Cohesion: 0.20
 Nodes (3): apiCalls, errors, out
 
+### Community 163 - "purepool_technician_app/src/features/profile/screens/ProfileScreen.tsx"
+Cohesion: 0.12
+Nodes (18): LegalScaffold(), APP_VERSION, FAQS, languageLabel(), LANGUAGES, LEGAL_SECTIONS, IconSpec, MenuIcon() (+10 more)
+
 ### Community 164 - "requests.service.js"
 Cohesion: 0.05
-Nodes (48): assignRequest(), cancelMyRequest(), createRequest(), createRequestVisit(), dispatchIncident(), incidentDetails(), incidents(), incidentView() (+40 more)
+Nodes (48): leads(), assignRequest(), cancelMyRequest(), createRequest(), createRequestVisit(), incidentDetails(), incidents(), incidentView() (+40 more)
 
 ### Community 165 - "RxString"
 Cohesion: 0.03
-Nodes (60): dueDate, formatEuro, invoiceId, lineItems, onInit, onPayNow, totalAmount, balanceDue (+52 more)
+Nodes (70): dueDate, formatEuro, invoiceId, lineItems, onInit, onPayNow, totalAmount, balanceDue (+62 more)
 
 ### Community 166 - "Phase 07 — Sales"
-Cohesion: 0.20
-Nodes (10): Browser test cases, Built 2026-11-30 (CA and TA, `tsc` and `expo lint` pass with 0 errors), CA — customer app (`purepool_main_app`), Depends on, Endpoint checklist, Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Phase 07 — Sales, Screens and files (+2 more)
+Cohesion: 0.22
+Nodes (9): Browser test cases, CA — customer app (`purepool_main_app`), Depends on, Endpoint checklist, Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Phase 07 — Sales, Screens and files, TA — technician app (`purepool_technician_app`) (+1 more)
 
 ### Community 167 - "dashboard-removed-check.mjs"
 Cohesion: 0.50
@@ -1288,28 +1329,28 @@ Cohesion: 0.14
 Nodes (14): Admin dashboard (`pure_pool_backoffice_admin_dashboard/src`), Browser test cases, Contract facts (from the collection + `backend_purepool/docs/API_IMPLEMENTATION_GUIDE.md`), Device test cases, Environment (both apps; `.env` is git-ignored in both repos), Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Not here, Notes / decisions (+6 more)
 
 ### Community 175 - "DocumentsClient.tsx"
-Cohesion: 0.09
-Nodes (33): DocumentsPage(), metadata, DocumentCard(), DocumentCardProps, KIND_LABEL, DocumentPreviewModal(), DocumentPreviewModalProps, KIND_LABEL (+25 more)
+Cohesion: 0.10
+Nodes (30): DocumentsPage(), metadata, EquipmentManualsWarrantiesPage(), metadata, DocumentCard(), DocumentCardProps, KIND_LABEL, DocumentPreviewModal() (+22 more)
 
 ### Community 176 - "LeadDetailModal.tsx"
 Cohesion: 0.02
-Nodes (120): LEAD_STATUS_LABELS, LEAD_STATUSES, LeadDetailModal(), Props, Row(), EditStaffModalProps, NotificationPayload, OfficeAlertPayload (+112 more)
+Nodes (131): NoteFormValues, noteSchema, Props, LEAD_STATUS_LABELS, LEAD_STATUSES, LeadDetailModal(), Props, Row() (+123 more)
 
 ### Community 177 - "Product requirements summary"
 Cohesion: 0.18
 Nodes (11): 1. Problem and goal, 2. The apps and who uses them, 3.1 Back Office dashboard (`API_IMPLEMENTATION_GUIDE.md` lines 9–37; `SYSTEM_OVERVIEW_BN.md` §6.3), 3.2 Customer website and customer app (`API_IMPLEMENTATION_GUIDE.md` lines 39–59; `SYSTEM_OVERVIEW_BN.md` §6.1), 3.3 Technician app (`purepool_technician_app/`, integration planned since 2026-11-30, ADR-0007), 3. Features per app, 4. Business policies, 5. Automation (+3 more)
 
-### Community 178 - "postman-missing.js"
-Cohesion: 0.33
-Nodes (5): flat(), have, inventory(), missing, postman
+### Community 178 - "support.service.js"
+Cohesion: 0.15
+Nodes (18): emitTo(), aiReply(), canAccess(), conversationMessages(), conversations(), createConversation(), emitConversationUpdated(), handoff() (+10 more)
 
-### Community 179 - "purepool_main_app/src/components/ui/QueryState.tsx"
-Cohesion: 0.07
-Nodes (26): QueryStateProps, ADR-0007, SpinLoader(), SpinLoaderProps, FileListScaffold(), Props, LegalScaffold(), CONTACT (+18 more)
+### Community 179 - "HistoryDetailsScreen.tsx"
+Cohesion: 0.06
+Nodes (39): Locale, activeContract(), ChemistryReading, ReadingStatus, Card(), fmt(), Gap(), HistoryDetailsScreen() (+31 more)
 
-### Community 180 - "LegalPage"
-Cohesion: 0.27
-Nodes (4): About(), PrivacyPolicy(), Terms(), LegalPage()
+### Community 180 - "app-template/src/api/authApi.ts"
+Cohesion: 0.14
+Nodes (16): authApi, ENDPOINTS, GUEST_EMPTY, notificationApi, pagesApi, parseSession(), parseTokens(), ApiResponse (+8 more)
 
 ### Community 181 - "VALIDATION_AND_GAPS.md"
 Cohesion: 0.20
@@ -1324,16 +1365,16 @@ Cohesion: 0.07
 Nodes (27): ChatMessage, Conversation, conversationId, ConversationUser, fromJson, id, isMe, isOnline (+19 more)
 
 ### Community 185 - "AddEquipmentSheet.tsx"
-Cohesion: 0.13
-Nodes (27): useFieldCatalog(), FlutterIconProps, FLUTTER_ICON_CODEPOINTS, FLUTTER_ICON_RTL, GradientButton(), GradientButtonProps, renderIcon(), Anchor (+19 more)
+Cohesion: 0.11
+Nodes (30): Built 2026-11-30, useFieldCatalog(), AddChemicalSheet(), Anchor, Body(), UNIT_KEYS, UnitDropdown(), UNITS (+22 more)
 
 ### Community 186 - "FormTextInput.tsx"
 Cohesion: 0.19
-Nodes (12): TabsLayout(), BottomTabBarProps, CustomTabBar(), FormImagePickerProps, FormSelectProps, SelectOption, FormTextInputProps, TAB_ITEMS (+4 more)
+Nodes (11): TabsLayout(), BottomTabBarProps, CustomTabBar(), FormImagePickerProps, FormSelectProps, SelectOption, FormTextInputProps, TAB_ITEMS (+3 more)
 
 ### Community 187 - "Deploy guide (client test environment)"
-Cohesion: 0.29
-Nodes (6): Backend: live since 2026-12-10, Check before handing over, Deploy guide (client test environment), Env to change for production (names only), Live links (2026-12-10), What runs where (planned)
+Cohesion: 0.25
+Nodes (7): Backend: live since 2026-12-10, Check before handing over, Deploy guide (client test environment), Env to change for production (names only), Live links (2026-12-10), Mobile apps: local release APKs (2026-12-10), What runs where (planned)
 
 ### Community 188 - "otp-timer-check.mjs"
 Cohesion: 0.29
@@ -1361,7 +1402,7 @@ Nodes (7): Change log — 18 November 2026 (design alignment), Change log — 19
 
 ### Community 195 - "pure_pool_backoffice_admin_dashboard/package.json"
 Cohesion: 0.10
-Nodes (20): class-variance-authority@^0.7.1, jwt-decode@^4.0.0, @radix-ui/react-avatar@^1.1.11, @radix-ui/react-checkbox@^1.3.3, react@^19.0.0, react-photo-view@^1.2.7, socket.io-client@^4.8.1, tailwindcss@^4.1.18 (+12 more)
+Nodes (20): file-saver@^2.0.5, @radix-ui/react-checkbox@^1.3.3, @radix-ui/react-separator@^1.1.8, react-icons@^5.5.0, react-spinners@^0.15.0, react-top-loading-bar@^3.0.2, recharts@^2.15.2, swiper@^11.2.6 (+12 more)
 
 ### Community 196 - "expo"
 Cohesion: 0.07
@@ -1372,12 +1413,16 @@ Cohesion: 0.22
 Nodes (8): 1. Summary, 2. Done, 3. Remaining, 4. Problems found and how they were handled, 5. Test results (browser), 6. Contract deviations, 7. Notes for the next phase, Phase NN — <Postman folder> · Report
 
 ### Community 198 - "Data model"
-Cohesion: 0.25
-Nodes (8): 10. Admin — `admin.model.js`, 7. Sales — `sales.model.js`, AuditLog (`AuditLog`), Contract (`Contract`), Counter (`Counter`), Data model, Quote (`Quote`), Setting (`Setting`)
+Cohesion: 0.29
+Nodes (7): 1. Overview, 7. Sales — `sales.model.js`, Contract (`Contract`), Data model, Main relationships, Model groups (29 models), Quote (`Quote`)
 
-### Community 199 - "my_works_controller.dart"
-Cohesion: 0.09
-Nodes (21): address, customerName, date, isLoading, loadWorks, MyWorksController, onInit, openWork (+13 more)
+### Community 199 - "components/ui/select.tsx"
+Cohesion: 0.23
+Nodes (15): FormSelect(), FilterOption, ReuseFilterSelect(), ReuseFilterSelectProps, YearOption, YearOptionProps, SelectContent(), SelectGroup() (+7 more)
+
+### Community 200 - "billing.controller.js"
+Cohesion: 0.11
+Nodes (17): checkout, complimentaryVisitStatus, createInvoice, invoiceDetails, invoicePdf, invoicePendingCharge, invoices, invoiceSummary (+9 more)
 
 ### Community 201 - "Phase 03 — Catalog"
 Cohesion: 0.18
@@ -1392,8 +1437,8 @@ Cohesion: 0.50
 Nodes (4): 1. Active blockers, 2. Backend issue log (for the backend team), 3. Known backend limitations (from the backend's own docs, 2026-11-23), Blockers and backend issues
 
 ### Community 206 - "6. Role × capability matrix"
-Cohesion: 0.14
-Nodes (14): 1. Roles, 2. Permission groups, 4. Pending-customer restriction, 5. ADMIN-only and restricted actions, 6. Role × capability matrix, Administration, Auth, profile, team, Billing (+6 more)
+Cohesion: 0.13
+Nodes (16): authorize(), 1. Roles, 2. Permission groups, 3. Account statuses, 4. Pending-customer restriction, 5. ADMIN-only and restricted actions, 6. Role × capability matrix, Administration (+8 more)
 
 ### Community 208 - "dependencies"
 Cohesion: 0.08
@@ -1419,9 +1464,17 @@ Nodes (8): Approach, Data safety (read before every test session), Local test en
 Cohesion: 0.08
 Nodes (24): dependencies, cupertino_icons, dio, flutter, flutter_svg, get, get_storage, google_fonts (+16 more)
 
-### Community 220 - "sheet_shell.dart"
-Cohesion: 0.04
-Nodes (45): build, controller, hint, icon, iconColor, keyboardType, label, LabeledField (+37 more)
+### Community 217 - "components/ui/CustomUi/ReuseImagePreview.tsx"
+Cohesion: 0.25
+Nodes (13): ReusableTooltip(), ReusableTooltipProps, FileUpload(), FileUploadProps, FileWithPreview, FormUpload(), ImagePreview(), SidebarMenuButton() (+5 more)
+
+### Community 219 - "my-pool/page.tsx"
+Cohesion: 0.16
+Nodes (7): metadata, onest, metadata, MyPoolPage(), MyPoolPageProps, structuredData, siteConfig
+
+### Community 220 - "StatelessWidget"
+Cohesion: 0.02
+Nodes (89): MyApp, build, controller, hint, icon, iconColor, keyboardType, label (+81 more)
 
 ### Community 222 - "purepool_flutter â†’ purepool_main_app (React Native) conversion guide"
 Cohesion: 0.14
@@ -1431,6 +1484,14 @@ Nodes (11): Conventions (read before adding code), Expo SDK 57, API integration 
 Cohesion: 0.14
 Nodes (13): aiReply, conversationMessages, conversations, createConversation, handoff, markConversationRead, notifications, readAllNotifications (+5 more)
 
+### Community 225 - "components/ui/dropdown-menu.tsx"
+Cohesion: 0.13
+Nodes (9): DropdownMenuCheckboxItem(), DropdownMenuContent(), DropdownMenuItem(), DropdownMenuLabel(), DropdownMenuRadioItem(), DropdownMenuSeparator(), DropdownMenuShortcut(), DropdownMenuSubContent() (+1 more)
+
+### Community 226 - "components/ui/sheet.tsx"
+Cohesion: 0.32
+Nodes (12): ReusableSheet(), ReusableSheetProps, Sheet(), SheetContent(), SheetDescription(), SheetFooter(), SheetHeader(), SheetOverlay() (+4 more)
+
 ### Community 228 - "purepool_technician_app/tsconfig.json"
 Cohesion: 0.25
 Nodes (7): compilerOptions, paths, strict, extends, include, expo/tsconfig.base, @/assets/*
@@ -1438,6 +1499,10 @@ Nodes (7): compilerOptions, paths, strict, extends, include, expo/tsconfig.base,
 ### Community 232 - "dependencies"
 Cohesion: 0.12
 Nodes (17): dependencies, expo@~57.0.24, expo-secure-store@~57.0.4, expo-status-bar@~57.0.1, react-native-gesture-handler@~2.32.0, react-native-toast-message@^2.5.2, react-native-web@~0.21.0, react-redux@^9.3.0 (+9 more)
+
+### Community 235 - "purepool_flutter/test/widget_test.dart"
+Cohesion: 0.15
+Nodes (4): main, main, main, main
 
 ### Community 236 - "scripts"
 Cohesion: 0.29
@@ -1455,21 +1520,41 @@ Nodes (15): avatarUrl, ChatMessage, dateLabel, id, imageUrl, isBusy, isMe, isOnl
 Cohesion: 0.13
 Nodes (15): dependencies, expo@~57.0.24, expo-image-picker@~57.0.19, expo-linking@~57.0.10, expo-secure-store@~57.0.4, @react-native-async-storage/async-storage@2.2.0, react-redux@^9.3.0, @reduxjs/toolkit@^2.12.0 (+7 more)
 
-### Community 242 - "package:flutter/material.dart"
-Cohesion: 0.02
-Nodes (97): MyApp, build, _buttonGap, _buttonSize, ScreenHeader, title, build, currentStep (+89 more)
+### Community 242 - "invoice_details_screen.dart"
+Cohesion: 0.03
+Nodes (41): dependencies, InvoiceDetailsBinding, InvoiceDetailsController, PaymentsController, build, _buildHeader, _buildLineItems, _buildLineRow (+33 more)
 
 ### Community 244 - "Phase 06 — Pools"
 Cohesion: 0.18
 Nodes (11): Browser test cases, Built 2026-11-30 (CA and TA, `tsc` and `expo lint` pass with 0 errors), CA — customer app (`purepool_main_app`), Depends on, Endpoint checklist, Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Notes / decisions, Phase 06 — Pools (+3 more)
 
 ### Community 245 - "messagesApi.ts"
-Cohesion: 0.13
-Nodes (21): messagesApi, IConversationLastMessage, IConversationParticipant, ICreateConversationBody, ICreateConversationResponse, IGetConversationsParams, IGetConversationsResponse, IGetMessagesParams (+13 more)
+Cohesion: 0.05
+Nodes (42): App(), Main(), SocketContext, useSocket(), NotificationPayload, OfficeAlertPayload, SocketProvider(), getSocketUrl() (+34 more)
+
+### Community 246 - "InvoiceDetailView.tsx"
+Cohesion: 0.20
+Nodes (5): EVENT_LABEL, InvoiceDetailView(), money(), nameOf(), STATUS_STYLE
+
+### Community 247 - "components/ui/pagination.tsx"
+Cohesion: 0.41
+Nodes (10): ReusablePagination(), ReusablePaginationProps, Pagination(), PaginationContent(), PaginationEllipsis(), PaginationItem(), PaginationLink(), PaginationLinkProps (+2 more)
+
+### Community 249 - "App Template (Expo SDK 57 · Expo Router · RTK Query · twrnc)"
+Cohesion: 0.20
+Nodes (9): App Template (Expo SDK 57 · Expo Router · RTK Query · twrnc), Backend contract (Node.js) - defaults you can change in minutes, Common tasks, Conventions (the "rules" that keep it consistent), Make it *your* app (checklist), Notes / known limits, Optional modules (deliberately NOT included - add only when needed), Quick start (+1 more)
 
 ### Community 253 - "billing.controller.js"
-Cohesion: 0.07
-Nodes (29): auditLogs, dashboard, getPolicies, getSettings, health(), navigationCounts, setSetting, checkout (+21 more)
+Cohesion: 0.09
+Nodes (22): auditLogs, dashboard, getPolicies, getSettings, health(), navigationCounts, setSetting, catalog() (+14 more)
+
+### Community 258 - "pure_pool_backoffice_website/src/hooks/use-mobile.ts"
+Cohesion: 0.53
+Nodes (5): SidebarProvider(), getServerSnapshot(), getSnapshot(), subscribe(), useIsMobile()
+
+### Community 259 - "Pure Pool — project docs (start here)"
+Cohesion: 0.40
+Nodes (5): Folders, Freshness, Hard rules, Pure Pool — project docs (start here), What to read for a given job
 
 ### Community 260 - "Phase 08 — Billing"
 Cohesion: 0.20
@@ -1483,17 +1568,21 @@ Nodes (5): Decisions, Problems found in the originals (fixed in the template), V
 Cohesion: 0.16
 Nodes (13): react-native-reanimated@4.5.1, react-native-web@~0.21.0, devDependencies, @types/react@~19.2.2, typescript@~6.0.3, react-native-reanimated, react-native-web, @types/react (+5 more)
 
+### Community 265 - "10. Admin — `admin.model.js`"
+Cohesion: 0.50
+Nodes (4): 10. Admin — `admin.model.js`, AuditLog (`AuditLog`), Counter (`Counter`), Setting (`Setting`)
+
 ### Community 267 - "Phase 11 — Support & AI"
-Cohesion: 0.29
-Nodes (7): Browser test cases, Depends on, Endpoint checklist, Notes / decisions, Phase 11 — Support & AI, Screens and files, Tasks
+Cohesion: 0.18
+Nodes (11): Browser test cases, Built 2026-11-30 (`tsc` and `expo lint` pass with 0 errors; no socket.io, Q-40 not approved), CA — customer app, Depends on, Endpoint checklist, Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Notes / decisions, Phase 11 — Support & AI (+3 more)
 
 ### Community 269 - "requests.controller.js"
 Cohesion: 0.15
 Nodes (12): assignRequest, cancelMyRequest, createRequest, dispatchIncident, incidentDetails, incidents, reportIncident, requestDetails (+4 more)
 
 ### Community 270 - "2. Accounts — `accounts.model.js`"
-Cohesion: 0.20
-Nodes (11): 11. Gotchas for frontend types, 1. Overview, 2. Accounts — `accounts.model.js`, CustomerNote (`CustomerNote`), Lead (`Lead`), Main relationships, Model groups (29 models), Signup (`Signup`) (+3 more)
+Cohesion: 0.29
+Nodes (8): 11. Gotchas for frontend types, 2. Accounts — `accounts.model.js`, CustomerNote (`CustomerNote`), Lead (`Lead`), Signup (`Signup`), TechnicianProfile (`TechnicianProfile`), User (`User`), User
 
 ### Community 271 - "purepool_flutter/lib/config/app_colors.dart"
 Cohesion: 0.15
@@ -1503,13 +1592,17 @@ Nodes (10): AppColors, bgColor, navColor, navText, primaryColor, AppColors, bgCo
 Cohesion: 0.50
 Nodes (4): reactNativeDirectoryCheck, expo, doctor, exclude
 
+### Community 275 - "@base-ui/react"
+Cohesion: 0.20
+Nodes (5): Badge(), badgeVariants, ScrollArea(), ScrollBar(), @base-ui/react
+
 ### Community 276 - "Open question ar discussion: answer sheet"
 Cohesion: 0.17
 Nodes (12): A. Apnar decision, App er behaviour, B. Client er kach theke, C. Design (designer na thakle apni), D. Backend developer ke jiggesh korte hobe, Jegulo kaj atkacche, Onno kono kotha, Open question ar discussion: answer sheet (+4 more)
 
 ### Community 282 - "components/ui/CustomUi/ReuseableTable.tsx"
-Cohesion: 0.15
-Nodes (26): poolName(), QuotesTable(), QuotesTableProps, STATUS_LABEL, ReusablePagination(), ReusablePaginationProps, Column, FooterCell (+18 more)
+Cohesion: 0.36
+Nodes (11): FooterCell, ReusableTable(), ReusableTableProps, Table(), TableBody(), TableCaption(), TableCell(), TableFooter() (+3 more)
 
 ### Community 284 - "app-template/tsconfig.json"
 Cohesion: 0.25
@@ -1555,17 +1648,13 @@ Nodes (5): analyzer, exclude, include, linter, rules
 Cohesion: 0.33
 Nodes (5): address, customerName, time, type, VisitItem
 
-### Community 303 - "pure_pool_backoffice_admin_dashboard/src/types/index.ts"
-Cohesion: 0.06
-Nodes (44): EditTechnicianModalProps, KIND_MAP, MarkNotAvailableFormValues, MarkNotAvailableModalProps, RemoveTechnicianModal(), RemoveTechnicianModalProps, TechnicianDetailsTab(), TechnicianDetailsTabProps (+36 more)
-
 ### Community 305 - "reactNativeDirectoryCheck"
 Cohesion: 0.50
 Nodes (4): reactNativeDirectoryCheck, expo, doctor, exclude
 
 ### Community 306 - "3. Pools — `pools.model.js`"
-Cohesion: 0.40
-Nodes (5): 3. Pools — `pools.model.js`, Document (`Document`), Equipment (`Equipment`), PoolCorrection (`PoolCorrection`), Property (`Property`)
+Cohesion: 0.25
+Nodes (8): 3. Pools — `pools.model.js`, Document (`Document`), Equipment (`Equipment`), Pool (`Pool`), PoolCorrection (`PoolCorrection`), Property (`Property`), Live updates with Socket.IO (added 2026-11-30, owner approved `socket.io-client`, Q-40), Pool
 
 ### Community 307 - "purepool_flutter/lib/feature/profile/model/legal_section.dart"
 Cohesion: 0.50
@@ -1587,41 +1676,37 @@ Nodes (3): body, LegalSection, title
 Cohesion: 0.13
 Nodes (12): Conventions (read before adding code), Expo SDK 57, API integration (planned 2026-11-30), Flutter → RN mapping rules, Integration status (CA, 2026-11-30), purepool_flutter → purepool_main_app (React Native) conversion guide, Route table (Flutter AppRoutes → Expo Router path), Stack (+4 more)
 
-### Community 346 - "catalog.controller.js"
-Cohesion: 0.18
-Nodes (10): catalog(), createCatalog, createPlan, deleteCatalog, fieldCatalog, listPlans, listWaterRanges, reorderCatalog (+2 more)
-
 ### Community 349 - "Phase 12 — Administration"
-Cohesion: 0.29
-Nodes (7): Browser test cases, Depends on, Endpoint checklist, Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Notes / decisions, Phase 12 — Administration, Screens and files
+Cohesion: 0.25
+Nodes (8): Browser test cases, Depends on, Endpoint checklist, Mobile apps (added 2026-11-30, [ADR-0007](../../04-architecture/adr/0007-mobile-apps-join-the-integration.md)), Notes / decisions, Phase 12 — Administration, Screens and files, Tasks
 
 ### Community 350 - "purepool_main_app/src/lib/validation.ts"
 Cohesion: 0.40
 Nodes (4): appConfig, FieldRules, Rule, rules
 
 ### Community 352 - "errorMsg"
-Cohesion: 0.07
-Nodes (75): parseSession(), AuthBackButton(), AuthButton(), AuthCheckbox(), AuthLabel(), AuthScaffold(), AuthTextField(), ButtonProps (+67 more)
+Cohesion: 0.05
+Nodes (91): authApi, parseSession(), SplashScreen(), APP_ROLE, isAllowedRole(), AuthBackButton(), AuthButton(), AuthCheckbox() (+83 more)
 
 ### Community 354 - "Phase 09 — Field Operations"
-Cohesion: 0.33
-Nodes (6): Browser test cases, Depends on, Endpoint checklist, Notes / decisions, Phase 09 — Field Operations, Tasks
+Cohesion: 0.40
+Nodes (5): Browser test cases, Depends on, Endpoint checklist, Phase 09 — Field Operations, Tasks
 
 ### Community 355 - "9. Support — `support.model.js`"
 Cohesion: 0.50
 Nodes (4): 9. Support — `support.model.js`, Conversation (`Conversation`), Message (`Message`), Notification (`Notification`)
 
-### Community 358 - "ref_react"
-Cohesion: 0.05
-Nodes (36): 3.2 Website: `src/components/ui/CustomUi/`, RatingProps, PaginatedResult, UseInfiniteScrollProps, metadata, ContactPage(), metadata, HelpCenterPage() (+28 more)
+### Community 358 - "HelpCenterClient.tsx"
+Cohesion: 0.15
+Nodes (22): ContactPage(), metadata, HelpCenterPage(), metadata, ContactMethodsGrid(), EmergencyHotlineBanner(), HelpCenterClient(), HelpCenterClientProps (+14 more)
 
 ### Community 372 - "Frontend Q&A: উত্তর ও সিদ্ধান্ত"
 Cohesion: 0.33
 Nodes (5): A. Owner, B. App / UI, D. Discussion, Frontend Q&A: উত্তর ও সিদ্ধান্ত, যা এখনও আমার সিদ্ধান্ত বা তথ্য ছাড়া আটকে আছে
 
 ### Community 414 - "Components/ui/button.tsx"
-Cohesion: 0.03
-Nodes (83): 7. Notes for the next phase, App(), AllImages, Main(), PasswordFormValues, passwordSchema, ProfilePasswordTab(), AuthLayout() (+75 more)
+Cohesion: 0.04
+Nodes (76): IMAGE_TYPES, initialsOf(), ProfileDetailsTab(), ProfileFormValues, profileSchema, valuesOf(), PasswordFormValues, passwordSchema (+68 more)
 
 ### Community 446 - "Owner flow tests (business order)"
 Cohesion: 0.13
@@ -1631,37 +1716,21 @@ Nodes (14): Flow 0 · Setup (before you start), Flow 10 · Contract renewal (Jou
 Cohesion: 0.40
 Nodes (5): 4. Catalog — `catalog.model.js`, CatalogItem (`CatalogItem`), Plan (`Plan`), Plan, CatalogItem
 
-### Community 456 - "account-settings.tsx"
-Cohesion: 0.27
-Nodes (5): toastConfig, useAppSelector, AppDispatch, RootState, store
-
 ### Community 459 - "scripts"
 Cohesion: 0.12
 Nodes (16): scripts, check, dev, doctor, doctor:providers, format, format:check, postman:examples (+8 more)
-
-### Community 460 - "PendingChargesPage.tsx"
-Cohesion: 0.17
-Nodes (9): customerName(), FormValues, poolName(), Props, ReviewPendingChargeModal(), money(), PendingChargesPage(), STATUS_STYLE (+1 more)
 
 ### Community 461 - "8. Billing — `billing.model.js`"
 Cohesion: 0.50
 Nodes (4): 8. Billing — `billing.model.js`, ExtraVisitEntitlement (`ExtraVisitEntitlement`), Invoice (`Invoice`), Payment (`Payment`)
 
-### Community 468 - "invoice_details_screen.dart"
-Cohesion: 0.18
-Nodes (9): dependencies, InvoiceDetailsBinding, InvoiceDetailsController, build, _buildHeader, _buildLineItems, _buildLineRow, _buildTotalCard (+1 more)
-
-### Community 469 - "Phase 02 — User"
-Cohesion: 0.10
-Nodes (19): 1. Summary, 2. Done, 3. Remaining, 4. Problems found and how they were handled, 5. Test results (browser), 6. Contract deviations, 7. Notes for the next phase, Phase 02 — User · Report (+11 more)
-
-### Community 471 - "contact_us_controller.dart"
-Cohesion: 0.18
-Nodes (10): email, hotlineText, hours, officeAddress, officeName, onCall, onChat, onEmail (+2 more)
+### Community 469 - "Phase 02 — User · Report"
+Cohesion: 0.25
+Nodes (8): 1. Summary, 2. Done, 3. Remaining, 4. Problems found and how they were handled, 5. Test results (browser), 6. Contract deviations, 7. Notes for the next phase, Phase 02 — User · Report
 
 ### Community 472 - "otp-verify.tsx"
-Cohesion: 0.27
-Nodes (4): OtpVerify(), OtpInput(), OtpInputProps, setResetToken()
+Cohesion: 0.25
+Nodes (3): OtpInput(), OtpInputProps, setResetToken()
 
 ## Ambiguous Edges - Review These
 - `pure_pool_backoffice_website (Next.js customer portal)` → `next/font with Geist`  [AMBIGUOUS]
@@ -1669,24 +1738,24 @@ Nodes (4): OtpVerify(), OtpInput(), OtpInputProps, setResetToken()
 
 ## Knowledge Gaps
 - **1546 isolated node(s):** `ABOUT_APP`, `ACCOUNT_INFORMATION`, `ACCOUNT_SETTING`, `ADD_LOCATION`, `ALL_SET` (+1541 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 4119 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **200 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 4120 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **203 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `AppError` connect `sales.service.js` to `ref_zod`, `requests.service.js`, `auth.service.js`, `pools.service.js`, `backend_purepool/package.json`, `scheduling.service.js`, `fetchWithAuth`, `models/index.js`?**
-  _High betweenness centrality (0.021) - this node is a cross-community bridge._
+- **Why does `AppError` connect `sales.service.js` to `postman-examples.js`, `requests.service.js`, `auth.service.js`, `6. Role × capability matrix`, `pools.service.js`, `upload.js`, `support.service.js`, `backend_purepool/package.json`, `scheduling.service.js`, `fetchWithAuth`, `models/index.js`?**
+  _High betweenness centrality (0.017) - this node is a cross-community bridge._
 - **What connects `ABOUT_APP`, `ACCOUNT_INFORMATION`, `ACCOUNT_SETTING` to the rest of the system?**
   _1546 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `purepool_main_app/src/features/home/HomeScreen.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.0560875512995896 - nodes in this community are weakly interconnected._
-- **Why does `2026-12-05` connect `sales.service.js` to `apiRequest.ts`, `QuotePricingView.tsx`, `InvoicesClient.tsx`, `auth.service.js`, `Components/ui/CustomUi/ReuseForm/Form.tsx`, `AppText`, `ChatBotWindow.tsx`, `Components/ui/button.tsx`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+  _Cohesion score 0.03227232537577365 - nodes in this community are weakly interconnected._
+- **Why does `2026-12-05` connect `sales.service.js` to `QuotePricingView.tsx`, `InvoicesClient.tsx`, `apiRequest.ts`, `auth.service.js`, `AppText`, `ServiceRequestClient.tsx`?**
+  _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **Should `purepool_flutter/lib/routes/routes.dart` be split into smaller, more focused modules?**
   _Cohesion score 0.018867924528301886 - nodes in this community are weakly interconnected._
-- **Why does `@stripe/stripe-react-native` connect `dependencies` to `QuoteDetailsScreen.tsx`, `purepool_main_app/package.json`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Why does `@stripe/stripe-react-native` connect `dependencies` to `errorMsg`, `purepool_main_app/package.json`?**
+  _High betweenness centrality (0.015) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._

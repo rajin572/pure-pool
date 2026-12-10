@@ -1,12 +1,13 @@
 Updating code graph in . (no LLM needed)...
-[graphify watch] 113 file(s) not classified (no supported extension or shebang), skipped: .env.example, .fvmrc, .gitignore, .metadata, .prettierignore, AndroidManifest.xml (+107 more)
-[graphify watch] Incremental: re-extracting 1 of 1669 scanned files that changed since the last build.
-  AST cache: 0/1 files served from cache (0%); 1 to extract
+[graphify watch] 115 file(s) not classified (no supported extension or shebang), skipped: .easignore, .env.example, .fvmrc, .gitignore, .metadata, .prettierignore (+109 more)
+[graphify watch] Incremental: re-extracting 3 of 1669 scanned files that changed since the last build.
+  AST cache: 0/3 files served from cache (0%); 3 to extract
+[graphify watch] community set changed since labeling (4 saved labels, 459 communities now; renamed 55 community(ies) by their hub). Run `graphify label` to refresh names with the LLM.
 [graphify] backed up curated graph (5 files) -> 2026-12-10/
-Graph has 9478 nodes (above 5000 limit). Building aggregated community view...
-graph.html written (aggregated: 443 community nodes, 1080 cross-community edges)
+Graph has 9479 nodes (above 5000 limit). Building aggregated community view...
+graph.html written (aggregated: 459 community nodes, 1188 cross-community edges)
 Tip: run with --obsidian for full node-level detail.
-[graphify watch] Rebuilt: 9478 nodes, 24352 edges, 443 communities
+[graphify watch] Rebuilt: 9479 nodes, 24353 edges, 459 communities
 [graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in graphify-out
 Code graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.
 Tip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.

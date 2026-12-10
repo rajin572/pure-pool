@@ -1,7 +1,7 @@
 # Graph Report - Pure Pool Backoffice(purepool)  (2026-12-10)
 
 ## Corpus Check
-- 1402 files · ~773,789 words
+- 1402 files · ~773,820 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 113 file(s) not represented in the graph (top: .ttf 31, .xml 20, (none) 18)
 
@@ -1675,18 +1675,18 @@ Nodes (4): OtpVerify(), OtpInput(), OtpInputProps, setResetToken()
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `2026-12-05` connect `sales.service.js` to `apiRequest.ts`, `QuotePricingView.tsx`, `InvoicesClient.tsx`, `auth.service.js`, `Components/ui/CustomUi/ReuseForm/Form.tsx`, `AppText`, `ChatBotWindow.tsx`, `Components/ui/button.tsx`?**
-  _High betweenness centrality (0.025) - this node is a cross-community bridge._
+- **Why does `AppError` connect `sales.service.js` to `ref_zod`, `requests.service.js`, `auth.service.js`, `pools.service.js`, `backend_purepool/package.json`, `scheduling.service.js`, `fetchWithAuth`, `models/index.js`?**
+  _High betweenness centrality (0.021) - this node is a cross-community bridge._
 - **What connects `ABOUT_APP`, `ACCOUNT_INFORMATION`, `ACCOUNT_SETTING` to the rest of the system?**
   _1546 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `purepool_main_app/src/features/home/HomeScreen.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.0560875512995896 - nodes in this community are weakly interconnected._
-- **Why does `next` connect `ref_react` to `pure_pool_backoffice_website/package.json`, `apiRequest.ts`, `cn`, `ref_react`, `AnimatedMarque.tsx`, `clientFetch.ts`, `InvoicesClient.tsx`, `DocumentsClient.tsx`, `AuthServiceApi.ts`, `ref_react`, `ChatBotWindow.tsx`, `SpinLoader`?**
-  _High betweenness centrality (0.018) - this node is a cross-community bridge._
+- **Why does `2026-12-05` connect `sales.service.js` to `apiRequest.ts`, `QuotePricingView.tsx`, `InvoicesClient.tsx`, `auth.service.js`, `Components/ui/CustomUi/ReuseForm/Form.tsx`, `AppText`, `ChatBotWindow.tsx`, `Components/ui/button.tsx`?**
+  _High betweenness centrality (0.017) - this node is a cross-community bridge._
 - **Should `purepool_flutter/lib/routes/routes.dart` be split into smaller, more focused modules?**
   _Cohesion score 0.018867924528301886 - nodes in this community are weakly interconnected._
-- **Why does `puppeteer-core` connect `puppeteer-core` to `onboarding-blank-check.mjs`, `auth-fields-check.mjs`, `web-proxy-f00.mjs`, `dashboard-removed-check.mjs`, `web-client-f00.mjs`, `admin-f01.mjs`, `web-f01.mjs`, `web-logout-ui-check.mjs`, `admin-f00.mjs`, `otp-timer-check.mjs`?**
-  _High betweenness centrality (0.017) - this node is a cross-community bridge._
+- **Why does `@stripe/stripe-react-native` connect `dependencies` to `QuoteDetailsScreen.tsx`, `purepool_main_app/package.json`?**
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._
