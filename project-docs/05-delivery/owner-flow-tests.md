@@ -329,6 +329,21 @@ Tracker rows: Task 02 #8; Task 03 #1–#6, #8–#10; Task 04 #1, #2, #7, #8, #9,
 
 ---
 
+## Release test · 21 December 2026 (live: letterhead PDFs, quote terms, off-shift emergencies)
+
+**Result: pass.** The owner reported "sob test ok" on 2026-12-21 for the list below, on the live server.
+
+1. Letterhead PDFs from the admin: contract, paid invoice, visit report.
+2. Company details: save, and the change shows on the next PDF.
+3. Two test quotes: technician request, price, send.
+4. Website: terms tick box, terms window, PDF with the terms page, accept.
+5. A quote sent before the change has no tick box.
+6. Emergency > Send technician at 23:00: "Off shift" badge and warning, dispatch works.
+7. Requests > Assign at 23:00: allowed for an emergency, "Not available" for an ordinary request.
+8. Customer app from the new release APK: tick box, terms window, PDF, accept.
+
+---
+
 ## Not in any flow (by decision)
 
 `POST /properties`, `GET /properties`, `POST /pools`, `POST /quotes/:id/send` have no screen (Postman only). The owner column for these is ticked only if the owner runs them in Postman.

@@ -33,6 +33,8 @@ The earlier plan (Render free + Brevo + UptimeRobot) is dropped:
 - **Build only from the short copies** `D:\ppb\ca` and `D:\ppb\ta`. In the real project folder the C++ (CMake/ninja) paths reach 270 characters, Windows long paths are off, and the build fails with "ninja: manifest 'build.ninja' still dirty after 100 tries". A `subst` drive letter also fails, because codegen mixes the two roots.
 - **Refresh a copy:** `robocopy "<project>\purepool_main_app" D:\ppb\ca /MIR /XD .git android .cxx`. Then build with `cd D:\ppb\ca\android && .\gradlew.bat assembleRelease`. The output is `android\app\build\outputs\apk\release\app-release.apk`.
 - **After an icon or `app.json` change:** run `npx expo prebuild -p android --no-install` inside the copy (`D:\ppb\ca` or `D:\ppb\ta`) before Gradle, so the new icons reach `android/`.
+- **If a copy is missing, do not use the refresh command to create it:** `/XD android` also skips the native code of every library in `node_modules`. Create it with `robocopy <src> D:\ppb\ca /E /XD "<src>\.git" "<src>\android" "<src>\.expo" .cxx`, delete `node_modules\*\android\build` in the copy, run the prebuild command above, and set in `android\gradle.properties`: `org.gradle.jvmargs=-Xmx4096m -XX:MaxMetaspaceSize=1024m -XX:TieredStopAtLevel=1 -XX:ReservedCodeCacheSize=512m` and `kotlin.daemon.jvmargs=-Xmx2048m -XX:TieredStopAtLevel=1 -XX:ReservedCodeCacheSize=512m`. `TieredStopAtLevel=1` avoids Java's C2 compiler, which crashes on this PC, but it also cuts the code cache from 240 MB to 48 MB; without the last flag the build fails with "Out of space in CodeCache for adapters" (2026-12-21). `D:\ppb\ca` was recreated this way on 2026-12-21; `D:\ppb\ta` now has only `android\` and must be recreated before the next technician build.
+- **Build for phones only:** `reactNativeArchitectures=armeabi-v7a,arm64-v8a` in `android\gradle.properties` (set in `D:\ppb\ca` on 2026-12-21; `prebuild --clean` resets it). The x86 parts are only for emulators. On 2026-12-21 the build stopped there because the C++ compiler (clang) itself crashed on `CSSLoopTransition.cpp`; both ARM parts had finished. Together with the two Java C2 crashes of 2026-12-10 this suggests an unstable PC (CPU/BIOS or RAM), not a code problem.
 - **App config:**
   - `.env` URLs point to the live API;
   - `eas.json` preview profile builds an APK;
@@ -45,7 +47,9 @@ The earlier plan (Render free + Brevo + UptimeRobot) is dropped:
 - **URL:** `https://purepool-api.187-77-187-56.sslip.io`. There is no domain yet, so the free sslip.io name points to the VPS IP. API base `…/api/v1`, health `…/health`, Stripe webhook `…/api/v1/webhooks/stripe`.
 - **Server:** VPS `187.77.187.56`, Ubuntu 24.04, shared with about 27 other PM2 apps (RAM is tight, about 0.7 GB free before deploy). Node v24 through nvm, PM2 7.
 - **Code:** `/var/www/pure-pool-backend`, cloned from the public repo `github.com/rajin572/pure-pool-backend`.
-- **Process:** PM2 app `pure-pool-backend` (`npm start`, which runs `setup.js` first), **port 5110** (5000 is another app's), single instance. It is in `pm2 save`, and `pm2-root` is enabled at boot.
+- **Process:** PM2 app `pure-pool-backend` running **`src/server.js` directly** (not through `npm start`), **port 5110** (5000 is another app's), single instance, `--exp-backoff-restart-delay=2000 --kill-timeout 8000`. It is in `pm2 save`, and `pm2-root` is enabled at boot.
+  - Changed 2026-12-17: under `npm start` a restart could leave the old Node process holding port 5110, so every new start failed with `EADDRINUSE`; on 16 Dec PM2 retried 2357 times and the site returned 502. Recreate it with: `pm2 delete pure-pool-backend && pm2 start src/server.js --name pure-pool-backend --cwd /var/www/pure-pool-backend --exp-backoff-restart-delay=2000 --kill-timeout 8000 && pm2 save`.
+  - `setup.js` no longer runs on start; run `node scripts/setup.js` by hand only when the admin or seed data must be created.
 - **`.env`:** copied from the local one; `NODE_ENV=production`, `PORT=5110`, `CORS_ORIGINS` = Vercel website + Netlify admin, `APP_BASE_URL`, `ADMIN_URL`. Mode 600.
 - **Nginx:** separate site `/etc/nginx/sites-available/pure-pool-api` (WebSocket headers, 40 MB uploads), Let's Encrypt certificate through `certbot --nginx` with the HTTP→HTTPS redirect. No other site was touched.
 - **Access:** SSH key `~/.ssh/purepool_vps` on the owner's PC (public key added to root's `authorized_keys`).
@@ -63,6 +67,7 @@ The earlier plan (Render free + Brevo + UptimeRobot) is dropped:
   - stop the local backend while the client tests;
   - the owner changes the root password, which was shared in chat.
 - **Update:** `cd /var/www/pure-pool-backend && git pull && npm ci --omit=dev && pm2 restart pure-pool-backend` (load nvm first in a non-login shell).
+- **Is it up?** `https://purepool-api.187-77-187-56.sslip.io/health` must show `{"status":"ok"}`. A 502 means the process is down: on the server run `pm2 status pure-pool-backend` and `tail -50 /root/.pm2/logs/pure-pool-backend-error.log`.
 
 Never paste secret values into this file, chat, screenshots or commits.
 

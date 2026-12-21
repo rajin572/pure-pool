@@ -46,6 +46,10 @@ Status: `Open` · `Answered` · `Won't fix`. "Ask" says who can answer: **Owner*
 | Q-57 | Customer app History: the design only shows "Water Optimal". For out-of-range readings the app shows "Water Needs Watching" / "Water Needs Attention" (same wording as the pool overall status). Confirm the wording. History loads at most 100 reports in one call with no paging; wanted? | Owner / UI | App task 09 (CA) | Default: as built. 2026-12-01 (3), owner: Keep as built. | Answered |
 | Q-58 | Technician app Schedule month grid: the Flutter design has a flag for a dot on days that have visits (off in Figma). It is turned on (dot, no number) so the technician can see which days have work. Keep the dots, or show a count? | Owner / UI | App task 09 (TA) | Default: dots. 2026-12-01 (3), owner: Keep as built. | Answered |
 | Q-59 | Customer app request detail: a `SCHEDULED` request has no badge in the design; it uses the in-progress colours with the label "Scheduled". There is no free-text cancel reason (the backend accepts an optional one). Keep both as built, or add a reason field? | Owner / UI | App task 10 (CA) | Default: as built. 2026-12-01 (3), owner: Keep as built. | Answered |
+| Q-60 | Company legal name and **NIF/CIF** for the PDFs (the example's `CD65DD5D59` is not a valid NIF). Entered in Administration > Business policies > Company details. | Client | PDFs | | Open |
+| Q-61 | Terms page: visit calendar and prices per visit (ordinary, urgent) for each plan. The example covers only "Balance" (54 visits, 20,37 €, urgent 40 €), which is not in our catalog. | Client | PDFs | | Open |
+| Q-62 | Plan names, "what's included" lines and checklist tasks are stored in English, so they print in English inside the Spanish documents. Should the client translate them in Prices and services? | Client | PDFs | | Open |
+| Q-63 | The contract PDF says the 12 months start when the installation is finished (old text, now in Spanish), but the system starts them on the contract start or payment date (Q-21). Which one is right? | Client / Owner | PDFs | | Open |
 
 ## B. Clarifications from the backend team
 

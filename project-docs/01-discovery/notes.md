@@ -156,3 +156,11 @@ The top 3 are tried one by one; if two visits want the same slot, the next one g
 - Extra-visit rules for cancelled or no-show visits (A2), the annual visit cap (A3), multi-pool contracts and travel-window criteria (A4). Raised on 16 Nov; no later source resolves them.
 - Branded PDFs (D6) and the push-notification provider (D5).
 - Whether a legally qualified e-signature is required (N7). Today it is consent metadata only (`VALIDATION_AND_GAPS.md` line 15).
+
+## 21 December 2026: client messages (chat with the owner)
+
+1. Downloaded documents must carry the client's logo and company letterhead. Examples: [quote](../03-design/client-documents/quote-example-PRE-2026-0002.pdf), [invoice](../03-design/client-documents/invoice-example-FAC-2026-0002.pdf). The old contract PDF the client complained about: [image](../03-design/client-documents/old-contract-pdf-2026-12-21.png).
+2. A quote must be sent with a terms and conditions sheet (page 2 of the quote example).
+3. In an emergency it must be possible to schedule someone; every technician showed "Not available" outside working hours.
+
+Status and open questions: [changelog.md](../05-delivery/changelog.md) 2026-12-21, [qa.md](qa.md) Q-60 to Q-63.

@@ -2,6 +2,47 @@
 
 Newest first. One entry per finished task, plus any doc or contract change that affects the plan.
 
+## 2026-12-21
+
+- **Client's three requests (owner approved the backend edits).** **Deployed 2026-12-21** (owner's yes): backend `b63c20e` on the VPS, admin `88b1a47` and website `645f6d3` on Vercel; customer app `29df55e` pushed; the owner built its release APK the same day (`D:\ppb\apk\PurePool.apk`, 88 MB, ARM only, live API, terms tick box confirmed inside the bundle). The client's example PDFs are in [03-design/client-documents/](../03-design/client-documents/).
+  - **Letterhead on every PDF** (quote, invoice, contract, service report), in Spanish, like the client's examples: logo, document number, Emisor / Cliente, item table, totals, payments received, website.
+    - `src/utils/pdf.js` rewritten (still no dependency): logo image, real text widths, tables, columns, signature boxes, full WinAnsi set. The old writer printed `•` as `?`. New `src/utils/pdf-metrics.js`, `src/assets/logo.jpg`, `src/services/shared/documents.js`.
+    - Issuer details are a new admin-only setting `companyProfile` (`PUT /settings/companyProfile`), edited in the admin under Administration > Business policies > **Company details**. The tax ID starts empty and is left out: the one on the examples (`CD65DD5D59`) is not a valid NIF.
+    - The blank customer on `CT-2026-0005` was a deleted test account, not a bug; the signer's name is printed when the account no longer exists.
+    - The internal text "Created automatically when the sign-up was approved." is no longer printed on quotes. Times on service reports are company time, not UTC.
+  - **Terms and conditions page on quotes**: `src/services/shared/service-terms.js`, the client's nine clauses word for word, plus date and signature boxes. `Quote.termsVersion` is set when a quote is sent, so quotes sent before this change do not show conditions their customer never received (resend to add them). The example's visit calendar and prices per visit belong to a plan ("Balance") that is not in our catalog, so only the plan's yearly visits are printed.
+  - **Customer must accept the terms** (owner approved): website and customer app show "I accept the terms and conditions" above Accept; the link opens the nine clauses. `GET /quotes/:id` returns `terms` (null for quotes sent before the terms existed, then no box). `POST /quotes/:id/respond` takes optional `termsAccepted` (`false` is refused with 422) and stores the version and time in `acceptedSnapshot.terms`; the admin's "What the customer has done" shows "terms and conditions accepted". The flag stays optional because customer APKs built before 21 Dec do not send it: those customers can still accept without the box until they install a new APK.
+  - The internal sign-up text is also removed from the quote the customer gets by API (the customer app showed it as "From the office").
+  - **Emergency dispatch outside working hours**: the office can send a technician who is off shift (night, weekend, holiday) from the Emergency page, and from Requests for emergency requests. The row shows "Off shift" and a warning. Leave, "unavailable", an overlapping job and the daily capacity still block. `GET /visits/technician-suggestions` takes `emergency=true` and returns `outsideShift`. Ordinary jobs and auto-assignment keep the shift rule.
+  - Tests: new `tests/pdf.test.js` and an off-shift emergency test in `design-flows.test.js`. The whole backend suite passes: 92 of 92 in about 7 s (see the next entry). Admin `tsc -b` and `vite build` pass; website tsc and lint, and customer app tsc and lint pass. Checked in headless Chrome on a throwaway local backend with an in-memory database: tick box, terms window, accept, off-shift dispatch, Company details save, terms shown in the admin. Second round, same day, same kind of throwaway backend:
+    - both production builds (website `next build`, admin `tsc -b` + `vite build`) pass on the final code;
+    - PDF buttons: website quote, contract, invoice; admin contract, invoice, service report; customer app quote. Every web download opened and carries the logo;
+    - Requests > Assign: an off-shift technician can be assigned to an emergency request, stays blocked for an ordinary one, and a technician on leave stays blocked for both;
+    - customer app on the Android emulator (existing debug APK with the current code): no accept without the tick, all nine clauses scroll, accept works, a quote sent before the terms has no box.
+    - Live, read-only: `/health` ok; quote, contract and invoice PDFs render on the VPS with the logo; for a night time slot the live technician list gives 0 of 5 normally and 5 of 5 with `emergency=true`; both Vercel sites serve the new code and open without page errors.
+    - **Owner tested it live and reported all 8 checks ok (2026-12-21)**, including the new release APK: list in [owner-flow-tests.md](owner-flow-tests.md) ("Release test"). Tracker: 111 of 160 owner ticks.
+    - The new APK is in the client's Drive folder (`pure_pool_customer.apk`). A message to the client with the link and the four open questions (Q-60 to Q-63) was drafted for the owner to send.
+    - Not done: the Postman collection does not list the new optional fields yet (`termsAccepted`, `terms`, `emergency=true`, `outsideShift`, `companyProfile`). Test quotes, requests and jobs from this round are in the live database and should be cleared before real use.
+    - Rollback for the backend: `git checkout b8f920a` on the VPS and restart (the new fields are optional).
+  - Open with the client: [qa.md](../01-discovery/qa.md) Q-60 to Q-63.
+
+- **The two long-standing backend test failures are fixed** (owner's request; tests only, no product code):
+  - "technician invite": the test expects no server default password, but `TECHNICIAN_DEFAULT_PASSWORD` was read from the local `.env`. `design-flows.test.js` now sets it empty, and a new case covers creating a technician with a default password (what the live server does).
+  - `customer-deletion.test.js` timeout, and the 2 minutes `design-flows` took: mongod 8.2.6 on Windows logs "shutdown complete" after 60 ms but exits about 130 s later, and `mongo.stop()` waits for it. New `tests/helpers/mongo.js` (`stopMongo`) kills the test's own throwaway mongod first; all four database test files use it.
+
+## 2026-12-19
+
+- **Client report: admin crashed after creating a technician and on the technician eye icon; the new technician could not sign in.**
+  - Crash: "Failed to execute 'removeChild' on 'Node'". The client uses Chrome's page translation (Spanish), which replaces React's text nodes. New `src/lib/translateGuard.ts` (imported first in `main.tsx`) skips that impossible DOM step instead of throwing (facebook/react#11538).
+  - Sign-in: the technician (MIGUEL CARRIO) was created with a password that is neither the server default nor the admin env password, most likely Chrome autofilling the client's own saved login into the form. The new-technician form now sets `autoComplete="off"` on email and `autoComplete="new-password"` on password (`FormInput`/`FormPassword` accept `autoComplete`).
+  - The technician can set a new password with "Forgot password?" in the technician app (code by email). An office "reset technician password" action is not wanted (owner, 2026-12-19).
+  - Website: the same guard, as an inline `beforeInteractive` script in the root layout (`src/lib/translateGuard.ts`). `tsc`, lint and `next build` pass; the script is in the built pages.
+  - Deployed: admin `6550a11`, website `7fdf768` (pushed to `main`, Vercel built both; the live bundles contain the guard). Live check on the admin: every text node of the Technicians page wrapped in `<font>` the way translation does, then the eye icon opened the technician details with no crash and no page error.
+
+## 2026-12-17
+
+- **Live backend was down (502), fixed.** Since 16 Dec every start failed with `EADDRINUSE` on port 5110: under `npm start` an old Node process kept the port after a restart. PM2 retried 2357 times, then the app sat stopped. Nothing was lost (code, `.env`, Nginx and the database untouched). The PM2 app now runs `src/server.js` directly with a backoff restart delay; `/health`, `/api/v1/auth/me` (401) and the Socket.IO handshake answer again. Details in [deploy-guide.md](deploy-guide.md).
+
 ## 2026-12-10
 
 - **Stay signed in after closing the app** (owner's request, both apps): the "Remember me" checkbox on Sign in is removed and the session is always stored in SecureStore until logout. Before, the box was off by default, so the tokens lived in memory only and every app restart asked to sign in again. Live tokens: access 15 days, refresh 30 days (renewed on use), so a user who opens the app at least once a month stays signed in. `tsc` passes in both apps.
