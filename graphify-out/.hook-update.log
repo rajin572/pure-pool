@@ -1,13 +1,26 @@
 Updating code graph in . (no LLM needed)...
-[graphify watch] 115 file(s) not classified (no supported extension or shebang), skipped: .easignore, .env.example, .fvmrc, .gitignore, .metadata, .prettierignore (+109 more)
-[graphify watch] Incremental: re-extracting 3 of 1669 scanned files that changed since the last build.
-  AST cache: 0/3 files served from cache (0%); 3 to extract
-[graphify watch] community set changed since labeling (4 saved labels, 459 communities now; renamed 55 community(ies) by their hub). Run `graphify label` to refresh names with the LLM.
-[graphify] backed up curated graph (5 files) -> 2026-12-10/
-Graph has 9479 nodes (above 5000 limit). Building aggregated community view...
-graph.html written (aggregated: 459 community nodes, 1188 cross-community edges)
+[graphify watch] 42 file(s) not classified (no supported extension or shebang), skipped: .easignore, .env.example, .gitignore, .prettierignore, App.css, Barlow-400.ttf (+36 more)
+[graphify watch] JS/TS resolution inputs changed; rebuilding the full code graph.
+  AST cache: 91/1119 files served from cache (8%); 1028 to extract
+  AST extraction: 100/1028 uncached files (9%) [12 workers]
+  AST extraction: 200/1028 uncached files (19%) [12 workers]
+  AST extraction: 300/1028 uncached files (29%) [12 workers]
+  AST extraction: 400/1028 uncached files (38%) [12 workers]
+  AST extraction: 500/1028 uncached files (48%) [12 workers]
+  AST extraction: 600/1028 uncached files (58%) [12 workers]
+  AST extraction: 700/1028 uncached files (68%) [12 workers]
+  AST extraction: 800/1028 uncached files (77%) [12 workers]
+  AST extraction: 900/1028 uncached files (87%) [12 workers]
+  AST extraction: 1000/1028 uncached files (97%) [12 workers]
+  AST extraction: 1028/1028 uncached files (100%) [12 workers]
+  warning: 1 file(s) had syntax errors and may be partially extracted: pure_pool_backoffice_admin_dashboard/test.js (error region at line 1, 1 symbol(s) extracted)
+  warning: 94 code file(s) yielded no symbols (0.07 MB) — a data file, or source this extractor models no symbols for: backend_purepool/src/models/index.js, backend_purepool/tests/customer-deletion.test.js, backend_purepool/tests/designer-business-rules.test.js, backend_purepool/tests/files.test.js, backend_purepool/tests/runtime.test.js (+89 more)
+[graphify watch] community set changed since labeling (4 saved labels, 347 communities now; renamed 49 community(ies) by their hub). Run `graphify label` to refresh names with the LLM.
+[graphify] backed up curated graph (5 files) -> 2026-12-23/
+Graph has 7057 nodes (above 5000 limit). Building aggregated community view...
+graph.html written (aggregated: 347 community nodes, 989 cross-community edges)
 Tip: run with --obsidian for full node-level detail.
-[graphify watch] Rebuilt: 9479 nodes, 24353 edges, 459 communities
+[graphify watch] Rebuilt: 7057 nodes, 21317 edges, 347 communities
 [graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in graphify-out
 Code graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.
 Tip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.

@@ -19,7 +19,7 @@ The earlier plan (Render free + Brevo + UptimeRobot) is dropped:
 - **Admin env (Production and Preview):** `VITE_PUBLIC_SERVER_URL`, `VITE_PUBLIC_IMAGE_URL`, `VITE_PUBLIC_SOCKET_API`.
 - **Admin `vercel.json`:** SPA rewrite to `index.html`, so deep links and refresh work. Netlify's `_redirects` is not read by Vercel.
 - **Case-sensitive build fixes:** the first admin build failed on Linux because Git tracked `SetupScheduleModal.tsx` while the import and the file on disk use `SetUpScheduleModal.tsx` (Windows ignores case). The website had the same problem with `AuthServiceAPi.ts` / `AuthServiceApi.ts`. Both were renamed in Git. A scan found no other path or import with a case mismatch.
-- **Backend env:** `CORS_ORIGINS` = website + both admin addresses; `ADMIN_URL=https://pure-pool-admin.vercel.app`.
+- **Backend env:** `CORS_ORIGINS` = website + both admin addresses; `ADMIN_URL=https://pure-pool-admin.vercel.app`. `WEBSITE_URL` = the live website address (used in quote share links; added 22 Dec 2026, falls back to the first non-admin, non-localhost `CORS_ORIGINS` entry).
 - **Checked in Chrome (no login was done):**
   - both sites load;
   - their bundles contain the live API URL and no `localhost:5000`;
@@ -88,7 +88,7 @@ Never paste secret values into this file, chat, screenshots or commits.
 - **Backend:**
   - `NODE_ENV=production` and `PORT` (behind Nginx).
   - `CORS_ORIGINS` = the live website and admin origins.
-  - `APP_BASE_URL`, `ADMIN_URL`.
+  - `APP_BASE_URL`, `ADMIN_URL`, `WEBSITE_URL` (website address for quote share links).
   - `STRIPE_WEBHOOK_SECRET` from the new endpoint.
   - The rest as in the local `.env`. Keep the same JWT secrets, otherwise everyone is logged out.
 - **Website:** `NEXT_PUBLIC_BASE_API`, `NEXT_PUBLIC_SERVER_API`, `NEXT_PUBLIC_SOCKET_API`, `NEXT_PUBLIC_SITE_URL` (otherwise SEO files use a placeholder domain), plus the Stripe and Maps keys.

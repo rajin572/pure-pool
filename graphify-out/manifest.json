@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/PricesServices/PlansTab.tsx": {
-    "mtime": 1795424357.523635,
-    "seen": 1795424362.2950838,
-    "ast_hash": "6e29786609cd5fac4c77b0153f46e9a0",
+    "mtime": 1797936742.0401137,
+    "seen": 1797936817.789962,
+    "ast_hash": "79c6dfcd248f72359202685451e826ae",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/PricesServices/VisitChecklistTab.tsx": {
@@ -228,9 +228,9 @@
     "semantic_hash": "e499e60455a5f51d542758f9cda50186"
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Quotes/QuotePricingView.tsx": {
-    "mtime": 1796472440.392218,
-    "seen": 1796472450.3957353,
-    "ast_hash": "030e682e8882e6e2935c647dd96a87c9",
+    "mtime": 1797999199.7239919,
+    "seen": 1797999304.972691,
+    "ast_hash": "23c540a7e87233795366628e64725078",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Quotes/QuoteSuccessModal.tsx": {
@@ -240,9 +240,9 @@
     "semantic_hash": "264db40be2d2cbdaedeb5571f487f9ba"
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Quotes/SentQuoteView.tsx": {
-    "mtime": 1796468361.8328445,
-    "seen": 1796468392.236327,
-    "ast_hash": "e95420d0608f8cc8f201b2526126c791",
+    "mtime": 1797937741.2100127,
+    "seen": 1797999304.9726949,
+    "ast_hash": "226a68c023806c20b1283c4261bdb090",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Requests/CancelAssignmentModal.tsx": {
@@ -282,9 +282,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Schedule/ScheduleDetailPanel.tsx": {
-    "mtime": 1796468361.836845,
-    "seen": 1796468392.2363403,
-    "ast_hash": "75e04ea553088483b91f12599aab8396",
+    "mtime": 1797936658.7618854,
+    "seen": 1797936742.10037,
+    "ast_hash": "243bc79275751c2ac7eb1e9505d9e247",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Schedule/VisitMenu.tsx": {
@@ -324,10 +324,10 @@
     "semantic_hash": "815524246b1c0a99903a44c6dc5cb9f8"
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Shared/nav-group.tsx": {
-    "mtime": 1789381240.301816,
-    "seen": 1795345431.6237566,
-    "ast_hash": "fdd9bec3fe34c2181504014551a101ae",
-    "semantic_hash": "fdd9bec3fe34c2181504014551a101ae"
+    "mtime": 1797936590.4176965,
+    "seen": 1797936647.7078032,
+    "ast_hash": "a9d91c140bbf78695efdae5f67ab97cb",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Shared/nav-user.tsx": {
     "mtime": 1795408822.1609242,
@@ -384,9 +384,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Technicians/CreateTechnicianModal.tsx": {
-    "mtime": 1796116885.5812523,
-    "seen": 1796116892.8899055,
-    "ast_hash": "79a20c0b7f0705f5f92abc2dae4e589c",
+    "mtime": 1797666961.470996,
+    "seen": 1797935608.9230697,
+    "ast_hash": "0299e6065f14be4b091fe7a415f8492d",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Technicians/EditTechnicianModal.tsx": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/VisitReports/CreateVisitReportModal.tsx": {
-    "mtime": 1795491095.225893,
-    "seen": 1795491098.8181074,
-    "ast_hash": "bb847857f3df57e8475978e1c26f7f41",
+    "mtime": 1797935348.520312,
+    "seen": 1797935608.9230847,
+    "ast_hash": "d9cbaded7e0b0e70d7025aa478032f94",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/VisitReports/SendBackSection.tsx": {
@@ -528,16 +528,16 @@
     "semantic_hash": "76776f23f017c30b87af4961b2a6d1b7"
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/ui/CustomUi/ReuseForm/FileUpload.tsx": {
-    "mtime": 1789375343.7722545,
-    "seen": 1796879517.4873025,
-    "ast_hash": "983efb66ea866a19e3c6836da64b173a",
-    "semantic_hash": "983efb66ea866a19e3c6836da64b173a"
+    "mtime": 1797935361.263706,
+    "seen": 1797935608.923106,
+    "ast_hash": "a00c58738a3e8bc1fde01da6c8df9b14",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/ui/CustomUi/ReuseForm/Form.tsx": {
-    "mtime": 1789375398.3603823,
-    "seen": 1795345431.6237938,
-    "ast_hash": "1cbed5ba9416f5ed5b7b71d249078b5a",
-    "semantic_hash": "1cbed5ba9416f5ed5b7b71d249078b5a"
+    "mtime": 1797666961.470996,
+    "seen": 1797935608.9231074,
+    "ast_hash": "974d22dc1ad0b2a2105d378420d4d300",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/ui/CustomUi/ReuseForm/MultiSelect.tsx": {
     "mtime": 1767002692.8702047,
@@ -870,10 +870,10 @@
     "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
   },
   "pure_pool_backoffice_admin_dashboard/src/main.tsx": {
-    "mtime": 1766403624.5267727,
-    "seen": 1796879517.4874482,
-    "ast_hash": "c7a68379170389bde5280d5b624f0b3f",
-    "semantic_hash": "c7a68379170389bde5280d5b624f0b3f"
+    "mtime": 1797666974.4654677,
+    "seen": 1797935608.9231877,
+    "ast_hash": "aa2a6cdf0b27f238de980ca7f5674bdb",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/Auth/ForgetPassword.tsx": {
     "mtime": 1795409238.6462173,
@@ -912,9 +912,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/Customers/CustomerDetailView.tsx": {
-    "mtime": 1796446464.840289,
-    "seen": 1796446465.7317064,
-    "ast_hash": "cb32d88f69b253d5d78698961b07e06e",
+    "mtime": 1797936394.4849322,
+    "seen": 1797936459.8407757,
+    "ast_hash": "65e5805d9d96f68f997ed602eb7132a7",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/Customers/CustomersPage.tsx": {
@@ -960,9 +960,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/PricesServices/PricesServicesPage.tsx": {
-    "mtime": 1795494784.382645,
-    "seen": 1795494838.1284156,
-    "ast_hash": "27bdba46f65b728d3d2a77f490e0f258",
+    "mtime": 1797936851.2368836,
+    "seen": 1797936853.1471243,
+    "ast_hash": "d34697d75b20c1607e934cb5522a6b59",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/Profile/ProfilePage.tsx": {
@@ -1008,9 +1008,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/TodaysWorks/Quotes/QuotesPage.tsx": {
-    "mtime": 1796461190.6494966,
-    "seen": 1796461210.0359316,
-    "ast_hash": "314e54c57d6fff1e05f73dbb6dc6ff82",
+    "mtime": 1797937741.2080104,
+    "seen": 1797999304.9728937,
+    "ast_hash": "6251496c68c713ecfd5d6eb74248da0f",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/TodaysWorks/Requests/RequestDetailView.tsx": {
@@ -1026,9 +1026,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/TodaysWorks/Schedule/SchedulePage.tsx": {
-    "mtime": 1795490942.7709596,
-    "seen": 1795490948.3515544,
-    "ast_hash": "a8a63abf0bdd6cf8d529410ff46100dc",
+    "mtime": 1797936658.7618854,
+    "seen": 1797936742.1005447,
+    "ast_hash": "2547069c191af9f4f1c6e02eb37b1e5f",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/VisitReports/VisitReportDetailView.tsx": {
@@ -1038,9 +1038,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/VisitReports/VisitReportsPage.tsx": {
-    "mtime": 1796465446.1367924,
-    "seen": 1796465476.414845,
-    "ast_hash": "0ba28ca097477ea6138be30ba11cc551",
+    "mtime": 1797936594.308504,
+    "seen": 1797936647.7079759,
+    "ast_hash": "cf2751776c56f45f81329f1e7fc5578e",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/api/baseApi.ts": {
@@ -1068,9 +1068,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/customers/customersApi.ts": {
-    "mtime": 1796446437.221855,
-    "seen": 1796446449.7753093,
-    "ast_hash": "18afb17bd66ab2946a026a78bea9a5e8",
+    "mtime": 1797936371.507699,
+    "seen": 1797936394.2174938,
+    "ast_hash": "71c70929e91ab70391eaa87bcd46d6cd",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/emergency/emergencyApi.ts": {
@@ -1098,9 +1098,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/pricesServices/pricesServicesApi.ts": {
-    "mtime": 1796274900.3252783,
-    "seen": 1796274910.1920924,
-    "ast_hash": "154ed8265d358e83d77a971bca74baee",
+    "mtime": 1797936697.2767067,
+    "seen": 1797936742.1005702,
+    "ast_hash": "69263513392389aeb15bb10eb631ca50",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/profile/profileApi.ts": {
@@ -1110,9 +1110,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/quotes/quotesApi.ts": {
-    "mtime": 1795430903.732747,
-    "seen": 1795430910.6884522,
-    "ast_hash": "6f3cf8834f7fafd7a34c36a619fe37e3",
+    "mtime": 1797936433.8099875,
+    "seen": 1797936459.8408256,
+    "ast_hash": "b4979f2b54dc8d57c78b523addabb576",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/requests/requestsApi.ts": {
@@ -1212,9 +1212,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/invoice.type.ts": {
-    "mtime": 1795489296.910366,
-    "seen": 1795489301.4563942,
-    "ast_hash": "76b70950da2659de5504aeca19b91802",
+    "mtime": 1797999249.0403516,
+    "seen": 1797999304.9729605,
+    "ast_hash": "eadfcc487e0ef92a930b5a3bc9ef24b0",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/message.type.ts": {
@@ -1230,9 +1230,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/pricesServices.type.ts": {
-    "mtime": 1796274900.2078948,
-    "seen": 1796274910.1921306,
-    "ast_hash": "82da57abc7968f554b76ca2972f2fc04",
+    "mtime": 1797936697.268198,
+    "seen": 1797936742.1006036,
+    "ast_hash": "96b9991a4cd2b6ffb1fe7d8b7bb5ceeb",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/profile.type.ts": {
@@ -1242,9 +1242,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/quotes.type.ts": {
-    "mtime": 1795430845.3425214,
-    "seen": 1795430850.4392169,
-    "ast_hash": "092d79f8682031de6eca55b1f72819f7",
+    "mtime": 1797937741.2080104,
+    "seen": 1797999304.9729738,
+    "ast_hash": "e4e1179b50976d8f28f8b69d8ae5b154",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/requests.type.ts": {
@@ -1518,15 +1518,15 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/app/error.tsx": {
-    "mtime": 1789632678.2476144,
-    "seen": 1796879517.487774,
-    "ast_hash": "c592073e78d1453946e0c6eade92d507",
-    "semantic_hash": "c592073e78d1453946e0c6eade92d507"
+    "mtime": 1797999140.6845405,
+    "seen": 1797999304.9730625,
+    "ast_hash": "0bd2fcfb06652ad723aafaf6a6c4c256",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/app/layout.tsx": {
-    "mtime": 1795407065.2797337,
-    "seen": 1795413472.4885902,
-    "ast_hash": "74749f502c6c6007ce4790a8136b3589",
+    "mtime": 1797667102.7950022,
+    "seen": 1797935608.923401,
+    "ast_hash": "5ff8dae11b593b69d8a7070b39b17a58",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/app/not-found.tsx": {
@@ -1584,9 +1584,9 @@
     "semantic_hash": "8794f67bd09e004993b9ad302aca8617"
   },
   "pure_pool_backoffice_website/src/components/auth/AuthLeftPanel.tsx": {
-    "mtime": 1795409042.3941076,
-    "seen": 1795413472.4886022,
-    "ast_hash": "fc72b0d29bb07fd22bebb9cbad098a5d",
+    "mtime": 1797999140.6845405,
+    "seen": 1797999304.9730766,
+    "ast_hash": "fd9c6c50869acffa3668d518a0831aed",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/auth/ForgotEmailSentClient.tsx": {
@@ -1650,9 +1650,9 @@
     "semantic_hash": "96e94f3fc54bf3a539323342baf10f25"
   },
   "pure_pool_backoffice_website/src/components/chatbot/ChatBotWindow.tsx": {
-    "mtime": 1796532259.471828,
-    "seen": 1796532287.9864256,
-    "ast_hash": "a2e2e77750d2b39a2682dff8d89d8a68",
+    "mtime": 1797999140.6855419,
+    "seen": 1797999304.9730911,
+    "ast_hash": "54169538004694065a270ccb5131c35b",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/chatbot/index.ts": {
@@ -2004,9 +2004,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/pool-settings/PoolSettingsView.tsx": {
-    "mtime": 1796454138.3876612,
-    "seen": 1796454140.4768836,
-    "ast_hash": "94523a690f5e6f34ddec8338fc549648",
+    "mtime": 1797936953.871408,
+    "seen": 1797999304.9731843,
+    "ast_hash": "a7892abfc9f25a82d36c0726ba1db67b",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/pool-settings/SaveBar.tsx": {
@@ -2088,9 +2088,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/quotes/details/QuoteBreakdownCard.tsx": {
-    "mtime": 1795431504.3861918,
-    "seen": 1795431507.2465675,
-    "ast_hash": "d485d8fd6d67d8d4d942e20b95d5b465",
+    "mtime": 1797936886.137192,
+    "seen": 1797936927.020835,
+    "ast_hash": "8150fd7d0857fb8bdd0b93087760ab0d",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/quotes/details/QuoteDetailsView.tsx": {
@@ -2124,9 +2124,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/quotes/details/QuoteSummarySidebar.tsx": {
-    "mtime": 1796461980.974415,
-    "seen": 1796462001.099553,
-    "ast_hash": "39a7fd9a192fef48482c7b7eb7c04a9d",
+    "mtime": 1797821443.0049334,
+    "seen": 1797935608.9235623,
+    "ast_hash": "5f3c852377c3e38a0c775ed171c1cd9f",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/quotes/details/QuoteTechnicianNotesCard.tsx": {
@@ -2178,9 +2178,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/service-request/ServiceRequestClient.tsx": {
-    "mtime": 1796454138.3911693,
-    "seen": 1796454140.4769673,
-    "ast_hash": "0d741545fe565c222ac19534a95672af",
+    "mtime": 1797999140.6855419,
+    "seen": 1797999304.973227,
+    "ast_hash": "935f49fc1d29d27a7461b134974adbc8",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/service-request/ServiceRequestHero.tsx": {
@@ -2196,9 +2196,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/shared/Footer.tsx": {
-    "mtime": 1796114153.0224063,
-    "seen": 1796114160.5956125,
-    "ast_hash": "984d75c4797a442ba56a85af41f2f0bb",
+    "mtime": 1797999140.6865404,
+    "seen": 1797999304.9732318,
+    "ast_hash": "4a77a4f8a62b26ebf990f69c8318e25d",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/shared/Navbar.tsx": {
@@ -2718,10 +2718,10 @@
     "semantic_hash": "a7962e3fde1230c07c651cf1b74bd9b7"
   },
   "pure_pool_backoffice_website/src/lib/site-config.ts": {
-    "mtime": 1789788599.1684763,
-    "seen": 1795345431.6241558,
-    "ast_hash": "e966f4846feab65ed8a35f22e1ef0c9f",
-    "semantic_hash": "e966f4846feab65ed8a35f22e1ef0c9f"
+    "mtime": 1797999140.683542,
+    "seen": 1797999304.9733596,
+    "ast_hash": "de5b8b5d42e9182c1b8aa822aaf61b86",
+    "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/lib/useMagnetic.ts": {
     "mtime": 1789640195.3865838,
@@ -2772,9 +2772,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/HelpCenterService/HelpCenterServiceApi.ts": {
-    "mtime": 1795495564.9813712,
-    "seen": 1795495569.7059767,
-    "ast_hash": "c8ec727603b1e69d1aa5c31f2945389d",
+    "mtime": 1797999153.0019636,
+    "seen": 1797999304.9733777,
+    "ast_hash": "9ad507e6d4b803939f4e35ff6e415b3c",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/MyPoolService/MyPoolServiceApi.ts": {
@@ -2790,9 +2790,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/PoolSettingsService/PoolSettingsServiceApi.ts": {
-    "mtime": 1795429860.0473194,
-    "seen": 1795429866.6368148,
-    "ast_hash": "292769e191f963039be72cf41f5955d9",
+    "mtime": 1797936953.7888386,
+    "seen": 1797999304.9733856,
+    "ast_hash": "ac8840dc744c8ad79f7ae2ed409b308b",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/ProfileService/ProfileServiceApi.ts": {
@@ -2802,9 +2802,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/QuotesService/QuotesServiceApi.ts": {
-    "mtime": 1796460492.4745584,
-    "seen": 1796460514.6807394,
-    "ast_hash": "3a61a573e7b3329f3c6bf4a50f3b5f2d",
+    "mtime": 1797936886.137192,
+    "seen": 1797936927.021011,
+    "ast_hash": "c78c3d4ed0eceed8b6dd47c9d84bb8e9",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/ServiceRequestService/ServiceRequestServiceApi.ts": {
@@ -2862,10 +2862,10 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/tsconfig.json": {
-    "mtime": 1786253513.994612,
-    "seen": 1795345431.6241782,
-    "ast_hash": "ee17fd1c97c735e9f3564e3f5251f125",
-    "semantic_hash": "ee17fd1c97c735e9f3564e3f5251f125"
+    "mtime": 1797993593.4724689,
+    "seen": 1797999304.9734027,
+    "ast_hash": "3a5dfb272a724b2124d9d8a9799ee95b",
+    "semantic_hash": ""
   },
   "CLAUDE.md": {
     "mtime": 1796276598.4846876,
@@ -2898,9 +2898,9 @@
     "semantic_hash": ""
   },
   "Pure Pool API.postman_collection.json": {
-    "mtime": 1796460975.9369457,
-    "seen": 1796460996.1892722,
-    "ast_hash": "c4db955ff396c08c84402d20b9787685",
+    "mtime": 1797938102.455289,
+    "seen": 1797999304.9723916,
+    "ast_hash": "94d8bcf73aaed6551360c4c6c8964f81",
     "semantic_hash": ""
   },
   "backend_purepool/.prettierrc.json": {
@@ -2916,597 +2916,597 @@
     "semantic_hash": ""
   },
   "backend_purepool/postman/Pure_Pool_API.postman_collection.json": {
-    "mtime": 1796460975.907421,
-    "seen": 1796460996.1893814,
-    "ast_hash": "d7dea16f0b3e80c8b766470c89654f03",
+    "mtime": 1797936207.8042977,
+    "seen": 1797936299.3468552,
+    "ast_hash": "b045e2672bc796cb3a5f1489b2e709fa",
     "semantic_hash": ""
   },
   "backend_purepool/postman/Pure_Pool_Local.postman_environment.json": {
-    "mtime": 1795402701.8070362,
-    "seen": 1795413472.488125,
-    "ast_hash": "1f7db667c40542bdd03b037dd024d1f0",
+    "mtime": 1797936207.8052993,
+    "seen": 1797936299.3468573,
+    "ast_hash": "cc3b10a96c57b9b019014837aae9f033",
     "semantic_hash": ""
   },
   "backend_purepool/scripts/check-syntax.js": {
-    "mtime": 1795402707.8080351,
-    "seen": 1796879517.4867268,
-    "ast_hash": "16ced45bd3c4cdd60d684d4d7e140612",
+    "mtime": 1797936231.5191784,
+    "seen": 1797936299.346859,
+    "ast_hash": "32053244c8f73dc1a0caac8b0779ea22",
     "semantic_hash": ""
   },
   "backend_purepool/scripts/doctor.js": {
-    "mtime": 1795402707.8080351,
-    "seen": 1796879517.48673,
-    "ast_hash": "a8ba14d009a86c41c2cf4b23f5f84d42",
+    "mtime": 1797936231.5191784,
+    "seen": 1797936299.3468611,
+    "ast_hash": "e42fb8b7b1beeeb421974e5217d34d42",
     "semantic_hash": ""
   },
   "backend_purepool/scripts/postman-examples.js": {
-    "mtime": 1795402707.8090353,
-    "seen": 1796879517.4867322,
-    "ast_hash": "dcf9085207e193e20b54e0494357dc86",
+    "mtime": 1797936231.5191784,
+    "seen": 1797936299.3468626,
+    "ast_hash": "a0672243367f15ae57c7e5c00a87790f",
     "semantic_hash": ""
   },
   "backend_purepool/scripts/postman-missing.js": {
-    "mtime": 1795402707.8090353,
-    "seen": 1796879517.4867346,
-    "ast_hash": "4837bf167f807a9a1312d2af7563c544",
+    "mtime": 1797936231.5191784,
+    "seen": 1797936299.3468645,
+    "ast_hash": "0c3db66d713694ab8627fba10b1a963d",
     "semantic_hash": ""
   },
   "backend_purepool/scripts/setup.js": {
-    "mtime": 1795402707.8090353,
-    "seen": 1796879517.4867377,
-    "ast_hash": "4be97368c85d5a6a4eefe486b3575681",
+    "mtime": 1797936231.5191784,
+    "seen": 1797936299.3468654,
+    "ast_hash": "cf9b309951dac7f24b6e3ef6e5802960",
     "semantic_hash": ""
   },
   "backend_purepool/scripts/smoke.js": {
-    "mtime": 1795402707.8090353,
-    "seen": 1796879517.4867406,
-    "ast_hash": "166f2a3da65af5dd9a7f7a90a94128bb",
+    "mtime": 1797936231.5201814,
+    "seen": 1797936299.3468668,
+    "ast_hash": "5cf72cdb4ac5ad6bea3019f6fd2d3bb8",
     "semantic_hash": ""
   },
   "backend_purepool/src/app.js": {
-    "mtime": 1796458422.8836422,
-    "seen": 1796458711.8960624,
-    "ast_hash": "281b753fdfe1bea810215318123afb4b",
+    "mtime": 1797936231.5061657,
+    "seen": 1797936299.3468683,
+    "ast_hash": "c64533ede9b8d926c114580407d782ea",
     "semantic_hash": ""
   },
   "backend_purepool/src/config/env.js": {
-    "mtime": 1796458424.3668199,
-    "seen": 1796458711.8960638,
-    "ast_hash": "d30533dfca1d238a8fba336be1ae9cd7",
+    "mtime": 1797936231.5061657,
+    "seen": 1797936299.3468695,
+    "ast_hash": "1f35577b97383950cf8ce30fc428d688",
     "semantic_hash": ""
   },
   "backend_purepool/src/config/roles.js": {
-    "mtime": 1796458422.8846433,
-    "seen": 1796458711.896065,
-    "ast_hash": "504ccaeba2ebd6fd69fbab1db67665dd",
+    "mtime": 1797936231.5061657,
+    "seen": 1797936299.346871,
+    "ast_hash": "aa165074843a08c85c3b7a040cfb17c1",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/admin.controller.js": {
-    "mtime": 1796458422.8846433,
-    "seen": 1796458711.896067,
-    "ast_hash": "010f3cae3de11f260bc080f222ebd840",
+    "mtime": 1797936231.5061657,
+    "seen": 1797936299.3468723,
+    "ast_hash": "23dd57436a1cd9b437feb65f6ebe1c83",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/auth.controller.js": {
-    "mtime": 1796458422.8856428,
-    "seen": 1796458711.896068,
-    "ast_hash": "1aed6c6fd0b9eb62b616de779c0166a1",
+    "mtime": 1797936231.5071669,
+    "seen": 1797936299.3468738,
+    "ast_hash": "dd0a7452151130b03a4507383b39e0b6",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/billing.controller.js": {
-    "mtime": 1796458422.8856428,
-    "seen": 1796458711.8960695,
-    "ast_hash": "c53fcbd3ed821451257aa6583619b855",
+    "mtime": 1797999099.641574,
+    "seen": 1797999304.972421,
+    "ast_hash": "259cd4f5f94c94424cf517017efb7067",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/catalog.controller.js": {
-    "mtime": 1796458422.886147,
-    "seen": 1796458711.8960707,
-    "ast_hash": "b8eb03fa74de3461063ef485ddb6d8a4",
+    "mtime": 1797936231.5071669,
+    "seen": 1797936299.3468769,
+    "ast_hash": "eb463e7f868d95d49c816f9fd938c4f2",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/customers.controller.js": {
-    "mtime": 1796458424.371829,
-    "seen": 1796458711.896072,
-    "ast_hash": "f9c5970be6b2eb7875b7f7c0fbf17794",
+    "mtime": 1797936231.5071669,
+    "seen": 1797936299.3468783,
+    "ast_hash": "e8caaaddab0dd1bb7898caead2f41fd4",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/pools.controller.js": {
-    "mtime": 1796458422.886147,
-    "seen": 1796458711.896073,
-    "ast_hash": "261124dc7dd88a3aa6f9208d073b51ec",
+    "mtime": 1797936231.5071669,
+    "seen": 1797936299.3468814,
+    "ast_hash": "286255c22e87947c5d970917b54a8313",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/requests.controller.js": {
-    "mtime": 1796458422.886147,
-    "seen": 1796458711.8960743,
-    "ast_hash": "1fffde4eb4515a9d0606329f7edf8cb7",
+    "mtime": 1797936231.5071669,
+    "seen": 1797936299.3468828,
+    "ast_hash": "108858238fd9bc959a11527328d70680",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/sales.controller.js": {
-    "mtime": 1796458422.8871517,
-    "seen": 1796458711.8960755,
-    "ast_hash": "166b8eef4d344935cc3f7488e92ac7b6",
+    "mtime": 1797936231.5071669,
+    "seen": 1797936299.346884,
+    "ast_hash": "6577ec727ee962467b1b259199945036",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/support.controller.js": {
-    "mtime": 1796458422.8871517,
-    "seen": 1796458711.8960764,
-    "ast_hash": "93a10f5d6b47036d159999192dc06c0e",
+    "mtime": 1797936231.5071669,
+    "seen": 1797936299.3468854,
+    "ast_hash": "fc35bd57cbc270ee171441f8dfd16578",
     "semantic_hash": ""
   },
   "backend_purepool/src/controllers/visits.controller.js": {
-    "mtime": 1796458424.3768802,
-    "seen": 1796458711.8960774,
-    "ast_hash": "f51ce674d9d0ebb531c157beca641ad8",
+    "mtime": 1797936231.5071669,
+    "seen": 1797936299.3468866,
+    "ast_hash": "798050b9ee78b55ce625d69e0b400acb",
     "semantic_hash": ""
   },
   "backend_purepool/src/errors/app-error.js": {
-    "mtime": 1796458422.8871517,
-    "seen": 1796458711.8960786,
-    "ast_hash": "00973d646a1491f6a4196968515be2c0",
+    "mtime": 1797936231.5086713,
+    "seen": 1797936299.3468883,
+    "ast_hash": "1f4869654f8aed7af3e65d467eaad023",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/account-status.js": {
-    "mtime": 1796458422.888152,
-    "seen": 1796458711.8960798,
-    "ast_hash": "19597e53dbc8ec5bb257943d088ca54b",
+    "mtime": 1797936231.5086713,
+    "seen": 1797936299.3468893,
+    "ast_hash": "89d55c7414b2a28acc5a5b9624492002",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/auth.js": {
-    "mtime": 1796458422.888152,
-    "seen": 1796458711.896081,
-    "ast_hash": "ae844cd558a7de24fc5d98584d4364b0",
+    "mtime": 1797936231.5086713,
+    "seen": 1797936299.3468904,
+    "ast_hash": "561785d1355a74d1d62216f28650b4a9",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/error.js": {
-    "mtime": 1796114068.768208,
-    "seen": 1796879517.4867837,
-    "ast_hash": "aa3bdb0b0e5ea375edc65ee8bf398e03",
+    "mtime": 1797936231.5086713,
+    "seen": 1797936299.3468914,
+    "ast_hash": "ad666a0617d2ead8b5d7e0a239ad7826",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/input.js": {
-    "mtime": 1796458422.888152,
-    "seen": 1796458711.8960829,
-    "ast_hash": "85bae8a61c1dc3d435f2cf87d7f0e74e",
+    "mtime": 1797936231.5086713,
+    "seen": 1797936299.3468928,
+    "ast_hash": "4f485a85ecf8bf0970f7d8613e5ab506",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/upload.js": {
-    "mtime": 1796458422.889151,
-    "seen": 1796458711.896084,
-    "ast_hash": "f4b0e68c1a822572fc101184adfc87bb",
+    "mtime": 1797936231.5086713,
+    "seen": 1797936299.346894,
+    "ast_hash": "e244503a32ff0302a70c32e175499068",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/validate.js": {
-    "mtime": 1796458422.889151,
-    "seen": 1796458711.8960855,
-    "ast_hash": "f124bea9b901ce8da1aa7d56e31234d0",
+    "mtime": 1797936231.5086713,
+    "seen": 1797936299.3468952,
+    "ast_hash": "03f4b937d6f20af9afe19d9e35650a50",
     "semantic_hash": ""
   },
   "backend_purepool/src/middleware/workflow-validation.js": {
-    "mtime": 1796458424.382406,
-    "seen": 1796458711.8960865,
-    "ast_hash": "f3c472351dd31ad7ea801d589c0d033d",
+    "mtime": 1797999072.2093904,
+    "seen": 1797999304.972445,
+    "ast_hash": "903e05db385e06757d2c5106aad1a13c",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/accounts.model.js": {
-    "mtime": 1796458424.3879251,
-    "seen": 1796458711.896088,
-    "ast_hash": "f7ee493890182557882c06984eddcc7e",
+    "mtime": 1797936231.5096767,
+    "seen": 1797936299.3468978,
+    "ast_hash": "8445350ce2b4a5027a645d85c07ffa99",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/admin.model.js": {
-    "mtime": 1796458422.8901508,
-    "seen": 1796458711.8960888,
-    "ast_hash": "3c5c0cb046baeec1995818299fb20e66",
+    "mtime": 1797936231.5096767,
+    "seen": 1797936299.3468995,
+    "ast_hash": "061e581d5a1ff4d12a1a9ce5cad6fd89",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/billing.model.js": {
-    "mtime": 1796458422.8901508,
-    "seen": 1796458711.8960898,
-    "ast_hash": "2c59df94d97218c8ef3d480cdf118de8",
+    "mtime": 1797999072.2093904,
+    "seen": 1797999304.9724503,
+    "ast_hash": "20abb16029ee4143652b8dea67387888",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/catalog.model.js": {
-    "mtime": 1796458422.8901508,
-    "seen": 1796458711.896091,
-    "ast_hash": "704fc7ec8170746abe4b732af8eae3a7",
+    "mtime": 1797936231.5096767,
+    "seen": 1797936299.3469017,
+    "ast_hash": "e03d9a2fef5e2cdc8b0be954eb61e1a3",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/index.js": {
-    "mtime": 1796458422.8901508,
-    "seen": 1796458711.896092,
-    "ast_hash": "bf203fccf7df53b14b335e4c3db7d157",
+    "mtime": 1797936231.5096767,
+    "seen": 1797936299.3469028,
+    "ast_hash": "7da258bc4002ee015c2027a3a4c5be30",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/pools.model.js": {
-    "mtime": 1796458422.891152,
-    "seen": 1796458711.896093,
-    "ast_hash": "fb39d20517f42c9f37c0eeec5eef96ff",
+    "mtime": 1797936231.5096767,
+    "seen": 1797936299.346904,
+    "ast_hash": "b16a81d2ce21136c1356123badbe83db",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/requests.model.js": {
-    "mtime": 1796458422.891152,
-    "seen": 1796458711.8960938,
-    "ast_hash": "a7e6398fd247563875dda4f388d89833",
+    "mtime": 1797936231.5106769,
+    "seen": 1797936299.346905,
+    "ast_hash": "d789e6d0560ccea06f9ddcbe8b6bebae",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/sales.model.js": {
-    "mtime": 1796458422.891152,
-    "seen": 1796458711.896095,
-    "ast_hash": "94d92fd024edb5b6e6ceb18a810554cd",
+    "mtime": 1797992787.0179715,
+    "seen": 1797999304.9724612,
+    "ast_hash": "0036374ecc4c276ecd16e7cdcc3c6b78",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/schema.js": {
-    "mtime": 1796458422.892152,
-    "seen": 1796458711.896096,
-    "ast_hash": "5d30109551c886749b4fe64decbec1d2",
+    "mtime": 1797936231.5106769,
+    "seen": 1797936299.3469071,
+    "ast_hash": "17687fde0c19aca9a755f1b20df1bfca",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/support.model.js": {
-    "mtime": 1796458422.892152,
-    "seen": 1796458711.896097,
-    "ast_hash": "1f8519552669f74f5682283b31daccda",
+    "mtime": 1797936231.5106769,
+    "seen": 1797936299.3469086,
+    "ast_hash": "feba84a78b363cf811f6bb7315e316af",
     "semantic_hash": ""
   },
   "backend_purepool/src/models/visits.model.js": {
-    "mtime": 1796458424.391926,
-    "seen": 1796458711.8960984,
-    "ast_hash": "6a23d86a09c1b92fabc8515fa08dc757",
+    "mtime": 1797936231.5106769,
+    "seen": 1797936299.3469098,
+    "ast_hash": "37b64c421b670f6c32b6ef9427ea611e",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/admin.routes.js": {
-    "mtime": 1796458422.892152,
-    "seen": 1796458711.8960993,
-    "ast_hash": "9c91f4d59180194b429ea8106c4c341f",
+    "mtime": 1797936231.5106769,
+    "seen": 1797936299.3469107,
+    "ast_hash": "b7a135adedc7c05f5d6ee50864f2351a",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/auth.routes.js": {
-    "mtime": 1796458424.3954525,
-    "seen": 1796458711.8961,
-    "ast_hash": "e7c85115f8bdaf996f27f490efa4fc34",
+    "mtime": 1797936231.5116768,
+    "seen": 1797936299.346912,
+    "ast_hash": "a642adfcdf1779f38c93cc649e346048",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/billing.routes.js": {
-    "mtime": 1796458422.8931522,
-    "seen": 1796458711.8961015,
-    "ast_hash": "7442292616b27c48a44edc8192710984",
+    "mtime": 1797999099.642574,
+    "seen": 1797999304.9724698,
+    "ast_hash": "04546071a351745ffbabce08b84dfcf4",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/catalog.routes.js": {
-    "mtime": 1796458422.8931522,
-    "seen": 1796458711.8961024,
-    "ast_hash": "a93bdb523eef1828b2e82880b2c29e0c",
+    "mtime": 1797936231.5116768,
+    "seen": 1797936299.3469145,
+    "ast_hash": "1881e271a252bb52797d227731ec795b",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/customers.routes.js": {
-    "mtime": 1796458424.9536412,
-    "seen": 1796458711.8961036,
-    "ast_hash": "5f940acb44bd729990848b06f217d675",
+    "mtime": 1797936231.5116768,
+    "seen": 1797936299.3469157,
+    "ast_hash": "f852edd8580ae7eab99d573e44f10aa9",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/index.js": {
-    "mtime": 1796458422.8931522,
-    "seen": 1796458711.8961048,
-    "ast_hash": "d8341bf5a9c1557873a3d68beb9e562c",
+    "mtime": 1797936231.5116768,
+    "seen": 1797936299.3469172,
+    "ast_hash": "80fe5741300d734d106779bb829d4587",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/pools.routes.js": {
-    "mtime": 1796458422.8931522,
-    "seen": 1796458711.8961058,
-    "ast_hash": "4180d82d158faa814b1f06a40b07d67b",
+    "mtime": 1797936231.5116768,
+    "seen": 1797936299.346918,
+    "ast_hash": "3a1b1af8e88dac7e227ab9306286c9a9",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/requests.routes.js": {
-    "mtime": 1796458422.8941524,
-    "seen": 1796458711.8961067,
-    "ast_hash": "cd886787a2d910caafcbc8166817e562",
+    "mtime": 1797936231.5116768,
+    "seen": 1797936299.3469195,
+    "ast_hash": "23145fb2e9ddfa9c674016f4a0da5801",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/sales.routes.js": {
-    "mtime": 1796458422.8941524,
-    "seen": 1796458711.8961077,
-    "ast_hash": "14cf1e022bcb2effacd69b2ef97e77e6",
+    "mtime": 1797936231.512677,
+    "seen": 1797936299.3469205,
+    "ast_hash": "0190d083cfca0ca3db41837d06afe095",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/shared.js": {
-    "mtime": 1796458422.8941524,
-    "seen": 1796458711.8961089,
-    "ast_hash": "f634f02faa016796302de2d318b72d99",
+    "mtime": 1797936231.512677,
+    "seen": 1797936299.3469214,
+    "ast_hash": "5122683ec98b23aa7944b5368c62c24a",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/support.routes.js": {
-    "mtime": 1796458422.8941524,
-    "seen": 1796458711.89611,
-    "ast_hash": "4c852afd90e69c74ffd69fcbd7cd534a",
+    "mtime": 1797936231.512677,
+    "seen": 1797936299.346923,
+    "ast_hash": "9d7457eba0125d0c0adc9fd7904e04d6",
     "semantic_hash": ""
   },
   "backend_purepool/src/routes/visits.routes.js": {
-    "mtime": 1796458424.954643,
-    "seen": 1796458711.896111,
-    "ast_hash": "ff04464fe9d660db5e1490bef1631240",
+    "mtime": 1797936231.512677,
+    "seen": 1797936299.3469248,
+    "ast_hash": "a00ec3927ddb38d006423fc8d7e4f3eb",
     "semantic_hash": ""
   },
   "backend_purepool/src/server.js": {
-    "mtime": 1796114068.9297488,
-    "seen": 1796879517.4868565,
-    "ast_hash": "47788915e3dec9af7d283b033b87c97c",
+    "mtime": 1797936231.5061657,
+    "seen": 1797936299.3469257,
+    "ast_hash": "caaaa16ce306fe1d4ce52c1c42cb55b8",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/activation.service.js": {
-    "mtime": 1796458422.8951519,
-    "seen": 1796458711.8961132,
-    "ast_hash": "90702b20ae4e065f2b9aa0a6bac1562d",
+    "mtime": 1797992689.2233272,
+    "seen": 1797999304.9724839,
+    "ast_hash": "e7f772f5406b111b2bdb882e66c19603",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/admin.service.js": {
-    "mtime": 1796458422.895656,
-    "seen": 1796458711.896114,
-    "ast_hash": "d00a4ed820e687d792f7d9ebf0711dc9",
+    "mtime": 1797820831.8759396,
+    "seen": 1797935608.922784,
+    "ast_hash": "15ac0eae8e3701f715993ff234af683e",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/auth.service.js": {
-    "mtime": 1796458424.9556415,
-    "seen": 1796458711.8961155,
-    "ast_hash": "e9a3176c9da262bd6ac22b0f57f13a16",
+    "mtime": 1797820831.9299395,
+    "seen": 1797935608.9227867,
+    "ast_hash": "a4646c7793c2a8c47b59897e76debc53",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/auto-assignment.service.js": {
-    "mtime": 1796458422.895656,
-    "seen": 1796458711.8961165,
-    "ast_hash": "62d3dfe0bdfaf23d60738e394b23fd24",
+    "mtime": 1797820831.9439428,
+    "seen": 1797935608.9227889,
+    "ast_hash": "2bc518748cfd50125734a7763bb483d6",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/billing.service.js": {
-    "mtime": 1796458422.8966606,
-    "seen": 1796458711.8961174,
-    "ast_hash": "514d6d0c2c7478e89ce7cc44cee3841c",
+    "mtime": 1797999092.83989,
+    "seen": 1797999304.9724886,
+    "ast_hash": "1139638aeb55d82294812fe78a83b84d",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/catalog.service.js": {
-    "mtime": 1796458422.8966606,
-    "seen": 1796458711.8961186,
-    "ast_hash": "b80dc169e4917072c821b54a022f5b6e",
+    "mtime": 1797992696.3352058,
+    "seen": 1797999304.9724898,
+    "ast_hash": "2b231aee8be8c129cae1fcb32977491d",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/customers.service.js": {
-    "mtime": 1796458856.2566347,
-    "seen": 1796458878.5791657,
-    "ast_hash": "9fc27f955064cc58143ac21d14cc9249",
+    "mtime": 1797936231.5136771,
+    "seen": 1797936299.3469343,
+    "ast_hash": "e3652cfa1a0ac5cfa00b9b412ba6e742",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/housekeeping.service.js": {
-    "mtime": 1796458422.897676,
-    "seen": 1796458711.8961208,
-    "ast_hash": "bbca5cc9e6704b221c5f9307703e46f7",
+    "mtime": 1797820832.0255513,
+    "seen": 1797935608.9228,
+    "ast_hash": "9442eb8af3fc1d0e6448cc359e3cb4f1",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/pools.service.js": {
-    "mtime": 1796458422.897676,
-    "seen": 1796458711.8961217,
-    "ast_hash": "d9462eb14734d5aa00986e536cd81638",
+    "mtime": 1797992831.4509518,
+    "seen": 1797999304.9724996,
+    "ast_hash": "078fe15401cb49d5b82faa717eea05d7",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/providers/mail.js": {
-    "mtime": 1796549445.8294244,
-    "seen": 1796549483.59627,
-    "ast_hash": "c0de1213f62023781b2e793b4135209b",
+    "mtime": 1797936231.5166752,
+    "seen": 1797936299.3469415,
+    "ast_hash": "9e6475aacef72a8ae08a304a2b6ac719",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/providers/stripe.js": {
-    "mtime": 1796458422.898667,
-    "seen": 1796458711.8961241,
-    "ast_hash": "551defd80d1561d15e1100bea37653bc",
+    "mtime": 1797936231.5166752,
+    "seen": 1797936299.3469427,
+    "ast_hash": "072abd0d980628627f658dc69e2a40f5",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/requests.service.js": {
-    "mtime": 1796458422.898667,
-    "seen": 1796458711.896125,
-    "ast_hash": "655bf4f637105e60edbc3e607a7a076b",
+    "mtime": 1797936215.231911,
+    "seen": 1797936299.3469439,
+    "ast_hash": "d96c438e6d7ad615cccae43135098616",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/sales.service.js": {
-    "mtime": 1796461454.2682292,
-    "seen": 1796461613.2356968,
-    "ast_hash": "954a2703e5c4c91c58d0ea3fac221040",
+    "mtime": 1797992831.5310516,
+    "seen": 1797999304.9725049,
+    "ast_hash": "1f2c7cc49b70aadea77b0e78145d1179",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/scheduling.service.js": {
-    "mtime": 1796458422.8996654,
-    "seen": 1796458711.8961272,
-    "ast_hash": "3936251a7f86ecb9b58c04bfc9e10499",
+    "mtime": 1797936231.5136771,
+    "seen": 1797936299.3469458,
+    "ast_hash": "5ce5e2b84f31c7a562664890e02058d9",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/settlement.service.js": {
-    "mtime": 1796458422.8996654,
-    "seen": 1796458711.8961284,
-    "ast_hash": "ba8fa79733c96c71c4d3fabb3ff51926",
+    "mtime": 1797820832.1330726,
+    "seen": 1797935608.9228137,
+    "ast_hash": "0d7fdf2d403dabc91f5a4cf3923f5557",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/access.js": {
-    "mtime": 1796458422.9006648,
-    "seen": 1796458711.8961298,
-    "ast_hash": "76fe8646c9b51316735751bb64437375",
+    "mtime": 1797820731.1117446,
+    "seen": 1797935608.9228158,
+    "ast_hash": "6a1867664aa8aa55f9e794d8dae0b13c",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/activity.js": {
-    "mtime": 1796458422.9006648,
-    "seen": 1796458711.8961308,
-    "ast_hash": "e3f113b7e04c5e8c233aa45d31cd6a4b",
+    "mtime": 1797820731.1197443,
+    "seen": 1797935608.922817,
+    "ast_hash": "9cabe0d4d07758d1b248db422a805b4f",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/list.js": {
-    "mtime": 1796458422.9006648,
-    "seen": 1796458711.8961318,
-    "ast_hash": "5c27cf7299a7cc8652694c59b7756db0",
+    "mtime": 1797820731.139748,
+    "seen": 1797935608.9228246,
+    "ast_hash": "303e43f190c6331edc8216903ea4a41d",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/policy.js": {
-    "mtime": 1796458422.9016647,
-    "seen": 1796458711.896133,
-    "ast_hash": "8b5eee99d289dfa7cd915ad66354021e",
+    "mtime": 1797999167.043768,
+    "seen": 1797999304.9725149,
+    "ast_hash": "a52432819aadd2e8f11aff90a2ae1a4b",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/sequence.js": {
-    "mtime": 1796458422.9016647,
-    "seen": 1796458711.896134,
-    "ast_hash": "bba0883c7b10a6087e41f09971c96271",
+    "mtime": 1797820731.1608944,
+    "seen": 1797935608.922828,
+    "ast_hash": "6447d0c7d8aeb7eb644de0dbac480b2e",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/shared/water.js": {
-    "mtime": 1796458422.9016647,
-    "seen": 1796458711.8961349,
-    "ast_hash": "3a4c20dca4d3a1b913f67763d895c1b9",
+    "mtime": 1797820731.1760573,
+    "seen": 1797935608.9228308,
+    "ast_hash": "54d523cb655f0183bcfafcca1234d9c6",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/support.service.js": {
-    "mtime": 1796458424.9579043,
-    "seen": 1796458711.896136,
-    "ast_hash": "d77e83025a4ede50dc535d82a8bfca5d",
+    "mtime": 1797820832.155585,
+    "seen": 1797935608.922832,
+    "ast_hash": "098bf1485d5d5946e2e031390b818f6b",
     "semantic_hash": ""
   },
   "backend_purepool/src/services/visits.service.js": {
-    "mtime": 1796114069.2998288,
-    "seen": 1796879517.4869156,
-    "ast_hash": "d3e22d1dfd651dca6561f75207ea94b6",
+    "mtime": 1797992831.633368,
+    "seen": 1797999304.9725227,
+    "ast_hash": "83ada907372b69926b3af8d902fb9fb0",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/api-response.js": {
-    "mtime": 1796458422.9026651,
-    "seen": 1796458711.896138,
-    "ast_hash": "d784d36a0431cbdc317953f851e0745f",
+    "mtime": 1797936231.5146768,
+    "seen": 1797936299.3469625,
+    "ast_hash": "4472ca3f86ea52d343e4ac613f1b4cfc",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/async-handler.js": {
-    "mtime": 1796458422.9026651,
-    "seen": 1796458711.896139,
-    "ast_hash": "0122dc933f98e61fb2e01caf5be5656f",
+    "mtime": 1797936231.5146768,
+    "seen": 1797936299.3469636,
+    "ast_hash": "6b3a2dedea22c3efebac38ed19bdf206",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/controller.js": {
-    "mtime": 1796458422.9036653,
-    "seen": 1796458711.8961403,
-    "ast_hash": "905618507eb7b49117e015107d270452",
+    "mtime": 1797936231.5156765,
+    "seen": 1797936299.346965,
+    "ast_hash": "fc446f8ea093e84210ee67db483d38a5",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/crypto.js": {
-    "mtime": 1796458422.9036653,
-    "seen": 1796458711.8961413,
-    "ast_hash": "d15a77937eeef691128dd8a8ec45da21",
+    "mtime": 1797936231.5156765,
+    "seen": 1797936299.346966,
+    "ast_hash": "d9628de03245bbab073cccf11d0ddfea",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/files.js": {
-    "mtime": 1796458422.9036653,
-    "seen": 1796458711.8961425,
-    "ast_hash": "50ae4ac1f4d5d252486961db7822b92f",
+    "mtime": 1797936231.5156765,
+    "seen": 1797936299.3469672,
+    "ast_hash": "5f75207f330720db05cd151c3cd296dd",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/money.js": {
-    "mtime": 1796458422.9036653,
-    "seen": 1796458711.8961437,
-    "ast_hash": "366fb93705112cd555348e684de5661b",
+    "mtime": 1797936231.5156765,
+    "seen": 1797936299.3469687,
+    "ast_hash": "cd3e0b2eb13b05a63ea336940bcd285d",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/object.js": {
-    "mtime": 1796458422.9036653,
-    "seen": 1796458711.8961449,
-    "ast_hash": "030a5adf1831cd44169a49eefd6ee978",
+    "mtime": 1797936231.5156765,
+    "seen": 1797936299.3469698,
+    "ast_hash": "ccb8f35e943189cfe123ebc389e5e96d",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/pagination.js": {
-    "mtime": 1796458422.9046655,
-    "seen": 1796458711.896146,
-    "ast_hash": "c885075cac2a49a0f1b43e7f613d23b4",
+    "mtime": 1797936231.5156765,
+    "seen": 1797936299.3469708,
+    "ast_hash": "7776ad70435edca88cfe32dae1c8779b",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/pdf.js": {
-    "mtime": 1796458422.9046655,
-    "seen": 1796458711.8961473,
-    "ast_hash": "930b79dbb0e094635921bd5f9cffdfd3",
+    "mtime": 1797936231.5156765,
+    "seen": 1797936299.3469741,
+    "ast_hash": "eabf6bac7fb6dd7da736960e2266e71d",
     "semantic_hash": ""
   },
   "backend_purepool/src/utils/time.js": {
-    "mtime": 1796458422.9046655,
-    "seen": 1796458711.8961482,
-    "ast_hash": "325b914acebf2fd414a59520a6efd5ea",
+    "mtime": 1797936231.5166752,
+    "seen": 1797936299.3469756,
+    "ast_hash": "d689b459d12c6b0e507ae5f1b1ae3e64",
     "semantic_hash": ""
   },
   "backend_purepool/tests/auto-assignment.test.js": {
-    "mtime": 1796458422.9046655,
-    "seen": 1796458711.896149,
-    "ast_hash": "0ab2634f8ab30a9007194962d84884ac",
+    "mtime": 1797822549.4853594,
+    "seen": 1797935608.922856,
+    "ast_hash": "02447ca56bbf23651fc1438d49e7df3e",
     "semantic_hash": ""
   },
   "backend_purepool/tests/design-flows.test.js": {
-    "mtime": 1796461454.2682292,
-    "seen": 1796461613.2357266,
-    "ast_hash": "a67811bd8e40a2baf67d1a9cbd19c084",
+    "mtime": 1797822548.458351,
+    "seen": 1797935608.9228594,
+    "ast_hash": "c98a27b817ae1ca756025ff27b055c38",
     "semantic_hash": ""
   },
   "backend_purepool/tests/designer-business-rules.test.js": {
-    "mtime": 1796458422.9056654,
-    "seen": 1796458711.8961527,
-    "ast_hash": "3974e8293e24079b0fd2ab837b2118fc",
+    "mtime": 1797936231.517675,
+    "seen": 1797936299.3469841,
+    "ast_hash": "37fa6f9849910a01919981cf2613a487",
     "semantic_hash": ""
   },
   "backend_purepool/tests/files.test.js": {
-    "mtime": 1796458422.9056654,
-    "seen": 1796458711.8961537,
-    "ast_hash": "82843feb0202a941cb485d05911e29f5",
+    "mtime": 1797936231.517675,
+    "seen": 1797936299.346985,
+    "ast_hash": "d9631ab89355f1861d68fab677bacba4",
     "semantic_hash": ""
   },
   "backend_purepool/tests/fixtures/model-schemas.json": {
-    "mtime": 1796458424.9589045,
-    "seen": 1796458711.8961549,
-    "ast_hash": "d5b5af9a398f991957e42ca6128e64c1",
+    "mtime": 1797992913.7996256,
+    "seen": 1797999304.972553,
+    "ast_hash": "7772711cebfe52a30cbd708157d5d6be",
     "semantic_hash": ""
   },
   "backend_purepool/tests/helpers/schema-snapshot.js": {
-    "mtime": 1796458422.906983,
-    "seen": 1796458711.8961558,
-    "ast_hash": "a8b96041656538c20340a22b6578a6d0",
+    "mtime": 1797936231.517675,
+    "seen": 1797936299.346989,
+    "ast_hash": "76546fc23b3ffb0ca40dcfb372dd5cd0",
     "semantic_hash": ""
   },
   "backend_purepool/tests/helpers/source.js": {
-    "mtime": 1796458422.906983,
-    "seen": 1796458711.8961568,
-    "ast_hash": "961ce60a6f6e7bf56e64807c67b5a3ec",
+    "mtime": 1797936231.5191784,
+    "seen": 1797936299.3469899,
+    "ast_hash": "ecd06fee9a94fb2c1f38b71d51a2835b",
     "semantic_hash": ""
   },
   "backend_purepool/tests/import-graph.test.js": {
-    "mtime": 1796458422.906983,
-    "seen": 1796458711.8961577,
-    "ast_hash": "b729557391ed36cde702c250acd49fc7",
+    "mtime": 1797936231.517675,
+    "seen": 1797936299.3469906,
+    "ast_hash": "2a618519133d5a45682f15c27f0fcaa3",
     "semantic_hash": ""
   },
   "backend_purepool/tests/mvc.test.js": {
-    "mtime": 1796458422.906983,
-    "seen": 1796458711.896159,
-    "ast_hash": "f640b66f296e39ceb2c9478b16892c88",
+    "mtime": 1797936231.517675,
+    "seen": 1797936299.3469915,
+    "ast_hash": "5408e4ec6ca8b51dce045ab7b4942d8f",
     "semantic_hash": ""
   },
   "backend_purepool/tests/runtime.test.js": {
-    "mtime": 1796458424.959904,
-    "seen": 1796458711.89616,
-    "ast_hash": "caac233d0761230823136d2af8e02be8",
+    "mtime": 1797822549.6408968,
+    "seen": 1797935608.9228785,
+    "ast_hash": "df0b3b6360bd78249618e461e2a4a5f7",
     "semantic_hash": ""
   },
   "backend_purepool/tests/syntax-and-routes.test.js": {
-    "mtime": 1796458422.9079828,
-    "seen": 1796458711.896161,
-    "ast_hash": "690dade4d6cf1e0ad4bd37670dc6c050",
+    "mtime": 1797936231.517675,
+    "seen": 1797936299.3469954,
+    "ast_hash": "4f6606ebcd9e0481e482cd60d9459165",
     "semantic_hash": ""
   },
   "backend_purepool/tests/time.test.js": {
-    "mtime": 1796458422.9079828,
-    "seen": 1796458711.8961618,
-    "ast_hash": "014d5fece46dfb955a1f1f1d9baa8ecd",
+    "mtime": 1797936231.517675,
+    "seen": 1797936299.3469965,
+    "ast_hash": "fc0af237fa2ad68b3b9bd3059d6930b8",
     "semantic_hash": ""
   },
   "project-docs/04-architecture/api-spec.yaml": {
-    "mtime": 1796460976.5468843,
-    "seen": 1796460996.1895094,
-    "ast_hash": "3becf3b4188510c705071540ddde2b4a",
+    "mtime": 1797938103.08293,
+    "seen": 1797999304.972569,
+    "ast_hash": "a8b2667928ac13112275652e6502da1c",
     "semantic_hash": ""
   },
   "project-docs/scripts/browser-tests/admin-f00.mjs": {
@@ -3558,9 +3558,9 @@
     "semantic_hash": ""
   },
   "project-docs/scripts/gen_contract.py": {
-    "mtime": 1796446385.9288971,
-    "seen": 1796446449.7750502,
-    "ast_hash": "4a3424b0ecb9df4cdc7eee2884abcaba",
+    "mtime": 1797938102.4562862,
+    "seen": 1797999304.972598,
+    "ast_hash": "305586a79fe377538ebeef2a8112f563",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/api.type.ts": {
@@ -3570,9 +3570,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/utils/apiFiles.ts": {
-    "mtime": 1795406942.0582304,
-    "seen": 1795413472.488533,
-    "ast_hash": "6e8f940adbd36abea6f9785f30fcee26",
+    "mtime": 1797936278.437881,
+    "seen": 1797936299.3473582,
+    "ast_hash": "5140cf96f4115538d27ce1dfb268515b",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/utils/authStorage.ts": {
@@ -3696,9 +3696,9 @@
     "semantic_hash": ""
   },
   "project-docs/00-INDEX.md": {
-    "mtime": 1796008092.3447542,
-    "seen": 1796008097.091587,
-    "ast_hash": "048c64604f35c6b96baeca39cf3cd042",
+    "mtime": 1797821072.1659458,
+    "seen": 1797935608.924375,
+    "ast_hash": "1017904cf0abed91e653c40a2bce4580",
     "semantic_hash": ""
   },
   "project-docs/01-discovery/glossary.md": {
@@ -3708,15 +3708,15 @@
     "semantic_hash": ""
   },
   "project-docs/01-discovery/notes.md": {
-    "mtime": 1795406408.108716,
-    "seen": 1795413472.488907,
-    "ast_hash": "79db7c94b249486c4f64103a76267f89",
+    "mtime": 1797998877.746371,
+    "seen": 1797999304.9738727,
+    "ast_hash": "690498dedd7c968369928a7b311007c7",
     "semantic_hash": ""
   },
   "project-docs/01-discovery/qa.md": {
-    "mtime": 1796280155.940745,
-    "seen": 1796280169.2800164,
-    "ast_hash": "cb6e9c252bfcc1a6dde13322f71ee2cf",
+    "mtime": 1797998877.6831627,
+    "seen": 1797999304.973874,
+    "ast_hash": "cbf2a988e1816e86d8b01afb08352666",
     "semantic_hash": ""
   },
   "project-docs/02-product/journeys.md": {
@@ -3798,9 +3798,9 @@
     "semantic_hash": ""
   },
   "project-docs/04-architecture/system-architecture.md": {
-    "mtime": 1796008092.3447542,
-    "seen": 1796008097.0916102,
-    "ast_hash": "96f4a693acc19349fc412229bb399b01",
+    "mtime": 1797992268.8888707,
+    "seen": 1797999304.9739013,
+    "ast_hash": "04fd48c99e6f3c8114d909332958a226",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/blockers.md": {
@@ -3810,15 +3810,15 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/changelog.md": {
-    "mtime": 1796883220.1408641,
-    "seen": 1796883228.9268708,
-    "ast_hash": "f176d09cba7565e3efda0acef904e591",
+    "mtime": 1797997522.8020349,
+    "seen": 1797999304.9739048,
+    "ast_hash": "5732fe65e9900796bb22ff64f44cfeae",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/endpoints.md": {
-    "mtime": 1796460976.2971249,
-    "seen": 1796460996.1911457,
-    "ast_hash": "1bf147ea36e4a3612a5e122ca6c0d863",
+    "mtime": 1797938102.8454852,
+    "seen": 1797999304.9739072,
+    "ast_hash": "62c89ddf7de566490781ca0fab1ac3e5",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/implementation-plan.md": {
@@ -4206,9 +4206,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/lib/apiRequest.ts": {
-    "mtime": 1795429407.015736,
-    "seen": 1795429413.984839,
-    "ast_hash": "312d1cac7d17180b61675a0a5ad1a9f7",
+    "mtime": 1797936953.7888386,
+    "seen": 1797999304.9733462,
+    "ast_hash": "84117b9b610dd20120546bdc4c87ce3d",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/service/UploadService/UploadServiceApi.ts": {
@@ -4332,33 +4332,33 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/pendingCharges/pendingChargesApi.ts": {
-    "mtime": 1795489283.0852847,
-    "seen": 1795489290.8116684,
-    "ast_hash": "be979c69099bc98acb80809d21040e56",
+    "mtime": 1797999249.0403516,
+    "seen": 1797999304.9729242,
+    "ast_hash": "246b7b5d697aa294415a5e4e88c00648",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/PendingCharges/ReviewPendingChargeModal.tsx": {
-    "mtime": 1796468361.8252826,
-    "seen": 1796468392.2363076,
-    "ast_hash": "b802f743ff272761c8daa00527c8ce1a",
+    "mtime": 1797999221.617112,
+    "seen": 1797999304.9726655,
+    "ast_hash": "19f8f3d3d2ffce68827122cd2cf13656",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/PendingCharges/PendingChargesPage.tsx": {
-    "mtime": 1796468361.8595648,
-    "seen": 1796468392.2364855,
-    "ast_hash": "8261db1e67c8605e5b442881793b30f4",
+    "mtime": 1797999296.749764,
+    "seen": 1797999304.9728782,
+    "ast_hash": "67a1a60a0d59eabc4c20f1bd29a84224",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/visit.type.ts": {
-    "mtime": 1796289372.5831985,
-    "seen": 1796289652.3657854,
-    "ast_hash": "da1ad2877cc61c090f362e099de50047",
+    "mtime": 1797936658.7538855,
+    "seen": 1797936742.1006117,
+    "ast_hash": "5f12604242d9544dcbbaa20a1f5765ac",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/visits/visitsApi.ts": {
-    "mtime": 1795942728.718226,
-    "seen": 1795942808.199141,
-    "ast_hash": "22281df5a49e91a5355c63a5b18ddab5",
+    "mtime": 1797936658.7608852,
+    "seen": 1797936742.1005793,
+    "ast_hash": "25885a349107f0a64384541bbaf907ba",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Schedule/visitHelpers.ts": {
@@ -4374,9 +4374,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Requests/AssignJobModal.tsx": {
-    "mtime": 1795493105.4980376,
-    "seen": 1795493109.8433673,
-    "ast_hash": "2faf320d9e8579e140bb85ff0da66ff4",
+    "mtime": 1797820884.0288336,
+    "seen": 1797935608.9230204,
+    "ast_hash": "0d0b6a5a09709823486c93ddd9dd4894",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Customers/SetUpScheduleModal.tsx": {
@@ -4398,9 +4398,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Emergency/DispatchTechnicianModal.tsx": {
-    "mtime": 1796529851.104537,
-    "seen": 1796529859.8779573,
-    "ast_hash": "3436b0020e769c533e84174662ad4e6e",
+    "mtime": 1797820884.0288336,
+    "seen": 1797935608.922961,
+    "ast_hash": "b7fcd1c221a207302dd3177f5830164b",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_website/src/components/service-request/ServiceRequestDetailModal.tsx": {
@@ -4434,9 +4434,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/administration.type.ts": {
-    "mtime": 1795496301.5256443,
-    "seen": 1795496307.3388102,
-    "ast_hash": "96d53648681965cd1447e81dfffb43b7",
+    "mtime": 1797936771.9838603,
+    "seen": 1797936817.7902095,
+    "ast_hash": "fada02cd30c476d5d72f7a527bdac83b",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Shared/liveBadges.ts": {
@@ -4452,9 +4452,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Administration/PolicyCard.tsx": {
-    "mtime": 1795496781.221446,
-    "seen": 1795496785.475923,
-    "ast_hash": "f20bf4aa7f7dbccf0524d5c4fdf885a3",
+    "mtime": 1797820884.0298321,
+    "seen": 1797935608.9229267,
+    "ast_hash": "3804f1b88faf40b35894b71eb727b924",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Administration/ChemicalAllowancePolicyCard.tsx": {
@@ -4464,9 +4464,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Administration/BusinessPoliciesTab.tsx": {
-    "mtime": 1795496718.7638755,
-    "seen": 1795496724.1549766,
-    "ast_hash": "4fbf2401ca558e31135d9f44e7489297",
+    "mtime": 1797936771.9838603,
+    "seen": 1797936817.789902,
+    "ast_hash": "70166015e8d3146d943e9051e785f049",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Administration/AuditLogTab.tsx": {
@@ -4482,27 +4482,27 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/redux/features/leads/leadsApi.ts": {
-    "mtime": 1795497652.2755911,
-    "seen": 1795497657.6539462,
-    "ast_hash": "2bdbfdf539f1b43021150164b0ee1fa2",
+    "mtime": 1797936348.5893834,
+    "seen": 1797936394.217497,
+    "ast_hash": "eae6b9ca6c3f10bd59d92e916de7c315",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/types/leads.type.ts": {
-    "mtime": 1795497652.1675422,
-    "seen": 1795497657.653982,
-    "ast_hash": "29d07b7b010bb9e5abc07b1a7ee3997e",
+    "mtime": 1797936278.4368813,
+    "seen": 1797936299.3473406,
+    "ast_hash": "f378ffe28fedfc0f042852642b5ab1c6",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Leads/LeadDetailModal.tsx": {
-    "mtime": 1795942934.7362504,
-    "seen": 1795942998.3027012,
-    "ast_hash": "a9fa70899f4c3cc789435583de20c14e",
+    "mtime": 1797936278.437881,
+    "seen": 1797936299.347065,
+    "ast_hash": "5687d3a566bff6e2ddcb0ea3f5b8d734",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/pages/NewCustomers/Leads/LeadsPage.tsx": {
-    "mtime": 1795942934.7352498,
-    "seen": 1795942998.3028827,
-    "ast_hash": "3f08846a390df1138ebc4f38302d8897",
+    "mtime": 1797936316.2489226,
+    "seen": 1797936394.2174633,
+    "ast_hash": "51d8b93080c3b531904c096c571c5d79",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/need-to-discussion.md": {
@@ -4517,1174 +4517,10 @@
     "ast_hash": "147ef36e47d9bd3aa89bb9d48b7c0f7f",
     "semantic_hash": ""
   },
-  "app-template/app.json": {
-    "mtime": 1795861025.1255343,
-    "seen": 1795863532.3746629,
-    "ast_hash": "ddf7b7ac11c1196a7e7f5639e9ad760d",
-    "semantic_hash": ""
-  },
-  "app-template/eas.json": {
-    "mtime": 1795861025.1849449,
-    "seen": 1795863532.3746653,
-    "ast_hash": "dc0fd20b56ed2116bc36bd28ef2e9f7a",
-    "semantic_hash": ""
-  },
-  "app-template/package.json": {
-    "mtime": 1795861606.1646295,
-    "seen": 1795863532.3746665,
-    "ast_hash": "a55ad884bf3f213cead1caa0a0044414",
-    "semantic_hash": ""
-  },
-  "app-template/src/api/authApi.ts": {
-    "mtime": 1795861774.477015,
-    "seen": 1795863532.3746674,
-    "ast_hash": "7240f8e21cd1b5e1b6dda3121f1889d8",
-    "semantic_hash": ""
-  },
-  "app-template/src/api/baseApi.ts": {
-    "mtime": 1795861774.8776271,
-    "seen": 1795863532.3746693,
-    "ast_hash": "f9a250ea0fd641fb1ef4ba09c90e2fd5",
-    "semantic_hash": ""
-  },
-  "app-template/src/api/endpoints.ts": {
-    "mtime": 1795861773.329061,
-    "seen": 1795863532.3746703,
-    "ast_hash": "8ea323353aa14619b15927097e974b15",
-    "semantic_hash": ""
-  },
-  "app-template/src/api/notificationApi.ts": {
-    "mtime": 1795861774.751454,
-    "seen": 1795863532.3746715,
-    "ast_hash": "87ba05c983c773a97b1aadc5db14572a",
-    "semantic_hash": ""
-  },
-  "app-template/src/api/pagesApi.ts": {
-    "mtime": 1795861774.599054,
-    "seen": 1795863532.374673,
-    "ast_hash": "ccbeb94138a912c86474ae1efed6eb3c",
-    "semantic_hash": ""
-  },
-  "app-template/src/api/session.ts": {
-    "mtime": 1795861774.2089813,
-    "seen": 1795863532.374674,
-    "ast_hash": "1cc61b1c0b2a7b8e645947dff782470e",
-    "semantic_hash": ""
-  },
-  "app-template/src/api/types.ts": {
-    "mtime": 1795861773.5880835,
-    "seen": 1795863532.3746758,
-    "ast_hash": "0f435330327c739821fe8fc64ddf6844",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(account)/_layout.tsx": {
-    "mtime": 1795861297.6258388,
-    "seen": 1795863532.374677,
-    "ast_hash": "7879fe1ee56270af83ac3146c614659c",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(account)/about.tsx": {
-    "mtime": 1795861298.1311207,
-    "seen": 1795863532.3746786,
-    "ast_hash": "092f0db5440f988e5d6d470f0b211a51",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(account)/account-settings.tsx": {
-    "mtime": 1795861297.9935935,
-    "seen": 1795863532.3746798,
-    "ast_hash": "7272d41aa590e109157f2eb2d87e702a",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(account)/change-password.tsx": {
-    "mtime": 1795861810.7368772,
-    "seen": 1795863532.3746808,
-    "ast_hash": "62ec8c5474e693ca7b3e3eba5089c4d6",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(account)/edit-profile.tsx": {
-    "mtime": 1795861297.7483723,
-    "seen": 1795863532.3746822,
-    "ast_hash": "4057a778f4075f221978db23ff0ca9cd",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(account)/privacy-policy.tsx": {
-    "mtime": 1795861298.2361405,
-    "seen": 1795863532.3746831,
-    "ast_hash": "8ab49e935eb3127649bb6b51e3fbcb67",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(account)/terms.tsx": {
-    "mtime": 1795861298.3479488,
-    "seen": 1795863532.3746843,
-    "ast_hash": "e3c68099dd96dd0f3e018d99e1150a72",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(auth)/_layout.tsx": {
-    "mtime": 1795861246.1674416,
-    "seen": 1795863532.3746858,
-    "ast_hash": "05382c7875573da7eca52b9db67d50ae",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(auth)/email-verify.tsx": {
-    "mtime": 1795861246.5209618,
-    "seen": 1795863532.3746867,
-    "ast_hash": "32bd1a452b90e99a869b12d4b8280a7d",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(auth)/login.tsx": {
-    "mtime": 1795861808.2973266,
-    "seen": 1795863532.3746877,
-    "ast_hash": "78ad61eae14a0c3717b1806e9f423b6c",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(auth)/otp-verify.tsx": {
-    "mtime": 1795861809.489511,
-    "seen": 1795863532.374689,
-    "ast_hash": "6aeb2f9f16350354c566afc07f7134e2",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(auth)/profile-setup.tsx": {
-    "mtime": 1795861246.8884592,
-    "seen": 1795863532.3746898,
-    "ast_hash": "c497c9c6388782128b21f97eb83a7757",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(auth)/register.tsx": {
-    "mtime": 1795861809.2298274,
-    "seen": 1795863532.3746912,
-    "ast_hash": "9337d03893cfdee26f82c8d7d73a4b10",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(auth)/reset-password.tsx": {
-    "mtime": 1795861810.4635873,
-    "seen": 1795863532.3746924,
-    "ast_hash": "f1fd29126bc62257d3bb35f796e698f5",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(splash-screen)/_layout.tsx": {
-    "mtime": 1795861245.974994,
-    "seen": 1795863532.3746936,
-    "ast_hash": "571008a903b1c4376681833d8e674aeb",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(splash-screen)/index.tsx": {
-    "mtime": 1795861246.0469778,
-    "seen": 1795863532.3746946,
-    "ast_hash": "11bf725b296bb5b7c4c4f2342e81db18",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(tabs)/_layout.tsx": {
-    "mtime": 1795861297.0108488,
-    "seen": 1795863532.3746958,
-    "ast_hash": "9d740268d0c1b707339cf73f3eb76c51",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(tabs)/explore.tsx": {
-    "mtime": 1795861297.2733626,
-    "seen": 1795863532.374697,
-    "ast_hash": "b90a7d6b917a65f2dfcdb657987af092",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(tabs)/index.tsx": {
-    "mtime": 1795861297.1516583,
-    "seen": 1795863532.374698,
-    "ast_hash": "dd98ad1552e8f0586d2f5ff5619de6cb",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(tabs)/notifications.tsx": {
-    "mtime": 1795861812.2592492,
-    "seen": 1795863532.374699,
-    "ast_hash": "b5485c336ef9c00b11788a292708e14a",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/(tabs)/profile.tsx": {
-    "mtime": 1795861297.5106938,
-    "seen": 1795863532.3747,
-    "ast_hash": "0dc5f8aa13ab2fdfc114bc6bc34665a3",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/+not-found.tsx": {
-    "mtime": 1795861245.8563375,
-    "seen": 1795863532.3747008,
-    "ast_hash": "75f2f6beec8bb5b32b8446cf90a6d5d3",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/_layout.tsx": {
-    "mtime": 1795861245.6022048,
-    "seen": 1795863532.3747017,
-    "ast_hash": "88efb643d60037e34759c0656f2e6e1a",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/details/[id].tsx": {
-    "mtime": 1795861298.4699926,
-    "seen": 1795863532.3747032,
-    "ast_hash": "b1342a69ad8e9fa156842f0faceaab0c",
-    "semantic_hash": ""
-  },
-  "app-template/src/app/index.tsx": {
-    "mtime": 1795861245.7447307,
-    "seen": 1795863532.3747044,
-    "ast_hash": "a580fcff729b6d69b697d70767c530da",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/navigation/CustomTabBar.tsx": {
-    "mtime": 1795861528.49176,
-    "seen": 1795863532.3747053,
-    "ast_hash": "2d3a2a69e9c5e2b23fb91ca6d0a2924d",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/notification/NotificationCard.tsx": {
-    "mtime": 1795861811.433069,
-    "seen": 1795863532.3747065,
-    "ast_hash": "1380544306c905bd648adfeea8363e99",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/AppText.tsx": {
-    "mtime": 1795861141.0793674,
-    "seen": 1795863532.3747075,
-    "ast_hash": "6b04b71f027028d92afd8e74d227a0f9",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/AuthShell.tsx": {
-    "mtime": 1795861141.8040557,
-    "seen": 1795863532.3747084,
-    "ast_hash": "8fc3542d3a9c4cd301eda545967a97c4",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/Avatar.tsx": {
-    "mtime": 1795861181.8674433,
-    "seen": 1795863532.3747098,
-    "ast_hash": "c7f8eb79c98ec62f6eb74d9961ce2542",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/Button.tsx": {
-    "mtime": 1795861141.512714,
-    "seen": 1795863532.3747108,
-    "ast_hash": "cfb91c2dd8a29ceb8761b2d6e4cd11da",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/ConfirmModal.tsx": {
-    "mtime": 1795861181.346603,
-    "seen": 1795863532.374712,
-    "ast_hash": "15ce4c80b8ba7c5f101e46532b5d85f4",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/EmptyState.tsx": {
-    "mtime": 1795861181.6076343,
-    "seen": 1795863532.3747132,
-    "ast_hash": "7fbade0b43d8742400175b678121a310",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/FormImagePicker.tsx": {
-    "mtime": 1795861528.49376,
-    "seen": 1795863532.3747141,
-    "ast_hash": "1a28ec14ab95fb76e2255106a43f7300",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/FormSelect.tsx": {
-    "mtime": 1795861528.49276,
-    "seen": 1795863532.374715,
-    "ast_hash": "a71c16db7396f17d7ce69277216c5c33",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/FormTextInput.tsx": {
-    "mtime": 1795861528.49276,
-    "seen": 1795863532.374716,
-    "ast_hash": "42e65511c4da0d283d74a64e83f77e43",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/LegalPage.tsx": {
-    "mtime": 1795861182.1230679,
-    "seen": 1795863532.3747172,
-    "ast_hash": "7334d6950987f3c2dc6372d0d909682b",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/MenuItem.tsx": {
-    "mtime": 1795861181.7344148,
-    "seen": 1795863532.3747182,
-    "ast_hash": "eb4a7fc6e65250e30ebb68a78df30b33",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/OtpInput.tsx": {
-    "mtime": 1795861142.3144457,
-    "seen": 1795863532.3747191,
-    "ast_hash": "5b77f34bd3955b54d6e04995ff77fcc5",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/ScreenHeader.tsx": {
-    "mtime": 1795861141.6647608,
-    "seen": 1795863532.3747203,
-    "ast_hash": "4586b86735ac3640e7ce738607c23fe6",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/SegmentedTabs.tsx": {
-    "mtime": 1795861181.9850523,
-    "seen": 1795863532.3747213,
-    "ast_hash": "892963c90c0d1cbe293d6e814b7631da",
-    "semantic_hash": ""
-  },
-  "app-template/src/components/ui/Skeleton.tsx": {
-    "mtime": 1795861181.4845965,
-    "seen": 1795863532.3747222,
-    "ast_hash": "b5b62ea6172fa540638aace851edc12a",
-    "semantic_hash": ""
-  },
-  "app-template/src/config/app.ts": {
-    "mtime": 1795861780.8688476,
-    "seen": 1795863532.3747234,
-    "ast_hash": "ce26dc281459e4f91e69175e402f3fa3",
-    "semantic_hash": ""
-  },
-  "app-template/src/config/env.ts": {
-    "mtime": 1795861056.9230068,
-    "seen": 1795863532.3747244,
-    "ast_hash": "0f28029ccea32a0ac477a28f32730154",
-    "semantic_hash": ""
-  },
-  "app-template/src/config/roles.ts": {
-    "mtime": 1795861057.2110033,
-    "seen": 1795863532.3747253,
-    "ast_hash": "9baeb0a3ff9dcff88f9a33294eae283b",
-    "semantic_hash": ""
-  },
-  "app-template/src/config/tabs.ts": {
-    "mtime": 1795861057.3210442,
-    "seen": 1795863532.3747263,
-    "ast_hash": "69311440dd15ebf26abdafeda7312ab6",
-    "semantic_hash": ""
-  },
-  "app-template/src/hooks/useAuth.ts": {
-    "mtime": 1795861781.9989572,
-    "seen": 1795863532.3747275,
-    "ast_hash": "7dd1c13ad9873eed0cf92673dd5d1e4a",
-    "semantic_hash": ""
-  },
-  "app-template/src/lib/errors.ts": {
-    "mtime": 1795861776.053479,
-    "seen": 1795863532.3747284,
-    "ast_hash": "03c01748b03ec58d8c28c0c0b08efb2b",
-    "semantic_hash": ""
-  },
-  "app-template/src/lib/format.ts": {
-    "mtime": 1795861059.5398068,
-    "seen": 1795863532.3747296,
-    "ast_hash": "f7eefff52b33fa5c4b9ffe4670fb70c4",
-    "semantic_hash": ""
-  },
-  "app-template/src/lib/image.ts": {
-    "mtime": 1795861059.4232686,
-    "seen": 1795863532.3747308,
-    "ast_hash": "a1733805abb4927377503a6af05c9496",
-    "semantic_hash": ""
-  },
-  "app-template/src/lib/tailwind.ts": {
-    "mtime": 1795861057.436179,
-    "seen": 1795863532.3747315,
-    "ast_hash": "2ebee8b255b0f6bee08be2e65dfac6b7",
-    "semantic_hash": ""
-  },
-  "app-template/src/lib/toast.tsx": {
-    "mtime": 1795861057.544887,
-    "seen": 1795863532.3747325,
-    "ast_hash": "f3d4235d4faf554b15d78672a3ce8833",
-    "semantic_hash": ""
-  },
-  "app-template/src/lib/validation.ts": {
-    "mtime": 1795861528.49276,
-    "seen": 1795863532.374734,
-    "ast_hash": "d0fe10453e8f48eb74ce56f7e0fe8a8f",
-    "semantic_hash": ""
-  },
-  "app-template/src/store/hooks.ts": {
-    "mtime": 1795861099.004201,
-    "seen": 1795863532.3747346,
-    "ast_hash": "88115965f9a281be47ecbbfc6b29c855",
-    "semantic_hash": ""
-  },
-  "app-template/src/store/store.ts": {
-    "mtime": 1795861098.8839333,
-    "seen": 1795863532.3747356,
-    "ast_hash": "b02cf125a171757de54c71bc84a70fac",
-    "semantic_hash": ""
-  },
-  "app-template/src/utils/authGuard.ts": {
-    "mtime": 1795861098.7508173,
-    "seen": 1795863532.3747365,
-    "ast_hash": "4d901b0e16ed8389ce9ce5506f4f3c16",
-    "semantic_hash": ""
-  },
-  "app-template/src/utils/authStorage.ts": {
-    "mtime": 1795861778.511591,
-    "seen": 1795863532.3747377,
-    "ast_hash": "c2c2c55d8390d64f19a150b39ae1891e",
-    "semantic_hash": ""
-  },
-  "app-template/tailwind.config.js": {
-    "mtime": 1795861025.295259,
-    "seen": 1795863532.3747387,
-    "ast_hash": "04eedcd96096d1872a5720155422c281",
-    "semantic_hash": ""
-  },
-  "app-template/tsconfig.json": {
-    "mtime": 1795861025.2414858,
-    "seen": 1795863532.3747396,
-    "ast_hash": "f229ac6a5d54583e57450a694d7f3032",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/analysis_options.yaml": {
-    "mtime": 1795861485.4233463,
-    "seen": 1795863532.3757534,
-    "ast_hash": "6da7b6ff00010990e32861df4ec6ca61",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/build.gradle.kts": {
-    "mtime": 1795861485.4233463,
-    "seen": 1795863532.375755,
-    "ast_hash": "d848feb2d3aba88e3b3bd104680428ce",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/kotlin/com/example/purepool/MainActivity.kt": {
-    "mtime": 1795861485.4253478,
-    "seen": 1795863532.375756,
-    "ast_hash": "491414b376d1d204636217db36d9376f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/build.gradle.kts": {
-    "mtime": 1795861485.4347339,
-    "seen": 1795863532.3757586,
-    "ast_hash": "803fe22651fbe96ed401eb0b66a492d1",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/settings.gradle.kts": {
-    "mtime": 1795861485.4347339,
-    "seen": 1795863532.3757613,
-    "ast_hash": "a34513cd87cef855195771f6a457a218",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/RunnerTests/RunnerTests.swift": {
-    "mtime": 1795861485.5355568,
-    "seen": 1795863532.3757627,
-    "ast_hash": "24e5d095048eb86c30423f4e04b6e57b",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/AppDelegate.swift": {
-    "mtime": 1795861485.5150104,
-    "seen": 1795863532.375764,
-    "ast_hash": "9e1de9c329a3fe4931876063de95132b",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json": {
-    "mtime": 1795861485.5150104,
-    "seen": 1795863532.3757653,
-    "ast_hash": "27ba76016977777c3dcce2e65bbef00f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json": {
-    "mtime": 1795861485.5200093,
-    "seen": 1795863532.3757665,
-    "ast_hash": "b9e927ac17345f2d5f052fe68a3487f9",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Runner-Bridging-Header.h": {
-    "mtime": 1795861485.5285175,
-    "seen": 1795863532.3757677,
-    "ast_hash": "7ad7b5cea096132de13ba526b2b9efbe",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/SceneDelegate.swift": {
-    "mtime": 1795861485.5355568,
-    "seen": 1795863532.3757687,
-    "ast_hash": "0c3e86af131f6a9e547c80b5ed058914",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/app/my_app.dart": {
-    "mtime": 1795861485.5355568,
-    "seen": 1795863532.3757725,
-    "ast_hash": "0683e78e6284ab506ee6a1cb36e91b59",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/config/app_colors.dart": {
-    "mtime": 1795861485.536525,
-    "seen": 1795863532.375774,
-    "ast_hash": "88eddf5f84075e357220edba477db309",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/config/gradient_button.dart": {
-    "mtime": 1795861485.536525,
-    "seen": 1795863532.375776,
-    "ast_hash": "f8988bb1d5eda633568c66b277f96b43",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/config/imagesUrl.dart": {
-    "mtime": 1795861485.536525,
-    "seen": 1795863532.375777,
-    "ast_hash": "b7fba2f1e6b4a2552c288e6263abb476",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/config/labeled_field.dart": {
-    "mtime": 1795861485.537524,
-    "seen": 1795863532.3757787,
-    "ast_hash": "7fbac0a46fca9ad96ac5f27f231b3006",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/config/screen_header.dart": {
-    "mtime": 1795861485.537524,
-    "seen": 1795863532.37578,
-    "ast_hash": "7eedde929967a488c4db72b227409364",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/binding/forgot_password_binding.dart": {
-    "mtime": 1795861485.537524,
-    "seen": 1795863532.3757813,
-    "ast_hash": "f29583ca8e7f487cdeb0fc5f4c01fa6a",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/binding/pool_registration_binding.dart": {
-    "mtime": 1795861485.537524,
-    "seen": 1795863532.375783,
-    "ast_hash": "1f6814dc6af55c0cc2c6891595faf362",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/binding/signIn_binding.dart": {
-    "mtime": 1795861485.5385244,
-    "seen": 1795863532.3757842,
-    "ast_hash": "2ace3004a3ce01c20a7a38e951d60b94",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/binding/signUp_binding.dart": {
-    "mtime": 1795861485.5385244,
-    "seen": 1795863532.375786,
-    "ast_hash": "137000679c9a0e362602d4718f41bdb2",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/controller/forgot_password_controller.dart": {
-    "mtime": 1795861485.5385244,
-    "seen": 1795863532.3757882,
-    "ast_hash": "88017f940b289e544cb728c3f0ca9531",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/controller/pool_registration_controller.dart": {
-    "mtime": 1795861485.5385244,
-    "seen": 1795863532.3757904,
-    "ast_hash": "cbf4e0ae0940cee5fd892108b1771cb1",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/controller/signIn_controller.dart": {
-    "mtime": 1795861485.5395277,
-    "seen": 1795863532.375792,
-    "ast_hash": "bf8a682f6a063e5920ecf22f0e73862d",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/controller/signUp_controller.dart": {
-    "mtime": 1795861485.5395277,
-    "seen": 1795863532.3757932,
-    "ast_hash": "0b5b980d71a500b2b81bb153b4a6b202",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/all_set_screen.dart": {
-    "mtime": 1795861485.5395277,
-    "seen": 1795863532.3757944,
-    "ast_hash": "e4d237d8c29d3d797a727d3426248b2e",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/confirmation_screen.dart": {
-    "mtime": 1795861485.5395277,
-    "seen": 1795863532.3757954,
-    "ast_hash": "6056012398bc962096e2fd2fb55c9fca",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/equipment_notes_screen.dart": {
-    "mtime": 1795861485.5405245,
-    "seen": 1795863532.3757966,
-    "ast_hash": "2a909086b9b23b8ac285d44b7370881d",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/forgot_password_email_screen.dart": {
-    "mtime": 1795861485.5405245,
-    "seen": 1795863532.3757975,
-    "ast_hash": "13532bb33c0f5db5f331b2f4cbaddd56",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/forgot_password_otp_screen.dart": {
-    "mtime": 1795861485.5535293,
-    "seen": 1795863532.3757987,
-    "ast_hash": "1d9a3851b7fd1df5f350ab8cc94737d7",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/otp_verification_screen.dart": {
-    "mtime": 1795861485.5535293,
-    "seen": 1795863532.3758,
-    "ast_hash": "f83aeb0e16b5de81bcc0ffc90adf50d8",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/pool_location_screen.dart": {
-    "mtime": 1795861485.5535293,
-    "seen": 1795863532.375801,
-    "ast_hash": "2b1dcd4ecd04d40dc5bc2fb569c9f25a",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/pool_photos_screen.dart": {
-    "mtime": 1795861485.5545268,
-    "seen": 1795863532.3758023,
-    "ast_hash": "874e7cfd88c997197cee6b9b02f1aecd",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/pool_shape_screen.dart": {
-    "mtime": 1795861485.5545268,
-    "seen": 1795863532.3758035,
-    "ast_hash": "3e8ca2a3f7882241c8063e744c9ce393",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/pool_specifications_screen.dart": {
-    "mtime": 1795861485.5545268,
-    "seen": 1795863532.3758044,
-    "ast_hash": "22ca6baf7995b8c74454b73b79a230fb",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/set_new_password_screen.dart": {
-    "mtime": 1795861485.5545268,
-    "seen": 1795863532.3758054,
-    "ast_hash": "24cbfb5b9e987e3e6ea7bbe15f3095a6",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/signInScreen.dart": {
-    "mtime": 1795861485.5555272,
-    "seen": 1795863532.3758066,
-    "ast_hash": "6976cd97a54658f0b4f7f8a64cb927b4",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/signup_screen.dart": {
-    "mtime": 1795861485.5555272,
-    "seen": 1795863532.3758075,
-    "ast_hash": "a6bfa125f686f3be1ebb30c368cab763",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/step_progress_indicator.dart": {
-    "mtime": 1795861485.5555272,
-    "seen": 1795863532.3758085,
-    "ast_hash": "d31fcba7aee398b4e2089b2743b893a8",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/authentication/screen/welcome_screen.dart": {
-    "mtime": 1795861485.5555272,
-    "seen": 1795863532.3758094,
-    "ast_hash": "ff8631c5238f36971e90889cc29da339",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/history/binding/history_details_binding.dart": {
-    "mtime": 1795861485.5565276,
-    "seen": 1795863532.3758109,
-    "ast_hash": "e4d162e0699b15ef9d63d85c3edb4d69",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/history/controller/history_controller.dart": {
-    "mtime": 1795861485.5565276,
-    "seen": 1795863532.3758116,
-    "ast_hash": "b168886a8167715ead5499e2f50efa22",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/history/controller/history_details_controller.dart": {
-    "mtime": 1795861485.5565276,
-    "seen": 1795863532.3758125,
-    "ast_hash": "d132a1e025249092014273f756164fe1",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/history/history_details_screen.dart": {
-    "mtime": 1795861485.557528,
-    "seen": 1795863532.3758135,
-    "ast_hash": "450a7952baf8f1217cd4a273d16a5a39",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/history/history_screen.dart": {
-    "mtime": 1795861485.557528,
-    "seen": 1795863532.3758144,
-    "ast_hash": "10871557ccc58a5253b6a5af35fa4101",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/history/model/chemistry_reading.dart": {
-    "mtime": 1795861485.557528,
-    "seen": 1795863532.3758154,
-    "ast_hash": "4dbedf9be6e6d6656c39800ac1ecf008",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/binding/home_screen_binding.dart": {
-    "mtime": 1795861485.557528,
-    "seen": 1795863532.3758163,
-    "ast_hash": "51f0be9e46a4a3d48eb5b22d44936e66",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/binding/notification_binding.dart": {
-    "mtime": 1795861485.557528,
-    "seen": 1795863532.3758183,
-    "ast_hash": "ffd6905082a93a4af9ffd16bbbb0c187",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/binding/pool_detail_binding.dart": {
-    "mtime": 1795861485.5585282,
-    "seen": 1795863532.3758209,
-    "ast_hash": "d0b611966d23450752ef8588134036bd",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/controller/home_screen_controller.dart": {
-    "mtime": 1795861485.5585282,
-    "seen": 1795863532.3758223,
-    "ast_hash": "09a209bafaef1f35fb3e69e9e8f422bd",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/controller/notifications_controller.dart": {
-    "mtime": 1795861485.5585282,
-    "seen": 1795863532.3758256,
-    "ast_hash": "3a6c747b0d5b66410f60541761928154",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/controller/pool_detail_controller.dart": {
-    "mtime": 1795861485.5585282,
-    "seen": 1795863532.375828,
-    "ast_hash": "09afbedff31d1da204b5f992b7304b04",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/home_screen.dart": {
-    "mtime": 1795861485.5595288,
-    "seen": 1795863532.3758292,
-    "ast_hash": "f787e10056cc588c60da1c61f59dcd12",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/notifications_screen.dart": {
-    "mtime": 1795861485.5595288,
-    "seen": 1795863532.3758302,
-    "ast_hash": "c87bf4a6f1a8481970a150f62305effc",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/homepage/pool_detail_screen.dart": {
-    "mtime": 1795861485.5595288,
-    "seen": 1795863532.3758314,
-    "ast_hash": "d6d9136c3cec6db28635faa99f022a08",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/messages_screen/binding/messages_binding.dart": {
-    "mtime": 1795861485.560527,
-    "seen": 1795863532.375833,
-    "ast_hash": "8b5bd0698f120fc01954a01f6740510f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/messages_screen/controller/messages_controller.dart": {
-    "mtime": 1795861485.560527,
-    "seen": 1795863532.3758354,
-    "ast_hash": "b73941bce941101c06dec0946bb4d918",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/messages_screen/message_model.dart": {
-    "mtime": 1795861485.560527,
-    "seen": 1795863532.375838,
-    "ast_hash": "397b63eca01e34284e7b0734c744c309",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/messages_screen/screen/chat_detail_screen.dart": {
-    "mtime": 1795861485.5615258,
-    "seen": 1795863532.375839,
-    "ast_hash": "5b298414256b09f01e2026b65829b174",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/messages_screen/screen/messages_screen.dart": {
-    "mtime": 1795861485.5615258,
-    "seen": 1795863532.3758402,
-    "ast_hash": "3e2cff7089b016dbb8b32326b6ad972c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/navigation_bar/NavigationBar.dart": {
-    "mtime": 1795861485.562526,
-    "seen": 1795863532.3758426,
-    "ast_hash": "3412e2ff7c76c4a7200980f79b8d4d5f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/navigation_bar/navigation_binding.dart": {
-    "mtime": 1795861485.562526,
-    "seen": 1795863532.3758447,
-    "ast_hash": "9eaf6b0d0af5d0814c95b32f58dd338f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/navigation_bar/navigation_controller.dart": {
-    "mtime": 1795861485.562526,
-    "seen": 1795863532.3758461,
-    "ast_hash": "6c7dd9a21d51005f63989e24206b7153",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/payments/binding/invoice_details_binding.dart": {
-    "mtime": 1795861485.562526,
-    "seen": 1795863532.3758485,
-    "ast_hash": "a8f5533309830b3077713800b1083bbe",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/payments/controller/invoice_details_controller.dart": {
-    "mtime": 1795861485.563526,
-    "seen": 1795863532.3758495,
-    "ast_hash": "db15c7d280c4f0b61eb1684be03e0280",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/payments/controller/payments_controller.dart": {
-    "mtime": 1795861485.563526,
-    "seen": 1795863532.375851,
-    "ast_hash": "143bd17e56583f37de14938c7f8e696f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/payments/invoice_details_screen.dart": {
-    "mtime": 1795861485.563526,
-    "seen": 1795863532.375852,
-    "ast_hash": "32db6b7168318fdb70832cf8ef633c10",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/payments/payments_screen.dart": {
-    "mtime": 1795861485.563526,
-    "seen": 1795863532.375853,
-    "ast_hash": "2bd03e519bee9a49b1394d7eda0a60d7",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/binding/change_password_binding.dart": {
-    "mtime": 1795861485.5745752,
-    "seen": 1795863532.375854,
-    "ast_hash": "5a8f5f7e630fa107c6c6d54c034aa3f6",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/binding/edit_profile_binding.dart": {
-    "mtime": 1795861485.5745752,
-    "seen": 1795863532.3758554,
-    "ast_hash": "2da6643d92f2a9fa7496d92844b83b29",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/binding/password_security_binding.dart": {
-    "mtime": 1795861485.5755787,
-    "seen": 1795863532.3758564,
-    "ast_hash": "b5aca2f95ee0575f27e37fdab18aec39",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/binding/profile_sub_bindings.dart": {
-    "mtime": 1795861485.5755787,
-    "seen": 1795863532.3758574,
-    "ast_hash": "85d2b0477425b8ff6da7e0f7b4492a57",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/binding/support_bindings.dart": {
-    "mtime": 1795861485.5755787,
-    "seen": 1795863532.3758588,
-    "ast_hash": "19c1adee2770fa9c1d539af5e7fb487e",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/change_password_controller.dart": {
-    "mtime": 1795861485.5755787,
-    "seen": 1795863532.3758595,
-    "ast_hash": "e52ab3e89674c9043a4d65b2cefeb121",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/contact_us_controller.dart": {
-    "mtime": 1795861485.576577,
-    "seen": 1795863532.3758605,
-    "ast_hash": "a2b614d6323d2491f65af2593de84232",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/documents_controller.dart": {
-    "mtime": 1795861485.576577,
-    "seen": 1795863532.3758614,
-    "ast_hash": "f678bb4ca2b60eeac288523533bfaa9d",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/edit_profile_controller.dart": {
-    "mtime": 1795861485.576577,
-    "seen": 1795863532.3758628,
-    "ast_hash": "ca628e057b4b63f72b691dbebe785c92",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/faq_controller.dart": {
-    "mtime": 1795861485.576577,
-    "seen": 1795863532.3758638,
-    "ast_hash": "0b72ebec2a12eb4702b35856feb5ec90",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/invoices_controller.dart": {
-    "mtime": 1795861485.576577,
-    "seen": 1795863532.3758647,
-    "ast_hash": "5e5fc201a27b397ec1da940961f99935",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/language_controller.dart": {
-    "mtime": 1795861485.576577,
-    "seen": 1795863532.3758662,
-    "ast_hash": "4c6fc20be6296df66bc5d8a4f618e5ad",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/legal_controllers.dart": {
-    "mtime": 1795861485.5775752,
-    "seen": 1795863532.3758674,
-    "ast_hash": "76c37216cded1f333f81af12986ddc47",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/my_pool_detail_controller.dart": {
-    "mtime": 1795861485.5775752,
-    "seen": 1795863532.3758686,
-    "ast_hash": "d8e5c24e7d194ecbcafb76ee703f8b12",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/my_pools_controller.dart": {
-    "mtime": 1795861485.5775752,
-    "seen": 1795863532.37587,
-    "ast_hash": "e8788b2d2b873cc945a314a96c81b596",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/password_security_controller.dart": {
-    "mtime": 1795861485.5775752,
-    "seen": 1795863532.3758717,
-    "ast_hash": "3559cff70a08364fc4407bc20e7a69d9",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/controller/profile_controller.dart": {
-    "mtime": 1795861485.5775752,
-    "seen": 1795863532.3758733,
-    "ast_hash": "81bbb4a82f75a8167169fc2678357763",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/model/file_item.dart": {
-    "mtime": 1795861485.5785754,
-    "seen": 1795863532.3758743,
-    "ast_hash": "d9221d41aa464156be759764258f757f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/model/legal_section.dart": {
-    "mtime": 1795861485.5785754,
-    "seen": 1795863532.3758752,
-    "ast_hash": "93b063a545cd330a7f55c2081d08845f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/change_password_screen.dart": {
-    "mtime": 1795861485.5785754,
-    "seen": 1795863532.3758771,
-    "ast_hash": "0d9937898beed8cb8a62c83af3070d16",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/contact_us_screen.dart": {
-    "mtime": 1795861485.5785754,
-    "seen": 1795863532.3758786,
-    "ast_hash": "2a9b0deb230ef54479187ea387f9a159",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/contracts_screen.dart": {
-    "mtime": 1795861485.5785754,
-    "seen": 1795863532.3758802,
-    "ast_hash": "6528f87dadfa72d83115f1bac83f74c3",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/documents_screen.dart": {
-    "mtime": 1795861485.5795755,
-    "seen": 1795863532.3758821,
-    "ast_hash": "7c94ac5e43d1b4faa3b908389eb3e9c5",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/edit_profile_screen.dart": {
-    "mtime": 1795861485.5795755,
-    "seen": 1795863532.3758857,
-    "ast_hash": "ed8b533e9b32e9b7e95a055c8b0d2243",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/faq_screen.dart": {
-    "mtime": 1795861485.5795755,
-    "seen": 1795863532.3758876,
-    "ast_hash": "a04be955d5aaf4b54797f79df03706e2",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/invoices_screen.dart": {
-    "mtime": 1795861485.5795755,
-    "seen": 1795863532.375889,
-    "ast_hash": "a66eca55b4bf53a56d431285807e1b4a",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/language_screen.dart": {
-    "mtime": 1795861485.580575,
-    "seen": 1795863532.3758907,
-    "ast_hash": "f72e48675f0d5c449fdaa065ae6fd469",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/my_plans_screen.dart": {
-    "mtime": 1795861485.580575,
-    "seen": 1795863532.3758917,
-    "ast_hash": "4aab9265239db49725fba9ab26012ed6",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/my_pool_detail_screen.dart": {
-    "mtime": 1795861485.580575,
-    "seen": 1795863532.3758929,
-    "ast_hash": "4481aefc3828c6b7eede35f1f6dba8d0",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/my_pools_screen.dart": {
-    "mtime": 1795861485.580575,
-    "seen": 1795863532.375894,
-    "ast_hash": "0c6d92ff13ee71371e964886a9cca2c9",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/notification_settings_screen.dart": {
-    "mtime": 1795861485.580575,
-    "seen": 1795863532.3758955,
-    "ast_hash": "6666e03cf767a778c8810d51f5301c97",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/password_security_screen.dart": {
-    "mtime": 1795861485.580575,
-    "seen": 1795863532.3758974,
-    "ast_hash": "023a497040104564a72270d9e2f353e7",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/privacy_screen.dart": {
-    "mtime": 1795861485.581575,
-    "seen": 1795863532.3758986,
-    "ast_hash": "50addf2657eb8e24ef9a141e51e9b789",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/profile_screen.dart": {
-    "mtime": 1795861485.581575,
-    "seen": 1795863532.3758996,
-    "ast_hash": "733d29be34d59d3b9a0db36a990cb5ce",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/screen/terms_screen.dart": {
-    "mtime": 1795861485.581575,
-    "seen": 1795863532.3759015,
-    "ast_hash": "767343b9676c72acd82ce0dcb1716968",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/widgets/empty_header_screen.dart": {
-    "mtime": 1795861485.581575,
-    "seen": 1795863532.3759036,
-    "ast_hash": "5722e476a570775d59016aeb70b11f1d",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/widgets/file_list_scaffold.dart": {
-    "mtime": 1795861485.5825748,
-    "seen": 1795863532.3759053,
-    "ast_hash": "55920f54a051799f1be744700a7b41ab",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/widgets/legal_scaffold.dart": {
-    "mtime": 1795861485.5825748,
-    "seen": 1795863532.3759074,
-    "ast_hash": "a53ff44260a3d79192f66ec7774b5510",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/profile/widgets/logout_dialog.dart": {
-    "mtime": 1795861485.5825748,
-    "seen": 1795863532.37591,
-    "ast_hash": "aeac41eb4c5decca217b30361f6056ce",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/binding/my_requests_binding.dart": {
-    "mtime": 1795861485.5825748,
-    "seen": 1795863532.3759122,
-    "ast_hash": "7508a43ac8e8bb8e598b6b314048edb3",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/binding/service_request_binding.dart": {
-    "mtime": 1795861485.583575,
-    "seen": 1795863532.3759143,
-    "ast_hash": "3ba1d155fbf7c1524be71ec0c8f882c0",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/controller/my_requests_controller.dart": {
-    "mtime": 1795861485.583575,
-    "seen": 1795863532.375916,
-    "ast_hash": "8b745fa4d550430a4c92dce04676af83",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/controller/service_request_controller.dart": {
-    "mtime": 1795861485.583575,
-    "seen": 1795863532.3759172,
-    "ast_hash": "0d492c6c9f1342bcfc2c2dcb2bb08497",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/model/service_category.dart": {
-    "mtime": 1795861485.583575,
-    "seen": 1795863532.3759186,
-    "ast_hash": "dffb7d99d77471a377073eefd887d5b4",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/model/service_request_item.dart": {
-    "mtime": 1795861485.583575,
-    "seen": 1795863532.3759196,
-    "ast_hash": "2d625bf9223dc810e5476d249b4bb15e",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/my_requests_screen.dart": {
-    "mtime": 1795861485.5845754,
-    "seen": 1795863532.3759203,
-    "ast_hash": "534ed284b0f088687a6d664bfb352753",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/service_request_form_screen.dart": {
-    "mtime": 1795861485.5845754,
-    "seen": 1795863532.375922,
-    "ast_hash": "94ca196b9ed6b45ed6f259e9cb7b64cc",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/widgets/new_service_request_sheet.dart": {
-    "mtime": 1795861485.5845754,
-    "seen": 1795863532.3759227,
-    "ast_hash": "86ba13e4985a7729b73dc82c13b33053",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/service_request/widgets/request_submitted_dialog.dart": {
-    "mtime": 1795861485.5845754,
-    "seen": 1795863532.3759236,
-    "ast_hash": "0e391226fc60a0c973626aaf3ed4cdba",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/feature/splash_screen/splash_screen.dart": {
-    "mtime": 1795861485.5855784,
-    "seen": 1795863532.3759246,
-    "ast_hash": "0212b5b6dcaca262e85b957a63b9e174",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/main.dart": {
-    "mtime": 1795861485.5855784,
-    "seen": 1795863532.375926,
-    "ast_hash": "540817ddad39e7df3d3fb6dd2f6ef8bf",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/routes/routes.dart": {
-    "mtime": 1795861485.5855784,
-    "seen": 1795863532.375927,
-    "ast_hash": "7e24b6fd309a9c8ad884b5282b8cd918",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/services/api_service.dart": {
-    "mtime": 1795861485.5865767,
-    "seen": 1795863532.3759294,
-    "ast_hash": "4b0930c9577028278279203b3f19326f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/services/socket_service.dart": {
-    "mtime": 1795861485.5865767,
-    "seen": 1795863532.3759315,
-    "ast_hash": "ebcc2be25e705e102e8c1689568b027f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/lib/services/token_service.dart": {
-    "mtime": 1795861485.5865767,
-    "seen": 1795863532.375934,
-    "ast_hash": "5ade9fbc062768375331e1be7711b52d",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/pubspec.yaml": {
-    "mtime": 1795861485.5875754,
-    "seen": 1795863532.375935,
-    "ast_hash": "193143144963444968120ab881c69144",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/test/widget_test.dart": {
-    "mtime": 1795861485.5875754,
-    "seen": 1795863532.3759365,
-    "ast_hash": "0ab6830f261d94878a07bc193e5b34cd",
-    "semantic_hash": ""
-  },
   "purepool_main_app/app.json": {
-    "mtime": 1796104922.1549337,
-    "seen": 1796104943.2290258,
-    "ast_hash": "0988fe3c29b075ce4e63cd6195b352a5",
+    "mtime": 1796890717.3525903,
+    "seen": 1797935608.9238024,
+    "ast_hash": "f7c10b36791b094c81689b71778bc421",
     "semantic_hash": ""
   },
   "purepool_main_app/eas.json": {
@@ -5706,9 +4542,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/baseApi.ts": {
-    "mtime": 1796027743.7960637,
-    "seen": 1796027760.3740766,
-    "ast_hash": "fe24921d2de561096e6baa4fa5a8130b",
+    "mtime": 1796890816.3816116,
+    "seen": 1797935608.9238114,
+    "ast_hash": "3dc5b5629829f2eb88bbf711d963778b",
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/endpoints.ts": {
@@ -5730,15 +4566,15 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/types.ts": {
-    "mtime": 1796010937.8037376,
-    "seen": 1796010958.5415378,
-    "ast_hash": "edd623ca1320f697f6a1804ea3776cf2",
+    "mtime": 1797937006.5554469,
+    "seen": 1797999304.973435,
+    "ast_hash": "81b13d91b2e0b78caca14ebe3e2e4dc2",
     "semantic_hash": ""
   },
   "purepool_main_app/src/app/_layout.tsx": {
-    "mtime": 1796009152.4254618,
-    "seen": 1796009245.6260707,
-    "ast_hash": "64fbb77c46007af07c6ceb48968336c2",
+    "mtime": 1797997461.976617,
+    "seen": 1797999304.9735076,
+    "ast_hash": "fe8a99e4506474408e0733df7782e7c8",
     "semantic_hash": ""
   },
   "purepool_main_app/src/app/index.tsx": {
@@ -5861,702 +4697,6 @@
     "ast_hash": "f229ac6a5d54583e57450a694d7f3032",
     "semantic_hash": ""
   },
-  "purepool_technician_flutter/analysis_options.yaml": {
-    "mtime": 1795861589.0811284,
-    "seen": 1795863532.3759942,
-    "ast_hash": "6da7b6ff00010990e32861df4ec6ca61",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/build.gradle.kts": {
-    "mtime": 1795861589.082129,
-    "seen": 1795863532.3759964,
-    "ast_hash": "75a7bc421907b880f4d064b10f5da8bd",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/kotlin/com/example/purepool_technician/MainActivity.kt": {
-    "mtime": 1795861589.084129,
-    "seen": 1795863532.3759985,
-    "ast_hash": "d994bc9155f6acbec31f197661179905",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/build.gradle.kts": {
-    "mtime": 1795861589.092982,
-    "seen": 1795863532.3759995,
-    "ast_hash": "803fe22651fbe96ed401eb0b66a492d1",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/settings.gradle.kts": {
-    "mtime": 1795861589.092982,
-    "seen": 1795863532.3760011,
-    "ast_hash": "a34513cd87cef855195771f6a457a218",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/RunnerTests/RunnerTests.swift": {
-    "mtime": 1795861589.1934597,
-    "seen": 1795863532.3760023,
-    "ast_hash": "24e5d095048eb86c30423f4e04b6e57b",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/AppDelegate.swift": {
-    "mtime": 1795861589.1794593,
-    "seen": 1795863532.376003,
-    "ast_hash": "9e1de9c329a3fe4931876063de95132b",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json": {
-    "mtime": 1795861589.1794593,
-    "seen": 1795863532.3760047,
-    "ast_hash": "27ba76016977777c3dcce2e65bbef00f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json": {
-    "mtime": 1795861589.1854596,
-    "seen": 1795863532.376006,
-    "ast_hash": "b9e927ac17345f2d5f052fe68a3487f9",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Runner-Bridging-Header.h": {
-    "mtime": 1795861589.1934597,
-    "seen": 1795863532.3760068,
-    "ast_hash": "7ad7b5cea096132de13ba526b2b9efbe",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/SceneDelegate.swift": {
-    "mtime": 1795861589.1934597,
-    "seen": 1795863532.3760083,
-    "ast_hash": "0c3e86af131f6a9e547c80b5ed058914",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/app/my_app.dart": {
-    "mtime": 1795861589.1944628,
-    "seen": 1795863532.3760092,
-    "ast_hash": "4d7f3e9a272cd20ae51d3fa27885319d",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/config/app_colors.dart": {
-    "mtime": 1795861589.1944628,
-    "seen": 1795863532.3760104,
-    "ast_hash": "88eddf5f84075e357220edba477db309",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/config/gradient_button.dart": {
-    "mtime": 1795861589.1944628,
-    "seen": 1795863532.3760114,
-    "ast_hash": "ccd7aeb52f0e58c9a875375df30843d6",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/config/imagesUrl.dart": {
-    "mtime": 1795861589.1954656,
-    "seen": 1795863532.376013,
-    "ast_hash": "4dd102329a00b1df63daf5747bdbb70a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/config/labeled_field.dart": {
-    "mtime": 1795861589.1954656,
-    "seen": 1795863532.3760157,
-    "ast_hash": "7fbac0a46fca9ad96ac5f27f231b3006",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/config/screen_header.dart": {
-    "mtime": 1795861589.1954656,
-    "seen": 1795863532.3760173,
-    "ast_hash": "abdaa7c44d65705ff4acd8860927142f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/authentication/binding/forgot_password_binding.dart": {
-    "mtime": 1795861589.1964629,
-    "seen": 1795863532.3760192,
-    "ast_hash": "76524dd284042688c1ffe7ce3eca340c",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/authentication/binding/signIn_binding.dart": {
-    "mtime": 1795861589.1964629,
-    "seen": 1795863532.3760207,
-    "ast_hash": "1968ea7403640c85a00499e6e5c54978",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/authentication/controller/forgot_password_controller.dart": {
-    "mtime": 1795861589.1964629,
-    "seen": 1795863532.376022,
-    "ast_hash": "0a396a34cdaa974780125ef7c6179cb0",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/authentication/controller/signIn_controller.dart": {
-    "mtime": 1795861589.1964629,
-    "seen": 1795863532.3760233,
-    "ast_hash": "810ee5325ae2728a795ad46e50d7682a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/authentication/screen/forgot_password_email_screen.dart": {
-    "mtime": 1795861589.1974628,
-    "seen": 1795863532.3760247,
-    "ast_hash": "d3772d0ee61412f9cc07d22c65da4c13",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/authentication/screen/forgot_password_otp_screen.dart": {
-    "mtime": 1795861589.1974628,
-    "seen": 1795863532.3760262,
-    "ast_hash": "a2db1cdb6cbb994cc47e6902ebb9f712",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/authentication/screen/set_new_password_screen.dart": {
-    "mtime": 1795861589.1974628,
-    "seen": 1795863532.376027,
-    "ast_hash": "ad1e863262f4991cb5d225ac3e81d355",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/authentication/screen/signInScreen.dart": {
-    "mtime": 1795861589.1984637,
-    "seen": 1795863532.3760283,
-    "ast_hash": "f122700c759dae861f0cd23746dc6324",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/chat/binding/chat_binding.dart": {
-    "mtime": 1795861589.1984637,
-    "seen": 1795863532.3760297,
-    "ast_hash": "630c1a2b16ac28b82ab153570b421338",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/chat/binding/chat_details_binding.dart": {
-    "mtime": 1795861589.1984637,
-    "seen": 1795863532.3760314,
-    "ast_hash": "967890bdb4f7d4998c66586d3b082157",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/chat/chat_details_screen.dart": {
-    "mtime": 1795861589.1984637,
-    "seen": 1795863532.376034,
-    "ast_hash": "889d2cb0921383392fb3fc5a1e11c0a4",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/chat/chat_screen.dart": {
-    "mtime": 1795861589.199465,
-    "seen": 1795863532.3760371,
-    "ast_hash": "c22c6e61354b410c269406cd9878327c",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/chat/controller/chat_controller.dart": {
-    "mtime": 1795861589.199465,
-    "seen": 1795863532.3760386,
-    "ast_hash": "826732a636a84faca0bb98e898613c48",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/chat/controller/chat_details_controller.dart": {
-    "mtime": 1795861589.199465,
-    "seen": 1795863532.3760412,
-    "ast_hash": "deb9d47a22f469a4c0bc1e2008993234",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/chat/model/chat_models.dart": {
-    "mtime": 1795861589.199465,
-    "seen": 1795863532.376043,
-    "ast_hash": "c6f1c2793a9444aa963fe9c662d709cb",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/homepage/binding/home_screen_binding.dart": {
-    "mtime": 1795861589.200464,
-    "seen": 1795863532.3760448,
-    "ast_hash": "919ea5c1f7f672407fa658c11f87125f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/homepage/binding/notification_binding.dart": {
-    "mtime": 1795861589.200464,
-    "seen": 1795863532.376047,
-    "ast_hash": "ffd6905082a93a4af9ffd16bbbb0c187",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/homepage/controller/home_screen_controller.dart": {
-    "mtime": 1795861589.200464,
-    "seen": 1795863532.3760498,
-    "ast_hash": "0d95ec8d069a538d91f9d8adddb0a9a6",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/homepage/controller/notifications_controller.dart": {
-    "mtime": 1795861589.200464,
-    "seen": 1795863532.376052,
-    "ast_hash": "3a6c747b0d5b66410f60541761928154",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/homepage/home_screen.dart": {
-    "mtime": 1795861589.201464,
-    "seen": 1795863532.3760536,
-    "ast_hash": "cda05dfda8c0a14f9c82768bd47783ee",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/homepage/model/job_models.dart": {
-    "mtime": 1795861589.201464,
-    "seen": 1795863532.376055,
-    "ast_hash": "465ee75120d54c9bcf5abcb8902985d2",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/homepage/notifications_screen.dart": {
-    "mtime": 1795861589.201464,
-    "seen": 1795863532.376056,
-    "ast_hash": "c87bf4a6f1a8481970a150f62305effc",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/navigation_bar/NavigationBar.dart": {
-    "mtime": 1795861589.2024634,
-    "seen": 1795863532.3760571,
-    "ast_hash": "0b623938177f09f96e9f2bce0d51d728",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/navigation_bar/navigation_binding.dart": {
-    "mtime": 1795861589.2024634,
-    "seen": 1795863532.3760583,
-    "ast_hash": "7e1968c9228829ec04bed1782502d1e4",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/navigation_bar/navigation_controller.dart": {
-    "mtime": 1795861589.2024634,
-    "seen": 1795863532.3760593,
-    "ast_hash": "6c7dd9a21d51005f63989e24206b7153",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/binding/change_password_binding.dart": {
-    "mtime": 1795861589.2024634,
-    "seen": 1795863532.3760607,
-    "ast_hash": "7799792da64ceae8b834b6adb100351a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/binding/edit_profile_binding.dart": {
-    "mtime": 1795861589.2024634,
-    "seen": 1795863532.376062,
-    "ast_hash": "719e7a463bd13ecd215a36a1e92eb0ef",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/binding/password_security_binding.dart": {
-    "mtime": 1795861589.2034628,
-    "seen": 1795863532.3760629,
-    "ast_hash": "b6dcb48b734b35e0e1b6a009f2296c52",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/binding/profile_sub_bindings.dart": {
-    "mtime": 1795861589.2034628,
-    "seen": 1795863532.376064,
-    "ast_hash": "ae378d371ad0d611cb0a3d7ab107ce85",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/binding/support_bindings.dart": {
-    "mtime": 1795861589.2034628,
-    "seen": 1795863532.3760655,
-    "ast_hash": "f7f9dd9b0bd0a11f917ff82074dad42f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/change_password_controller.dart": {
-    "mtime": 1795861589.2034628,
-    "seen": 1795863532.376067,
-    "ast_hash": "e52ab3e89674c9043a4d65b2cefeb121",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/edit_profile_controller.dart": {
-    "mtime": 1795861589.2034628,
-    "seen": 1795863532.3760676,
-    "ast_hash": "ca628e057b4b63f72b691dbebe785c92",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/faq_controller.dart": {
-    "mtime": 1795861589.2044635,
-    "seen": 1795863532.3760688,
-    "ast_hash": "0b72ebec2a12eb4702b35856feb5ec90",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/invoices_controller.dart": {
-    "mtime": 1795861589.2044635,
-    "seen": 1795863532.3760703,
-    "ast_hash": "988c40006dc3f4dab66e464ee0f58ed3",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/language_controller.dart": {
-    "mtime": 1795861589.2044635,
-    "seen": 1795863532.3760712,
-    "ast_hash": "a908f9274713b162a17c60fe3f2d0067",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/legal_controllers.dart": {
-    "mtime": 1795861589.2044635,
-    "seen": 1795863532.3760722,
-    "ast_hash": "b5b0892216485a384a1ad4b56f485914",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/my_works_controller.dart": {
-    "mtime": 1795861589.2044635,
-    "seen": 1795863532.3760734,
-    "ast_hash": "306045789b1107b28c7445150a1e5431",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/password_security_controller.dart": {
-    "mtime": 1795861589.2054627,
-    "seen": 1795863532.3760746,
-    "ast_hash": "cba64f4d0ef93ea467239590048ea03c",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/controller/profile_controller.dart": {
-    "mtime": 1795861589.2054627,
-    "seen": 1795863532.3760757,
-    "ast_hash": "364207eadb292fd359594640add18238",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/model/file_item.dart": {
-    "mtime": 1795861589.2054627,
-    "seen": 1795863532.3760777,
-    "ast_hash": "d9221d41aa464156be759764258f757f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/model/legal_section.dart": {
-    "mtime": 1795861589.2054627,
-    "seen": 1795863532.3760788,
-    "ast_hash": "93b063a545cd330a7f55c2081d08845f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/change_password_screen.dart": {
-    "mtime": 1795861589.2064633,
-    "seen": 1795863532.3760803,
-    "ast_hash": "a2a4cf6bd91b00dff7eb65e8ebf80294",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/edit_profile_screen.dart": {
-    "mtime": 1795861589.2064633,
-    "seen": 1795863532.376082,
-    "ast_hash": "995c289429c0c7c8a444694aef316616",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/faq_screen.dart": {
-    "mtime": 1795861589.2064633,
-    "seen": 1795863532.3760836,
-    "ast_hash": "8fa003d9b65e73f5b20ee7a1d36df7ba",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/language_screen.dart": {
-    "mtime": 1795861589.2064633,
-    "seen": 1795863532.376085,
-    "ast_hash": "dbe8640a5200a265b0c0dee9a1cd408a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/my_works_screen.dart": {
-    "mtime": 1795861589.207463,
-    "seen": 1795863532.3760865,
-    "ast_hash": "d6af819d9c5ee419781f9f14631efb3e",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/notification_settings_screen.dart": {
-    "mtime": 1795861589.207463,
-    "seen": 1795863532.3760881,
-    "ast_hash": "5193779976568400b785773d902841c3",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/password_security_screen.dart": {
-    "mtime": 1795861589.207463,
-    "seen": 1795863532.376089,
-    "ast_hash": "f97e8447e401a32335ead6547d1284f9",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/privacy_screen.dart": {
-    "mtime": 1795861589.207463,
-    "seen": 1795863532.3760903,
-    "ast_hash": "6736e0571f88dc3cb9fd1fc573007e8c",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/profile_screen.dart": {
-    "mtime": 1795861589.207463,
-    "seen": 1795863532.3760915,
-    "ast_hash": "35ce24f05c85a0aacf9da2b5e850bbea",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/screen/terms_screen.dart": {
-    "mtime": 1795861589.207463,
-    "seen": 1795863532.3760922,
-    "ast_hash": "23970059566315d7f8257f9331cd8a86",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/widgets/empty_header_screen.dart": {
-    "mtime": 1795861589.207463,
-    "seen": 1795863532.3760934,
-    "ast_hash": "d135f19117eae75956f83712909d4ebf",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/widgets/file_list_scaffold.dart": {
-    "mtime": 1795861589.208966,
-    "seen": 1795863532.376094,
-    "ast_hash": "45ad19b1eb1972dcf0e55dffbf9b2b26",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/widgets/legal_scaffold.dart": {
-    "mtime": 1795861589.208966,
-    "seen": 1795863532.3760955,
-    "ast_hash": "d40e69575f698247b210a5cc3e04587a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/profile/widgets/logout_dialog.dart": {
-    "mtime": 1795861589.208966,
-    "seen": 1795863532.3760967,
-    "ast_hash": "b0836253b596c1b21c4a1ccc93414e01",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/binding/emergency_binding.dart": {
-    "mtime": 1795861589.2099705,
-    "seen": 1795863532.3760982,
-    "ast_hash": "4d839d26eeb625edda438afe5b3942ee",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/binding/request_quote_binding.dart": {
-    "mtime": 1795861589.2099705,
-    "seen": 1795863532.3761,
-    "ast_hash": "20afd9dcfc47bb3e45d227a017afe7be",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/controller/emergency_controller.dart": {
-    "mtime": 1795861589.2099705,
-    "seen": 1795863532.376102,
-    "ast_hash": "d4217e888857abe5e0c6236b4e2377be",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/controller/quick_action_controller.dart": {
-    "mtime": 1795861589.2109702,
-    "seen": 1795863532.3761036,
-    "ast_hash": "cc7dd9c7a3ca7f7096c96bd80e34c815",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/controller/request_quote_controller.dart": {
-    "mtime": 1795861589.2109702,
-    "seen": 1795863532.3761053,
-    "ast_hash": "28cea4ca080068ab6229d57107436695",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/emergency_screen.dart": {
-    "mtime": 1795861589.2109702,
-    "seen": 1795863532.3761065,
-    "ast_hash": "9813cf0ea042b5838c8d4278f23cc877",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/model/issue_type.dart": {
-    "mtime": 1795861589.2109702,
-    "seen": 1795863532.3761075,
-    "ast_hash": "6ab16249edf7339b5ed356537ac3fb3d",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/model/quick_action_item.dart": {
-    "mtime": 1795861589.2119694,
-    "seen": 1795863532.3761086,
-    "ast_hash": "bcffe989ec80a2144a015366dbb98b87",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/request_quote_screen.dart": {
-    "mtime": 1795861589.2119694,
-    "seen": 1795863532.37611,
-    "ast_hash": "d76c24ba7b0d406ba4577ac8ad2ed8fb",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/widgets/emergency_submitted_dialog.dart": {
-    "mtime": 1795861589.2119694,
-    "seen": 1795863532.3761125,
-    "ast_hash": "e01ed35f9dd155f5684452ff859e7241",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/widgets/quick_action_sheet.dart": {
-    "mtime": 1795861589.2129693,
-    "seen": 1795863532.3761144,
-    "ast_hash": "698beb480ec8772c5a2abef348c0d2d5",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/quick_action/widgets/quote_sent_dialog.dart": {
-    "mtime": 1795861589.2129693,
-    "seen": 1795863532.3761165,
-    "ast_hash": "4c216fb14d93210a23a345e2bf864f65",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/schedule/binding/schedule_binding.dart": {
-    "mtime": 1795861589.2129693,
-    "seen": 1795863532.3761182,
-    "ast_hash": "ed7cd7958cf72b1d6c6d4c2205c0d74b",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/schedule/controller/schedule_controller.dart": {
-    "mtime": 1795861589.2139692,
-    "seen": 1795863532.3761203,
-    "ast_hash": "d70e824d99f124f510eade205f744825",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/schedule/model/visit_item.dart": {
-    "mtime": 1795861589.2139692,
-    "seen": 1795863532.376122,
-    "ast_hash": "fe663562d6688dfe8711811cf9396381",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/schedule/schedule_screen.dart": {
-    "mtime": 1795861589.2139692,
-    "seen": 1795863532.3761234,
-    "ast_hash": "2f4ad8f63e86b0d3cbc91d99e85b2410",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/binding/pool_data_verification_binding.dart": {
-    "mtime": 1795861589.2149704,
-    "seen": 1795863532.3761246,
-    "ast_hash": "d7c1e2031a29c4529dec73a43f25bcf5",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/binding/service_details_binding.dart": {
-    "mtime": 1795861589.2149704,
-    "seen": 1795863532.3761258,
-    "ast_hash": "083c75bfe5994ac79cf73d5ca8b77ba7",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/binding/service_visit_binding.dart": {
-    "mtime": 1795861589.2149704,
-    "seen": 1795863532.3761268,
-    "ast_hash": "2acef79fe009c008ffed78417714e1ce",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/controller/pool_data_verification_controller.dart": {
-    "mtime": 1795861589.2149704,
-    "seen": 1795863532.376128,
-    "ast_hash": "78df6d9a71699d9b68862dbbe1fb28b5",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/controller/service_details_controller.dart": {
-    "mtime": 1795861589.215969,
-    "seen": 1795863532.376129,
-    "ast_hash": "ff3f9a53b319b69a6afe185edfc9e9c3",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/controller/service_visit_controller.dart": {
-    "mtime": 1795861589.216973,
-    "seen": 1795863532.37613,
-    "ast_hash": "fb93ff3f62f878e40e6efcf818eeff8b",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/pool_data_verification_screen.dart": {
-    "mtime": 1795861589.216973,
-    "seen": 1795863532.376131,
-    "ast_hash": "5352c2d20abfe5271a31e4d6f2bb43ad",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/service_details_screen.dart": {
-    "mtime": 1795861589.2179744,
-    "seen": 1795863532.376132,
-    "ast_hash": "8e8d2ced9fb3cac40d42bf5494ff84fc",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/service_visit_screen.dart": {
-    "mtime": 1795861589.2179744,
-    "seen": 1795863532.3761332,
-    "ast_hash": "cbf67e7b8521e26787cfad045688ad0d",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/widgets/add_chemical_sheet.dart": {
-    "mtime": 1795861589.2189727,
-    "seen": 1795863532.3761342,
-    "ast_hash": "e3299e61f4f52dbd227e439818f21f27",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/widgets/add_equipment_sheet.dart": {
-    "mtime": 1795861589.2189727,
-    "seen": 1795863532.3761349,
-    "ast_hash": "cf35699048285f32de5d2679adc1d660",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/widgets/add_part_sheet.dart": {
-    "mtime": 1795861589.2189727,
-    "seen": 1795863532.3761363,
-    "ast_hash": "4d50d822f0951025373d1ec07535cf15",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/widgets/service_submitted_dialog.dart": {
-    "mtime": 1795861589.2199726,
-    "seen": 1795863532.3761375,
-    "ast_hash": "757eaaacb6598f6b16e09f3cf0e6de14",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/service_visit/widgets/sheet_shell.dart": {
-    "mtime": 1795861589.2199726,
-    "seen": 1795863532.3761384,
-    "ast_hash": "cceb6494796f00bce5f7f9a1b39b777c",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/feature/splash_screen/splash_screen.dart": {
-    "mtime": 1795861589.2199726,
-    "seen": 1795863532.3761406,
-    "ast_hash": "19d78e76c11eb6e206005df97a9f3af9",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/main.dart": {
-    "mtime": 1795861589.2199726,
-    "seen": 1795863532.3761427,
-    "ast_hash": "e596c59002d19db7b0681757592774c2",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/routes/routes.dart": {
-    "mtime": 1795861589.22097,
-    "seen": 1795863532.3761444,
-    "ast_hash": "d862a1ca7fb484b0ca9d4af028b6e9ea",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/services/api_service.dart": {
-    "mtime": 1795861589.22097,
-    "seen": 1795863532.3761458,
-    "ast_hash": "4b0930c9577028278279203b3f19326f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/services/socket_service.dart": {
-    "mtime": 1795861589.2219706,
-    "seen": 1795863532.3761473,
-    "ast_hash": "ebcc2be25e705e102e8c1689568b027f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/lib/services/token_service.dart": {
-    "mtime": 1795861589.2219706,
-    "seen": 1795863532.3761482,
-    "ast_hash": "5ade9fbc062768375331e1be7711b52d",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/pubspec.yaml": {
-    "mtime": 1795861589.2219706,
-    "seen": 1795863532.3761494,
-    "ast_hash": "0d1a520e0e048fd6a336afba9ebde300",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/test/widget_test.dart": {
-    "mtime": 1795861589.2229705,
-    "seen": 1795863532.3761508,
-    "ast_hash": "b2a9364515c3bc0a2b77689f89aa7abb",
-    "semantic_hash": ""
-  },
-  "app-template/AGENTS.md": {
-    "mtime": 1795861025.456159,
-    "seen": 1795863532.376154,
-    "ast_hash": "d4b453fa76bc39e3cc8adc6599e37e26",
-    "semantic_hash": ""
-  },
-  "app-template/CLAUDE.md": {
-    "mtime": 1795861025.5126748,
-    "seen": 1795863532.376155,
-    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
-    "semantic_hash": ""
-  },
-  "app-template/README.md": {
-    "mtime": 1795861829.95529,
-    "seen": 1795863532.3761559,
-    "ast_hash": "7ed133db034444d652423d8eddd5cfd5",
-    "semantic_hash": ""
-  },
-  "app-template/docs/ANALYSIS.md": {
-    "mtime": 1795861830.0423357,
-    "seen": 1795863532.3761573,
-    "ast_hash": "a53f4aa5a26508f114581949992fa421",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/README.md": {
-    "mtime": 1795861485.4223459,
-    "seen": 1795863532.3762727,
-    "ast_hash": "68567351572c716c002f6e055f46705c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md": {
-    "mtime": 1795861485.521011,
-    "seen": 1795863532.3762739,
-    "ast_hash": "f7ee1b402881509d197f34963e569927",
-    "semantic_hash": ""
-  },
   "purepool_main_app/AGENTS.md": {
     "mtime": 1796008137.8648052,
     "seen": 1796008146.6422248,
@@ -6579,474 +4719,6 @@
     "mtime": 1795861830.0423357,
     "seen": 1795863532.3762815,
     "ast_hash": "a53f4aa5a26508f114581949992fa421",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/README.md": {
-    "mtime": 1795861589.0811284,
-    "seen": 1795863532.376283,
-    "ast_hash": "80f6d770886899a12c2a52c54179747c",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md": {
-    "mtime": 1795861589.1854596,
-    "seen": 1795863532.376284,
-    "ast_hash": "f7ee1b402881509d197f34963e569927",
-    "semantic_hash": ""
-  },
-  "app-template/assets/images/adaptive-icon.png": {
-    "mtime": 1795861310.2387395,
-    "seen": 1795863532.376286,
-    "ast_hash": "45f074bf53649748dfbc7f8c28d05070",
-    "semantic_hash": ""
-  },
-  "app-template/assets/images/favicon.png": {
-    "mtime": 1795861310.2547407,
-    "seen": 1795863532.3762875,
-    "ast_hash": "1c70c01c262097d904116bec99cbf6ec",
-    "semantic_hash": ""
-  },
-  "app-template/assets/images/icon.png": {
-    "mtime": 1795861310.1811805,
-    "seen": 1795863532.3762891,
-    "ast_hash": "6c68fd8b916f7e6f9f2fabc1a4831b55",
-    "semantic_hash": ""
-  },
-  "app-template/assets/images/splash.png": {
-    "mtime": 1795861310.2537398,
-    "seen": 1795863532.3762903,
-    "ast_hash": "2ff0722aaa96eded73d1a982fd9b015c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/ic_launcher-web.png": {
-    "mtime": 1795861485.4263482,
-    "seen": 1795863532.3763647,
-    "ast_hash": "787a84b890cd34d19d676dd4c40bd4ea",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher.png": {
-    "mtime": 1795861485.4273481,
-    "seen": 1795863532.3763673,
-    "ast_hash": "d09b3dc13879e0f69b5554f10368d485",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861485.4273481,
-    "seen": 1795863532.3763695,
-    "ast_hash": "b5567c0611831190362358b400caf9ee",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png": {
-    "mtime": 1795861485.4273481,
-    "seen": 1795863532.3763711,
-    "ast_hash": "a2538dcc215dba3ca79745db80fc676a",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-ldpi/ic_launcher.png": {
-    "mtime": 1795861485.428348,
-    "seen": 1795863532.3763726,
-    "ast_hash": "8c0ce6b490b6f72dcabd0f277a463cd4",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-ldpi/ic_launcher_round.png": {
-    "mtime": 1795861485.428348,
-    "seen": 1795863532.376374,
-    "ast_hash": "a2e0236e520641ffa6d3ea47b449c98b",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher.png": {
-    "mtime": 1795861485.428348,
-    "seen": 1795863532.3763762,
-    "ast_hash": "e5bf2057ee169822b900e69e3350bee4",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861485.428348,
-    "seen": 1795863532.3763783,
-    "ast_hash": "326b23392be4c11422fe6712549f0101",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png": {
-    "mtime": 1795861485.428348,
-    "seen": 1795863532.3763797,
-    "ast_hash": "4392309d6e35399d64f5fd26c6c21aea",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png": {
-    "mtime": 1795861485.4297345,
-    "seen": 1795863532.3763807,
-    "ast_hash": "0170cea29cd1c74662a50edd7bcc3915",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861485.4297345,
-    "seen": 1795863532.3763816,
-    "ast_hash": "ef25d58bff60a3388da22b58f669a326",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png": {
-    "mtime": 1795861485.4297345,
-    "seen": 1795863532.3763828,
-    "ast_hash": "1337bdb5e2d021804681eb42376eed0c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": {
-    "mtime": 1795861485.4307349,
-    "seen": 1795863532.3763838,
-    "ast_hash": "427a0d7ab485aeed3c917a4ff0cf807c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861485.4307349,
-    "seen": 1795863532.376385,
-    "ast_hash": "29ed0f67d061e0a2bac4e1e086af1c49",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png": {
-    "mtime": 1795861485.4307349,
-    "seen": 1795863532.3763857,
-    "ast_hash": "80416af5f08230dca7e301bfd73d2ea7",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": {
-    "mtime": 1795861485.4317362,
-    "seen": 1795863532.376387,
-    "ast_hash": "6ed6587b472076a1ee959592ae18faa0",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861485.4317362,
-    "seen": 1795863532.3763878,
-    "ast_hash": "4fd07f2ca00544071ed1a5981520ea7b",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png": {
-    "mtime": 1795861485.4327357,
-    "seen": 1795863532.3763888,
-    "ast_hash": "3c22b70088cdb94dbfcf8ddfe581036f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/android/app/src/main/res/playstore-icon.png": {
-    "mtime": 1795861485.433733,
-    "seen": 1795863532.3763902,
-    "ast_hash": "107cdc9edeaeb06053000d2485e4d863",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/assistance_icon.svg": {
-    "mtime": 1795861485.4357333,
-    "seen": 1795863532.3763912,
-    "ast_hash": "3642fafd368e91109a8fddb4587aab9d",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/chat.svg": {
-    "mtime": 1795861485.4357333,
-    "seen": 1795863532.3763924,
-    "ast_hash": "b157f9357bdfa94a7d7c674cee812858",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/check_icon.svg": {
-    "mtime": 1795861485.4357333,
-    "seen": 1795863532.3763936,
-    "ast_hash": "84443bee43d915d944064d3c174a55c3",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/circular.svg": {
-    "mtime": 1795861485.4357333,
-    "seen": 1795863532.3763945,
-    "ast_hash": "eab49beee2f6f75113ab964909b1d2cf",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/cleaning_icon.svg": {
-    "mtime": 1795861485.436735,
-    "seen": 1795863532.3763955,
-    "ast_hash": "a0641f8e528d9081931a159b72c94dd6",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/equipment_icon.svg": {
-    "mtime": 1795861485.436735,
-    "seen": 1795863532.3763967,
-    "ast_hash": "606dbddcff233329a2939e8128235800",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/gallery.svg": {
-    "mtime": 1795861485.436735,
-    "seen": 1795863532.3763976,
-    "ast_hash": "b2fe3fc90dee68e8f81ab311ad469674",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/history.svg": {
-    "mtime": 1795861485.436735,
-    "seen": 1795863532.3763986,
-    "ast_hash": "145892bcdfd0658ece24ca1b364607a2",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/history_active.svg": {
-    "mtime": 1795861485.436735,
-    "seen": 1795863532.3763995,
-    "ast_hash": "da9720151364592b548d59f06642d8e4",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/home.svg": {
-    "mtime": 1795861485.437734,
-    "seen": 1795863532.376401,
-    "ast_hash": "8aa6b3087e8ecce75e17b7b5c9a5afc6",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/home_active.svg": {
-    "mtime": 1795861485.437734,
-    "seen": 1795863532.376402,
-    "ast_hash": "ffb8f9175147ee11a7a644563651d7d3",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/infinity_1.svg": {
-    "mtime": 1795861485.437734,
-    "seen": 1795863532.3764029,
-    "ast_hash": "c4229eb3f4c0b499764f95941d1a1abc",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/infinity_2.svg": {
-    "mtime": 1795861485.437734,
-    "seen": 1795863532.3764045,
-    "ast_hash": "7f4adb9f6862f8c42302b450bcdbf91e",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/infinity_3.svg": {
-    "mtime": 1795861485.437734,
-    "seen": 1795863532.3764067,
-    "ast_hash": "99ba09057d43be4b47dcce6563e3e017",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/kidney.svg": {
-    "mtime": 1795861485.437734,
-    "seen": 1795863532.3764088,
-    "ast_hash": "06d6674c16785228dd074034de08e7b6",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/l_shaped.svg": {
-    "mtime": 1795861485.4387352,
-    "seen": 1795863532.3764105,
-    "ast_hash": "28d0db433839e10e99954f8f47fe3cf3",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/maintenance_icon.svg": {
-    "mtime": 1795861485.4387352,
-    "seen": 1795863532.3764117,
-    "ast_hash": "a76e55662f53ef84b53f2d3ab51022c2",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/notification_icon.svg": {
-    "mtime": 1795861485.4387352,
-    "seen": 1795863532.3764126,
-    "ast_hash": "350e3183b67eefbf75fcc47e6eca146a",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/oval.svg": {
-    "mtime": 1795861485.4387352,
-    "seen": 1795863532.3764136,
-    "ast_hash": "0e2dd73e99fdecb4e31b4707b0b3103e",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/payments.svg": {
-    "mtime": 1795861485.4387352,
-    "seen": 1795863532.3764148,
-    "ast_hash": "8f23a4cb36914092cfcf138adcf0c23c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/payments_active.svg": {
-    "mtime": 1795861485.4387352,
-    "seen": 1795863532.376416,
-    "ast_hash": "be9cbad857cf72934f2f0f9747adab1c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/profile.svg": {
-    "mtime": 1795861485.439734,
-    "seen": 1795863532.376417,
-    "ast_hash": "367977c2212e2f55817b6f6622be9ddc",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/profile_active.svg": {
-    "mtime": 1795861485.439734,
-    "seen": 1795863532.3764184,
-    "ast_hash": "97480495fab0cfb5cf563dfd37e3900f",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/rectangular.svg": {
-    "mtime": 1795861485.439734,
-    "seen": 1795863532.3764193,
-    "ast_hash": "d24c61e360f6c3927ace64935e98a298",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/special_lagoon.svg": {
-    "mtime": 1795861485.439734,
-    "seen": 1795863532.3764203,
-    "ast_hash": "e84f64e74e79d9bccb91135b40b62d7a",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/square.svg": {
-    "mtime": 1795861485.439734,
-    "seen": 1795863532.3764212,
-    "ast_hash": "cc9d3de3f758e429a33cd0bc1a5edd47",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/w_chat.svg": {
-    "mtime": 1795861485.440734,
-    "seen": 1795863532.3764224,
-    "ast_hash": "80cbd32d23c45df5eb09f6106ebc62fc",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/icons/water_icon.svg": {
-    "mtime": 1795861485.440734,
-    "seen": 1795863532.3764234,
-    "ast_hash": "03b9e9e6a1343270c2d5531cfa95100d",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/images/home_back.png": {
-    "mtime": 1795861485.4537334,
-    "seen": 1795863532.3764246,
-    "ast_hash": "47d47731d9f65e9b9535477846758131",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/images/splash_logo.png": {
-    "mtime": 1795861485.4547334,
-    "seen": 1795863532.3764255,
-    "ast_hash": "becaadd36d0af7cc9afbd431c6c50a58",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/images/welcome_background.jpg": {
-    "mtime": 1795861485.509007,
-    "seen": 1795863532.3764265,
-    "ast_hash": "7788850616598a34660647234657bdad",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/assets/images/white_logo.png": {
-    "mtime": 1795861485.5110073,
-    "seen": 1795863532.3764274,
-    "ast_hash": "447f06455a410660334244d182d19aa2",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png": {
-    "mtime": 1795861485.5150104,
-    "seen": 1795863532.3764286,
-    "ast_hash": "cf7a1e12604ed6142606c6826b9b5cf4",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png": {
-    "mtime": 1795861485.5150104,
-    "seen": 1795863532.3764293,
-    "ast_hash": "5306260f5cebeea7da4160c03ddb1e8a",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png": {
-    "mtime": 1795861485.5160096,
-    "seen": 1795863532.3764305,
-    "ast_hash": "892ce55fb881ecbc5ca6eb2651314985",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png": {
-    "mtime": 1795861485.5160096,
-    "seen": 1795863532.3764317,
-    "ast_hash": "7e929415fd65b35e1456d148d1e2dc6c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png": {
-    "mtime": 1795861485.5160096,
-    "seen": 1795863532.3764327,
-    "ast_hash": "b31030863ff1d6ac3d943e3323b55d83",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png": {
-    "mtime": 1795861485.5160096,
-    "seen": 1795863532.3764336,
-    "ast_hash": "6e4bbe296f0bad947c34f27346d8bbe4",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png": {
-    "mtime": 1795861485.5160096,
-    "seen": 1795863532.3764348,
-    "ast_hash": "5306260f5cebeea7da4160c03ddb1e8a",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png": {
-    "mtime": 1795861485.517008,
-    "seen": 1795863532.3764358,
-    "ast_hash": "83f8714eedc23e18a4e8fe1a2209d8dc",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png": {
-    "mtime": 1795861485.517008,
-    "seen": 1795863532.3764367,
-    "ast_hash": "6af07a1e41e0f986f45ba277d1126a00",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png": {
-    "mtime": 1795861485.517008,
-    "seen": 1795863532.3764377,
-    "ast_hash": "6af07a1e41e0f986f45ba277d1126a00",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png": {
-    "mtime": 1795861485.517008,
-    "seen": 1795863532.3764389,
-    "ast_hash": "8b6d1a38f7575a52659c280012ae425c",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png": {
-    "mtime": 1795861485.517008,
-    "seen": 1795863532.37644,
-    "ast_hash": "8c63d98f8679ae79d7f43757dad442c5",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png": {
-    "mtime": 1795861485.518008,
-    "seen": 1795863532.3764412,
-    "ast_hash": "bd6a5595f31a7b773e4a6191cf1c7b49",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png": {
-    "mtime": 1795861485.518008,
-    "seen": 1795863532.3764424,
-    "ast_hash": "cf23a4656884f1a99217b50412c7ec7e",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png": {
-    "mtime": 1795861485.5200093,
-    "seen": 1795863532.3764434,
-    "ast_hash": "00475915d81881e74732bc31206f0313",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png": {
-    "mtime": 1795861485.5200093,
-    "seen": 1795863532.3764443,
-    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png": {
-    "mtime": 1795861485.521011,
-    "seen": 1795863532.3764455,
-    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png": {
-    "mtime": 1795861485.521011,
-    "seen": 1795863532.3764467,
-    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/iTunesArtwork@1x.png": {
-    "mtime": 1795861485.5220108,
-    "seen": 1795863532.3764474,
-    "ast_hash": "3a68340fd373b497c170be824a267bf0",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/iTunesArtwork@2x.png": {
-    "mtime": 1795861485.5240102,
-    "seen": 1795863532.3764484,
-    "ast_hash": "00475915d81881e74732bc31206f0313",
-    "semantic_hash": ""
-  },
-  "purepool_flutter/ios/Runner/Assets.xcassets/iTunesArtwork@3x.png": {
-    "mtime": 1795861485.527011,
-    "seen": 1795863532.3764496,
-    "ast_hash": "d7fc31e6ca1702b49b4714b198eb369d",
     "semantic_hash": ""
   },
   "purepool_main_app/assets/icons/assistance_icon.svg": {
@@ -7218,9 +4890,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/assets/images/adaptive-icon.png": {
-    "mtime": 1795861310.2387395,
-    "seen": 1795863532.376485,
-    "ast_hash": "45f074bf53649748dfbc7f8c28d05070",
+    "mtime": 1796890708.9604023,
+    "seen": 1797935608.9245713,
+    "ast_hash": "245a0baa7e80672f9105a3c17276aa78",
     "semantic_hash": ""
   },
   "purepool_main_app/assets/images/favicon.png": {
@@ -7236,9 +4908,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/assets/images/icon.png": {
-    "mtime": 1795861310.1811805,
-    "seen": 1795863532.3764882,
-    "ast_hash": "6c68fd8b916f7e6f9f2fabc1a4831b55",
+    "mtime": 1796890708.9774034,
+    "seen": 1797935608.9245763,
+    "ast_hash": "141d0081d957da7861109680c79dc1a7",
     "semantic_hash": ""
   },
   "purepool_main_app/assets/images/splash.png": {
@@ -7263,450 +4935,6 @@
     "mtime": 1795861485.5110073,
     "seen": 1795863532.3764925,
     "ast_hash": "447f06455a410660334244d182d19aa2",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/ic_launcher-web.png": {
-    "mtime": 1795861589.084129,
-    "seen": 1795863532.376494,
-    "ast_hash": "82991f2b6278374b0a2c5829a62a3258",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher.png": {
-    "mtime": 1795861589.0859754,
-    "seen": 1795863532.3764954,
-    "ast_hash": "4f063b2dbb800e5669c6bdae8521cc86",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861589.0859754,
-    "seen": 1795863532.3764963,
-    "ast_hash": "21064a2187817aa4e30e3b9ab7b66205",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png": {
-    "mtime": 1795861589.0859754,
-    "seen": 1795863532.376498,
-    "ast_hash": "088fc32294d11e30005c3270620d03ce",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-ldpi/ic_launcher.png": {
-    "mtime": 1795861589.08698,
-    "seen": 1795863532.3765,
-    "ast_hash": "edd27703a57784d8528de8e66c17ff7c",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-ldpi/ic_launcher_round.png": {
-    "mtime": 1795861589.08698,
-    "seen": 1795863532.3765018,
-    "ast_hash": "7c1b2085e462f710f56e4c36c9d2b63a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher.png": {
-    "mtime": 1795861589.08698,
-    "seen": 1795863532.3765035,
-    "ast_hash": "f2aa49b5948ae2fad0aa7286f4d38a7e",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861589.087979,
-    "seen": 1795863532.3765047,
-    "ast_hash": "b85fb2b13bf0f54bb4789bfea7eef631",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png": {
-    "mtime": 1795861589.087979,
-    "seen": 1795863532.3765056,
-    "ast_hash": "115ced9e66601cd55aafe17da9880c66",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png": {
-    "mtime": 1795861589.087979,
-    "seen": 1795863532.376507,
-    "ast_hash": "ff2704cb5ee34890d698691b63edef6c",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861589.087979,
-    "seen": 1795863532.3765085,
-    "ast_hash": "350542ec8cf6c6f9a642aad31c3a57c6",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png": {
-    "mtime": 1795861589.088979,
-    "seen": 1795863532.3765097,
-    "ast_hash": "b0767e6abc18838c610d608a8c228842",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": {
-    "mtime": 1795861589.088979,
-    "seen": 1795863532.3765106,
-    "ast_hash": "06d6af047b700c92d18403a5b2e8ffcb",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861589.088979,
-    "seen": 1795863532.3765118,
-    "ast_hash": "2f37c41a3752958212ef5e152b7a3fe2",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png": {
-    "mtime": 1795861589.0899787,
-    "seen": 1795863532.3765128,
-    "ast_hash": "5332b5c407ce3c3e5e9a48bb03db78cf",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": {
-    "mtime": 1795861589.0899787,
-    "seen": 1795863532.3765137,
-    "ast_hash": "e6c3b18085fb8daa23f28cc35d90700b",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png": {
-    "mtime": 1795861589.0899787,
-    "seen": 1795863532.3765152,
-    "ast_hash": "65375bc993dfa315e5f07c7348fc1420",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png": {
-    "mtime": 1795861589.090982,
-    "seen": 1795863532.376516,
-    "ast_hash": "c12e23b8f85c3a647557bcdfb9d97fb7",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/android/app/src/main/res/playstore-icon.png": {
-    "mtime": 1795861589.090982,
-    "seen": 1795863532.376517,
-    "ast_hash": "4d4ce3b61e1abcdc0f5451eb17a18197",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/assistance_icon.svg": {
-    "mtime": 1795861589.0939834,
-    "seen": 1795863532.3765178,
-    "ast_hash": "3642fafd368e91109a8fddb4587aab9d",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/attach_icon.svg": {
-    "mtime": 1795861589.0939834,
-    "seen": 1795863532.3765192,
-    "ast_hash": "4bb31a396a9c9c7c2f6ba16ae22548ad",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/chat.svg": {
-    "mtime": 1795861589.0939834,
-    "seen": 1795863532.3765202,
-    "ast_hash": "b9d842515ebc1594fac9e2e893087b8a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/chat_active.svg": {
-    "mtime": 1795861589.0939834,
-    "seen": 1795863532.376521,
-    "ast_hash": "db3baf222a211084cc9966a815ce91cb",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/check_icon.svg": {
-    "mtime": 1795861589.0939834,
-    "seen": 1795863532.376522,
-    "ast_hash": "84443bee43d915d944064d3c174a55c3",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/circular.svg": {
-    "mtime": 1795861589.0939834,
-    "seen": 1795863532.376523,
-    "ast_hash": "eab49beee2f6f75113ab964909b1d2cf",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/cleaning_icon.svg": {
-    "mtime": 1795861589.0949826,
-    "seen": 1795863532.376524,
-    "ast_hash": "a0641f8e528d9081931a159b72c94dd6",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/equipment_icon.svg": {
-    "mtime": 1795861589.0949826,
-    "seen": 1795863532.376526,
-    "ast_hash": "606dbddcff233329a2939e8128235800",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/gallery.svg": {
-    "mtime": 1795861589.0949826,
-    "seen": 1795863532.376528,
-    "ast_hash": "b2fe3fc90dee68e8f81ab311ad469674",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/home.svg": {
-    "mtime": 1795861589.0949826,
-    "seen": 1795863532.3765297,
-    "ast_hash": "8aa6b3087e8ecce75e17b7b5c9a5afc6",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/home_active.svg": {
-    "mtime": 1795861589.0949826,
-    "seen": 1795863532.3765314,
-    "ast_hash": "ffb8f9175147ee11a7a644563651d7d3",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/infinity_1.svg": {
-    "mtime": 1795861589.0959833,
-    "seen": 1795863532.3765328,
-    "ast_hash": "c4229eb3f4c0b499764f95941d1a1abc",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/infinity_2.svg": {
-    "mtime": 1795861589.0959833,
-    "seen": 1795863532.3765337,
-    "ast_hash": "7f4adb9f6862f8c42302b450bcdbf91e",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/infinity_3.svg": {
-    "mtime": 1795861589.0959833,
-    "seen": 1795863532.3765347,
-    "ast_hash": "99ba09057d43be4b47dcce6563e3e017",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/kidney.svg": {
-    "mtime": 1795861589.0959833,
-    "seen": 1795863532.3765361,
-    "ast_hash": "06d6674c16785228dd074034de08e7b6",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/l_shaped.svg": {
-    "mtime": 1795861589.0959833,
-    "seen": 1795863532.376537,
-    "ast_hash": "28d0db433839e10e99954f8f47fe3cf3",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/maintenance_icon.svg": {
-    "mtime": 1795861589.0959833,
-    "seen": 1795863532.3765383,
-    "ast_hash": "a76e55662f53ef84b53f2d3ab51022c2",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/notification_icon.svg": {
-    "mtime": 1795861589.0969818,
-    "seen": 1795863532.3765395,
-    "ast_hash": "350e3183b67eefbf75fcc47e6eca146a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/oval.svg": {
-    "mtime": 1795861589.0969818,
-    "seen": 1795863532.3765411,
-    "ast_hash": "0e2dd73e99fdecb4e31b4707b0b3103e",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/plus.svg": {
-    "mtime": 1795861589.0969818,
-    "seen": 1795863532.3765426,
-    "ast_hash": "04afde8b619fd94bd0a724e1854c9a71",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/profile.svg": {
-    "mtime": 1795861589.0969818,
-    "seen": 1795863532.3765435,
-    "ast_hash": "367977c2212e2f55817b6f6622be9ddc",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/profile_active.svg": {
-    "mtime": 1795861589.0969818,
-    "seen": 1795863532.3765445,
-    "ast_hash": "97480495fab0cfb5cf563dfd37e3900f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/rectangular.svg": {
-    "mtime": 1795861589.0969818,
-    "seen": 1795863532.3765454,
-    "ast_hash": "d24c61e360f6c3927ace64935e98a298",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/schedule.svg": {
-    "mtime": 1795861589.0979831,
-    "seen": 1795863532.3765466,
-    "ast_hash": "db412a069a09774d29bd9bf152272788",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/schedule_active.svg": {
-    "mtime": 1795861589.0979831,
-    "seen": 1795863532.3765476,
-    "ast_hash": "70e5cb7061ebb304746ea2cb0dbe8912",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/send_icon.svg": {
-    "mtime": 1795861589.0979831,
-    "seen": 1795863532.3765488,
-    "ast_hash": "ed8293f57ac7fa9ed987a9e402fef1e1",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/special_lagoon.svg": {
-    "mtime": 1795861589.0979831,
-    "seen": 1795863532.37655,
-    "ast_hash": "e84f64e74e79d9bccb91135b40b62d7a",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/square.svg": {
-    "mtime": 1795861589.098983,
-    "seen": 1795863532.376551,
-    "ast_hash": "cc9d3de3f758e429a33cd0bc1a5edd47",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/w_chat.svg": {
-    "mtime": 1795861589.098983,
-    "seen": 1795863532.3765519,
-    "ast_hash": "80cbd32d23c45df5eb09f6106ebc62fc",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/icons/water_icon.svg": {
-    "mtime": 1795861589.098983,
-    "seen": 1795863532.3765533,
-    "ast_hash": "03b9e9e6a1343270c2d5531cfa95100d",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/images/home_back.png": {
-    "mtime": 1795861589.1124594,
-    "seen": 1795863532.3765545,
-    "ast_hash": "47d47731d9f65e9b9535477846758131",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/images/splash_logo.png": {
-    "mtime": 1795861589.1144643,
-    "seen": 1795863532.3765557,
-    "ast_hash": "becaadd36d0af7cc9afbd431c6c50a58",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/images/welcome_background.jpg": {
-    "mtime": 1795861589.1724594,
-    "seen": 1795863532.3765569,
-    "ast_hash": "7788850616598a34660647234657bdad",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/assets/images/white_logo.png": {
-    "mtime": 1795861589.1754591,
-    "seen": 1795863532.3765578,
-    "ast_hash": "447f06455a410660334244d182d19aa2",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png": {
-    "mtime": 1795861589.1794593,
-    "seen": 1795863532.376559,
-    "ast_hash": "877d90352a30beee21d9b49c65e59d82",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png": {
-    "mtime": 1795861589.1794593,
-    "seen": 1795863532.3765602,
-    "ast_hash": "66684cab01035ad6846f75f4e7421754",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png": {
-    "mtime": 1795861589.1794593,
-    "seen": 1795863532.3765612,
-    "ast_hash": "d84098b7459c2fe3b586ac6786a5f425",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png": {
-    "mtime": 1795861589.1804605,
-    "seen": 1795863532.376562,
-    "ast_hash": "62a69cea5b73912ba190969de0d1aa01",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png": {
-    "mtime": 1795861589.1804605,
-    "seen": 1795863532.3765633,
-    "ast_hash": "fbbd355ee2b748f6c1d396b63aea16a2",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png": {
-    "mtime": 1795861589.1804605,
-    "seen": 1795863532.3765645,
-    "ast_hash": "ebaaff8dd7c8d71f4818d2f6578656c0",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png": {
-    "mtime": 1795861589.1804605,
-    "seen": 1795863532.3765655,
-    "ast_hash": "66684cab01035ad6846f75f4e7421754",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png": {
-    "mtime": 1795861589.18146,
-    "seen": 1795863532.3765664,
-    "ast_hash": "438429dee4aea2a093cbed85da101f7f",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png": {
-    "mtime": 1795861589.18146,
-    "seen": 1795863532.3765676,
-    "ast_hash": "4a1e55080ea6a2e71e31d3c05e80e0bd",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png": {
-    "mtime": 1795861589.18146,
-    "seen": 1795863532.3765686,
-    "ast_hash": "4a1e55080ea6a2e71e31d3c05e80e0bd",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png": {
-    "mtime": 1795861589.18146,
-    "seen": 1795863532.3765697,
-    "ast_hash": "ca8a11882ecc44274df9deb850555472",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png": {
-    "mtime": 1795861589.1824608,
-    "seen": 1795863532.376571,
-    "ast_hash": "901bff5f8c6f5f4e8c2e31e1bc12832b",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png": {
-    "mtime": 1795861589.1824608,
-    "seen": 1795863532.3765721,
-    "ast_hash": "edbd5da18a66f389dac5f8a83dc96717",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png": {
-    "mtime": 1795861589.1824608,
-    "seen": 1795863532.376573,
-    "ast_hash": "b0a198baaa68290c63381b5f064bdbcc",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/ItunesArtwork@2x.png": {
-    "mtime": 1795861589.1844597,
-    "seen": 1795863532.3765743,
-    "ast_hash": "b3c10efd69a8352bc73669a5006ac900",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png": {
-    "mtime": 1795861589.1854596,
-    "seen": 1795863532.376575,
-    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png": {
-    "mtime": 1795861589.1854596,
-    "seen": 1795863532.376576,
-    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png": {
-    "mtime": 1795861589.1854596,
-    "seen": 1795863532.3765774,
-    "ast_hash": "978c1bee49d7ad5fc1a4d81099b13e18",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/iTunesArtwork@1x.png": {
-    "mtime": 1795861589.1864593,
-    "seen": 1795863532.3765783,
-    "ast_hash": "4d4ce3b61e1abcdc0f5451eb17a18197",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/iTunesArtwork@2x.png": {
-    "mtime": 1795861589.18846,
-    "seen": 1795863532.376579,
-    "ast_hash": "b3c10efd69a8352bc73669a5006ac900",
-    "semantic_hash": ""
-  },
-  "purepool_technician_flutter/ios/Runner/Assets.xcassets/iTunesArtwork@3x.png": {
-    "mtime": 1795861589.1924593,
-    "seen": 1795863532.3765802,
-    "ast_hash": "a5ed1c94694e01424c3ea6555194bc7e",
     "semantic_hash": ""
   },
   "purepool_main_app/src/components/ui/GradientButton.tsx": {
@@ -7818,9 +5046,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/data.ts": {
-    "mtime": 1796026900.390947,
-    "seen": 1796026909.974276,
-    "ast_hash": "0f02f3f193fb5980857f6aadfa307297",
+    "mtime": 1797999167.043768,
+    "seen": 1797999304.9736054,
+    "ast_hash": "ff378a626f786242a2ff95638d79d1fa",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/nav.ts": {
@@ -7896,9 +5124,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/components/DialogShell.tsx": {
-    "mtime": 1795923659.5148382,
-    "seen": 1795923677.6156507,
-    "ast_hash": "6d1c669fd257bf34f5baa1f53120672e",
+    "mtime": 1797994634.169766,
+    "seen": 1797999304.973598,
+    "ast_hash": "caa6ceb88a9806ed9038719b0e7cea79",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/components/EmptyHeaderScreen.tsx": {
@@ -7950,15 +5178,15 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/ProfileScreen.tsx": {
-    "mtime": 1796011742.5507634,
-    "seen": 1796011791.246667,
-    "ast_hash": "7ebef6f34f7a2701f4a1ed430ecca860",
+    "mtime": 1796890834.927431,
+    "seen": 1797935608.9240801,
+    "ast_hash": "6379da53b1747f68d8d2119cbda20e4d",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/home/HomeScreen.tsx": {
-    "mtime": 1796448627.63398,
-    "seen": 1796448638.433041,
-    "ast_hash": "b43f51d815b40449d8f2fc5857c52761",
+    "mtime": 1796890834.9244306,
+    "seen": 1797935608.9240205,
+    "ast_hash": "4aa0e034f463407c6274aed3580be29b",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/pool-registration/PoolPhotosScreen.tsx": {
@@ -8010,27 +5238,27 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/ChangePasswordScreen.tsx": {
-    "mtime": 1796450207.650653,
-    "seen": 1796451295.3060672,
-    "ast_hash": "5d64276818fcc420e1393a2486dfdf06",
+    "mtime": 1797994622.0258026,
+    "seen": 1797999304.9736078,
+    "ast_hash": "fe5e1a8e3ea6295df4c64706db37aeef",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/EditProfileScreen.tsx": {
-    "mtime": 1796009988.695354,
-    "seen": 1796009992.623504,
-    "ast_hash": "aeb96ee6c68be8f6f1fcdc903251b31c",
+    "mtime": 1797994622.0268028,
+    "seen": 1797999304.9736097,
+    "ast_hash": "52703b598e2664950d27562788a40f1c",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/MyPoolDetailScreen.tsx": {
-    "mtime": 1796011117.2088332,
-    "seen": 1796011176.4543674,
-    "ast_hash": "a0fe08e55e0b8b4154babffc2de32f79",
+    "mtime": 1797937024.5786006,
+    "seen": 1797999304.9736147,
+    "ast_hash": "ad9ff90c538f6f94314887c55405ce5c",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/MyPoolsScreen.tsx": {
-    "mtime": 1796011117.1114082,
-    "seen": 1796011176.4543686,
-    "ast_hash": "2490bc564d82db0bd2940e9a73b0fef5",
+    "mtime": 1796890834.9264307,
+    "seen": 1797935608.9240742,
+    "ast_hash": "f9c4d9b58c404c548c00349841170f12",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/PasswordSecurityScreen.tsx": {
@@ -8106,9 +5334,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/auth/SignInScreen.tsx": {
-    "mtime": 1796009745.2250645,
-    "seen": 1796009752.1560686,
-    "ast_hash": "b36f67db4d798049314e2f38467a0767",
+    "mtime": 1796891096.8985634,
+    "seen": 1797935608.9239802,
+    "ast_hash": "b6aaed11153a8795f00d58e3f6db9ed7",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/auth/WelcomeScreen.tsx": {
@@ -8334,15 +5562,15 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/home/PoolDetailScreen.tsx": {
-    "mtime": 1796011764.443952,
-    "seen": 1796011791.2466106,
-    "ast_hash": "034ebaa65c3796720220f3f2ae4b1e39",
+    "mtime": 1796890898.0090652,
+    "seen": 1797935608.9240217,
+    "ast_hash": "e7fa94f852e61fd268a48029fe325ea8",
     "semantic_hash": ""
   },
   "purepool_technician_app/app.json": {
-    "mtime": 1796104943.0946543,
-    "seen": 1796105071.9303572,
-    "ast_hash": "c37cbce689289a36a41a690c0bba1529",
+    "mtime": 1796890717.3785906,
+    "seen": 1797935608.9241457,
+    "ast_hash": "10f8f173f8c3ffed91391c2f27a4c915",
     "semantic_hash": ""
   },
   "purepool_technician_app/eas.json": {
@@ -8364,9 +5592,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/baseApi.ts": {
-    "mtime": 1796027705.76917,
-    "seen": 1796027735.5302339,
-    "ast_hash": "3d53c9978ad45816b1ca922088a3fb37",
+    "mtime": 1796890816.3847065,
+    "seen": 1797935608.924153,
+    "ast_hash": "98e4ea771d6be559fb7fa8eaf5816ee9",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/endpoints.ts": {
@@ -8502,9 +5730,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/app/_layout.tsx": {
-    "mtime": 1796009292.8028796,
-    "seen": 1796009537.1450078,
-    "ast_hash": "64fbb77c46007af07c6ceb48968336c2",
+    "mtime": 1797994210.2323806,
+    "seen": 1797999304.973736,
+    "ast_hash": "fe8a99e4506474408e0733df7782e7c8",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/app/index.tsx": {
@@ -8592,9 +5820,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/auth/SignInScreen.tsx": {
-    "mtime": 1796009744.2072473,
-    "seen": 1796009752.15624,
-    "ast_hash": "2842362e284916ab85e82141baab92e2",
+    "mtime": 1796891096.8985634,
+    "seen": 1797935608.9242535,
+    "ast_hash": "dcccf97c80f677f60344b76e7a256c48",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/auth/components.tsx": {
@@ -8634,9 +5862,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/components/DialogShell.tsx": {
-    "mtime": 1795923659.5188367,
-    "seen": 1795923677.6157808,
-    "ast_hash": "6d1c669fd257bf34f5baa1f53120672e",
+    "mtime": 1797994634.169766,
+    "seen": 1797999304.9737823,
+    "ast_hash": "caa6ceb88a9806ed9038719b0e7cea79",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/components/LegalScaffold.tsx": {
@@ -8670,15 +5898,15 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/ChangePasswordScreen.tsx": {
-    "mtime": 1796450207.650653,
-    "seen": 1796451295.3062782,
-    "ast_hash": "baed9dd6a4ca714e0da5e0b8950021e9",
+    "mtime": 1797994622.0288036,
+    "seen": 1797999304.9737895,
+    "ast_hash": "4544a9f3bf86e22c60a7278ea83e0872",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/EditProfileScreen.tsx": {
-    "mtime": 1796009802.2104394,
-    "seen": 1796009882.5089269,
-    "ast_hash": "94c2505b9c1c74fc74176a15e1c4f278",
+    "mtime": 1797994622.0288036,
+    "seen": 1797999304.9737906,
+    "ast_hash": "4acb83556636ab9b608bf5bd5ece1a1d",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/FaqScreen.tsx": {
@@ -8700,9 +5928,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/ProfileScreen.tsx": {
-    "mtime": 1796009788.7719517,
-    "seen": 1796009882.5089338,
-    "ast_hash": "e02f964de644f199bd7d1f8eefe4f83d",
+    "mtime": 1796890834.927431,
+    "seen": 1797935608.924298,
+    "ast_hash": "513e629d81293df8d17482310918e068",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/profile/screens/SimpleScreens.tsx": {
@@ -9000,9 +6228,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/assets/images/adaptive-icon.png": {
-    "mtime": 1795861310.0,
-    "seen": 1795864839.1338437,
-    "ast_hash": "45f074bf53649748dfbc7f8c28d05070",
+    "mtime": 1796890709.0094104,
+    "seen": 1797935608.92463,
+    "ast_hash": "01e8b699c0452ff6e307207273f792e8",
     "semantic_hash": ""
   },
   "purepool_technician_app/assets/images/favicon.png": {
@@ -9018,9 +6246,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/assets/images/icon.png": {
-    "mtime": 1795861310.0,
-    "seen": 1795864839.1338484,
-    "ast_hash": "6c68fd8b916f7e6f9f2fabc1a4831b55",
+    "mtime": 1796890709.027913,
+    "seen": 1797935608.9246342,
+    "ast_hash": "efdee0435280c934357bf1ead85fe7e2",
     "semantic_hash": ""
   },
   "purepool_technician_app/assets/images/splash.png": {
@@ -9126,9 +6354,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/service-visit/details/ServiceDetailsScreen.tsx": {
-    "mtime": 1796115403.431663,
-    "seen": 1796115404.492431,
-    "ast_hash": "ea009be3e801e6b35488391d0452aa6e",
+    "mtime": 1796890898.0100653,
+    "seen": 1797935608.924328,
+    "ast_hash": "8755e080251c5425448a4701afc36d63",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/service-visit/SheetShell.tsx": {
@@ -9144,9 +6372,9 @@
     "semantic_hash": ""
   },
   "purepool_technician_app/src/features/chat/ChatDetailsScreen.tsx": {
-    "mtime": 1796105148.4177737,
-    "seen": 1796105418.6951857,
-    "ast_hash": "5a9f75b88a1f1a9b6ee3078d2863bc0f",
+    "mtime": 1797994622.027832,
+    "seen": 1797999304.973771,
+    "ast_hash": "e2c7bac438a1b1b2f770ca42dcc005b2",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/app/(main)/chat-details.tsx": {
@@ -9432,9 +6660,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/MyPlansScreen.tsx": {
-    "mtime": 1796011736.3900754,
-    "seen": 1796011791.2466555,
-    "ast_hash": "f529c3686de122e35a4d69c0a9a731c2",
+    "mtime": 1796890834.927431,
+    "seen": 1797935608.924071,
+    "ast_hash": "889272e2a26e3cb922ea64bcbfc3e329",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/profile/screens/NotificationSettingsScreen.tsx": {
@@ -9456,9 +6684,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/poolApi.ts": {
-    "mtime": 1796010917.8012235,
-    "seen": 1796010958.541535,
-    "ast_hash": "7df8af351e74ec86d280307da5315ca1",
+    "mtime": 1797937024.5200143,
+    "seen": 1797999304.9734244,
+    "ast_hash": "bf294989144f684b28a0c8bba3eeeee2",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/poolsApi.ts": {
@@ -9510,9 +6738,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/quoteTypes.ts": {
-    "mtime": 1796011665.3023198,
-    "seen": 1796011726.5453012,
-    "ast_hash": "62b9e95d71fc1b01faf2b58cf25a347e",
+    "mtime": 1797937035.5826178,
+    "seen": 1797999304.9734273,
+    "ast_hash": "ad3598a923c813785e77b48a3bb878d2",
     "semantic_hash": ""
   },
   "purepool_main_app/src/app/(main)/contract-details.tsx": {
@@ -9534,9 +6762,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/contracts/ContractDetailsScreen.tsx": {
-    "mtime": 1796105072.1881804,
-    "seen": 1796105082.8426452,
-    "ast_hash": "d076e50f5860c26f7f8d6f67fd8d8b30",
+    "mtime": 1797994622.024664,
+    "seen": 1797999304.9735568,
+    "ast_hash": "6b114cff6e896475996ca78d26b458df",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/contracts/ContractStatusBadge.tsx": {
@@ -9546,9 +6774,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/contracts/ContractsScreen.tsx": {
-    "mtime": 1796011777.885552,
-    "seen": 1796011791.2465987,
-    "ast_hash": "9e549bddcf3d5379eb4a741c29305329",
+    "mtime": 1796890834.9264307,
+    "seen": 1797935608.9240038,
+    "ast_hash": "8b8be77f300d90672f81830f8b1b7950",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/contracts/contractView.ts": {
@@ -9582,9 +6810,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/quotes/QuoteDetailsScreen.tsx": {
-    "mtime": 1796469844.6808686,
-    "seen": 1796469883.026719,
-    "ast_hash": "548690cb14db4fd3c9ff0622f492e2c4",
+    "mtime": 1797937054.9376552,
+    "seen": 1797999304.9736261,
+    "ast_hash": "ede22b46ab4091191df48c879374fdb7",
     "semantic_hash": ""
   },
   "purepool_main_app/src/api/invoiceApi.ts": {
@@ -9690,9 +6918,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/service-request/RequestDetailsScreen.tsx": {
-    "mtime": 1796026805.1830244,
-    "seen": 1796026814.4033716,
-    "ast_hash": "d6bd6afac41ce9d0e913bcdf0188bd7c",
+    "mtime": 1796890898.0090652,
+    "seen": 1797935608.9241047,
+    "ast_hash": "844965d18f9aaf9f9c388e961d4ced84",
     "semantic_hash": ""
   },
   "purepool_technician_app/src/api/chatApi.ts": {
@@ -9726,9 +6954,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/support-chat/chatView.tsx": {
-    "mtime": 1796026819.468137,
-    "seen": 1796026843.2102396,
-    "ast_hash": "ab29fc621b23ac5be995103809d18fff",
+    "mtime": 1796890898.0090652,
+    "seen": 1797935608.9241147,
+    "ast_hash": "5a7f61ecc45af074a925a5fa11381175",
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/support-chat/useThread.ts": {
@@ -9744,9 +6972,9 @@
     "semantic_hash": ""
   },
   "purepool_main_app/src/features/support-chat/ChatThread.tsx": {
-    "mtime": 1796028120.8635695,
-    "seen": 1796029866.6871161,
-    "ast_hash": "246ce72a7a908b151ff94725b3b478a0",
+    "mtime": 1797994622.0268028,
+    "seen": 1797999304.9736457,
+    "ast_hash": "e80f20a363c0f6db569eae16dabc2e0c",
     "semantic_hash": ""
   },
   "purepool_main_app/src/lib/socket.ts": {
@@ -9954,21 +7182,21 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/test-tracker.md": {
-    "mtime": 1796532808.4746578,
-    "seen": 1796532839.7500985,
-    "ast_hash": "85dac4828fd4a0c504346150873aa0ac",
+    "mtime": 1797826567.215726,
+    "seen": 1797935608.924441,
+    "ast_hash": "5dc4307bacc44be2ea0249105b976608",
     "semantic_hash": ""
   },
   "backend_purepool/tests/customer-deletion.test.js": {
-    "mtime": 1796446939.0097735,
-    "seen": 1796447337.2264676,
-    "ast_hash": "2e6bfb9b8836b2fe673f6dda5c91d538",
+    "mtime": 1797822549.504873,
+    "seen": 1797935608.922858,
+    "ast_hash": "170d15e8080a9f4c2240b35a543856ea",
     "semantic_hash": ""
   },
   "project-docs/05-delivery/owner-flow-tests.md": {
-    "mtime": 1796532824.6281238,
-    "seen": 1796532839.7500553,
-    "ast_hash": "955bf75f77cce37d3f7f1cac9ed4c88e",
+    "mtime": 1797826567.2167726,
+    "seen": 1797935608.9244127,
+    "ast_hash": "69da3b89c3eefc9c5d928a4760719714",
     "semantic_hash": ""
   },
   "purepool_main_app/src/components/ui/SpinLoader.tsx": {
@@ -9984,9 +7212,9 @@
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/Components/Quotes/QuoteProgress.tsx": {
-    "mtime": 1796462274.3395216,
-    "seen": 1796462300.6577113,
-    "ast_hash": "c1720aa42be1f5d1350e2a54e86cf1af",
+    "mtime": 1797821461.2118647,
+    "seen": 1797935608.9230158,
+    "ast_hash": "b7adf35188fa178344c1a8194e5af237",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/src/utils/dateOnly.ts": {
@@ -10002,9 +7230,9 @@
     "semantic_hash": ""
   },
   "project-docs/05-delivery/deploy-guide.md": {
-    "mtime": 1796888064.170401,
-    "seen": 1796888075.984694,
-    "ast_hash": "c585893e930643788c16bd18063f31a0",
+    "mtime": 1797992268.86236,
+    "seen": 1797999304.9739063,
+    "ast_hash": "bb6bc7fec6ccda93b09041a59ec46ca1",
     "semantic_hash": ""
   },
   "pure_pool_backoffice_admin_dashboard/vercel.json": {
@@ -10013,10 +7241,358 @@
     "ast_hash": "3ce034f37a6661efc8073a99b87d2c87",
     "semantic_hash": ""
   },
-  "app-template/package-lock.json": {
-    "mtime": 1795861909.2872736,
-    "seen": 1795863532.3765814,
-    "ast_hash": "0bd72f463c23144201b0713759ab6bde",
+  "backend_purepool/src/services/inventory.service.js": {
+    "mtime": 1797992831.5500915,
+    "seen": 1797999304.9724953,
+    "ast_hash": "366078ab0f1b71b5592a82cacdd88cdf",
+    "semantic_hash": ""
+  },
+  "backend_purepool/src/services/shared/documents.js": {
+    "mtime": 1797936231.5166752,
+    "seen": 1797936299.3469515,
+    "ast_hash": "0da4fa8585f04246e7a4ca5e4b6f6ab9",
+    "semantic_hash": ""
+  },
+  "backend_purepool/src/services/shared/service-terms.js": {
+    "mtime": 1797936231.517675,
+    "seen": 1797936299.3469567,
+    "ast_hash": "6c5608ee877ba33be5af2f2cba09b61a",
+    "semantic_hash": ""
+  },
+  "backend_purepool/src/utils/pdf-metrics.js": {
+    "mtime": 1797820731.047618,
+    "seen": 1797935608.9228516,
+    "ast_hash": "ae0b5017b7962fbf3ff526083a09a3a5",
+    "semantic_hash": ""
+  },
+  "backend_purepool/tests/helpers/mongo.js": {
+    "mtime": 1797822548.3993225,
+    "seen": 1797935608.9228663,
+    "ast_hash": "36d9fcac898f8c03982a5ed6e87851aa",
+    "semantic_hash": ""
+  },
+  "backend_purepool/tests/pdf.test.js": {
+    "mtime": 1797820884.9103248,
+    "seen": 1797935608.9228752,
+    "ast_hash": "a6db1bbf30102770ddea0efc04a045a4",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/lib/translateGuard.ts": {
+    "mtime": 1797666974.4273899,
+    "seen": 1797935608.9231846,
+    "ast_hash": "704cb7322db3880061f17e9e1dfca691",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/quotes/details/QuoteTermsModal.tsx": {
+    "mtime": 1797821443.0049334,
+    "seen": 1797935608.923567,
+    "ast_hash": "4a7334ce2f45ca78718fe36e242979bd",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/lib/translateGuard.ts": {
+    "mtime": 1797667102.7305398,
+    "seen": 1797935608.9237525,
+    "ast_hash": "cea0efcd52bd9a0fa1cdc5cf1948df3c",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/components/ui/ImageViewer.tsx": {
+    "mtime": 1796890886.0223188,
+    "seen": 1797935608.9239511,
+    "ast_hash": "9e06f1f07d680908b0eb256cead9d832",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/features/quotes/QuoteTermsDialog.tsx": {
+    "mtime": 1797821443.0059335,
+    "seen": 1797935608.9240904,
+    "ast_hash": "e64b71f8b05dda24026269cd48ade0fc",
+    "semantic_hash": ""
+  },
+  "purepool_main_app/src/lib/pullRefresh.tsx": {
+    "mtime": 1796890816.3837013,
+    "seen": 1797935608.9241314,
+    "ast_hash": "fc96e4086ba962f4ddeea8ce319bcb0d",
+    "semantic_hash": ""
+  },
+  "purepool_technician_app/src/components/ui/ImageViewer.tsx": {
+    "mtime": 1796890886.0453353,
+    "seen": 1797935608.9242318,
+    "ast_hash": "9e06f1f07d680908b0eb256cead9d832",
+    "semantic_hash": ""
+  },
+  "purepool_technician_app/src/lib/pullRefresh.tsx": {
+    "mtime": 1796890816.3857074,
+    "seen": 1797935608.9243422,
+    "ast_hash": "fc96e4086ba962f4ddeea8ce319bcb0d",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/client-documents/invoice-example-FAC-2026-0002.pdf": {
+    "mtime": 1797820649.8894408,
+    "seen": 1797935608.9244666,
+    "ast_hash": "c31e59b602e2ee73c62fd9b57a9b3e3a",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/client-documents/quote-example-PRE-2026-0002.pdf": {
+    "mtime": 1797820649.8634405,
+    "seen": 1797935608.924468,
+    "ast_hash": "2df2e491cd8342f9c9e1a9d12d710d6d",
+    "semantic_hash": ""
+  },
+  "backend_purepool/src/assets/logo.jpg": {
+    "mtime": 1797820650.4687977,
+    "seen": 1797935608.9244692,
+    "ast_hash": "9111d041478179c728bb0dcca602e94d",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/client-documents/old-contract-pdf-2026-12-21.png": {
+    "mtime": 1797820649.916449,
+    "seen": 1797935608.9244733,
+    "ast_hash": "6a9cd5be0d6018aa6a5a020c04214848",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/client-documents/terms-balance-2026-12-22.png": {
+    "mtime": 1797934811.930863,
+    "seen": 1797935608.9244745,
+    "ast_hash": "86344b452dbc0e8c6f1cfd704f320cda",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/client-documents/terms-first-in-line-2026-12-22.png": {
+    "mtime": 1797934812.0264258,
+    "seen": 1797935608.9244754,
+    "ast_hash": "97e349b84f65f2baf13e905ded89927f",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/client-documents/terms-infinity-2026-12-22.png": {
+    "mtime": 1797934811.953905,
+    "seen": 1797935608.9244769,
+    "ast_hash": "097386b778630b02c334c0ffd1801e50",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/client-documents/terms-oasis-service-2026-12-22.png": {
+    "mtime": 1797934812.0019093,
+    "seen": 1797935608.9244776,
+    "ast_hash": "7c343fece568695daec88fc47ed87a9c",
+    "semantic_hash": ""
+  },
+  "project-docs/03-design/client-documents/terms-smart-check-2026-12-22.png": {
+    "mtime": 1797934811.9779043,
+    "seen": 1797935608.9244792,
+    "ast_hash": "3f34c566ebf95b79ffedbcebe7f3e686",
+    "semantic_hash": ""
+  },
+  "backend_purepool/src/controllers/inventory.controller.js": {
+    "mtime": 1797935602.1621764,
+    "seen": 1797935674.999943,
+    "ast_hash": "8e807737432c470c1530467eeab88b22",
+    "semantic_hash": ""
+  },
+  "backend_purepool/src/utils/xlsx.js": {
+    "mtime": 1797992831.6523736,
+    "seen": 1797999304.9725401,
+    "ast_hash": "b9b93f63f8b7797164459264a70212fa",
+    "semantic_hash": ""
+  },
+  "backend_purepool/src/services/leads.service.js": {
+    "mtime": 1797936215.184889,
+    "seen": 1797936299.346939,
+    "ast_hash": "59efa9c497fdd9ef647a596b61f40f2e",
+    "semantic_hash": ""
+  },
+  "backend_purepool/tests/client-requests.test.js": {
+    "mtime": 1797992881.681927,
+    "seen": 1797999304.972543,
+    "ast_hash": "e996e4d761a887037a9c77eb9e64189f",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/Leads/AddLeadModal.tsx": {
+    "mtime": 1797936334.4812367,
+    "seen": 1797936394.21728,
+    "ast_hash": "ffabae2a467fb5de11119df6d639f25f",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/Customers/SetPasswordModal.tsx": {
+    "mtime": 1797936386.603154,
+    "seen": 1797936394.2172642,
+    "ast_hash": "24a442f2b67ac7fa14eb6d5dafc1e94a",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/Quotes/ShareQuoteButtons.tsx": {
+    "mtime": 1797936452.4423645,
+    "seen": 1797936459.8406181,
+    "ast_hash": "7ee99461272a88bbbb2623560f230d69",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/Quotes/NewQuoteModal.tsx": {
+    "mtime": 1797992526.0488994,
+    "seen": 1797999304.972687,
+    "ast_hash": "9fed73e1232096b437639525326883dc",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/lib/translatedTerm.tsx": {
+    "mtime": 1797992553.0956156,
+    "seen": 1797999304.972854,
+    "ast_hash": "904c0ac6c5fc30c6bdd7e2166d194445",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/Schedule/ReplanVisitModal.tsx": {
+    "mtime": 1797992621.6595955,
+    "seen": 1797999304.972709,
+    "ast_hash": "9e479b3403996cb27062b82dc3de7e89",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/PricesServices/PlanTermsModal.tsx": {
+    "mtime": 1797992701.318597,
+    "seen": 1797999304.972675,
+    "ast_hash": "5257ba1b6c07db8c95cc2820e84f964d",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/PricesServices/CostsTab.tsx": {
+    "mtime": 1797992629.2748685,
+    "seen": 1797999304.9726698,
+    "ast_hash": "2d3638a13518a98f15321fb6e85d53c0",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/PricesServices/InventoryTab.tsx": {
+    "mtime": 1797992629.2748685,
+    "seen": 1797999304.9726722,
+    "ast_hash": "239c8406567306f1e632ff886860cf2b",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/app/(mainLayout)/quote/[token]/page.tsx": {
+    "mtime": 1797936891.358357,
+    "seen": 1797936927.0206983,
+    "ast_hash": "2b6079e9e7f80e3a01d4f08ad0c15fa6",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/quotes/shared/SharedQuoteView.tsx": {
+    "mtime": 1797937523.143253,
+    "seen": 1797999304.9732199,
+    "ast_hash": "17105ba20dc5ad5fbf6a48213017fc21",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/Components/PendingCharges/AddChargeModal.tsx": {
+    "mtime": 1797999285.212542,
+    "seen": 1797999304.9726639,
+    "ast_hash": "c4ab8c541ba34e687d9e4425e5e76b29",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_admin_dashboard/src/utils/parseAmount.ts": {
+    "mtime": 1797992569.9240725,
+    "seen": 1797999304.9729924,
+    "ast_hash": "8e5d08ca21a855754abb6a7e50882041",
+    "semantic_hash": ""
+  },
+  "pure_pool_backoffice_website/src/components/pool-settings/VisitDayCard.tsx": {
+    "mtime": 1797936953.8253646,
+    "seen": 1797999304.9731882,
+    "ast_hash": "95387fef66c9874016cd5b57a6212588",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/1.png": {
+    "mtime": 1797998589.354598,
+    "seen": 1797999304.9739676,
+    "ast_hash": "7e8fabd87b15ae84fac24846d34cfb76",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/10.png": {
+    "mtime": 1797998589.3555987,
+    "seen": 1797999304.9739692,
+    "ast_hash": "c44882286e1c22cac84809c143c0a135",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/11.png": {
+    "mtime": 1797998589.3565984,
+    "seen": 1797999304.9739702,
+    "ast_hash": "67d4ac997bb0a59a21ebf5a46493f6b7",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/12.png": {
+    "mtime": 1797998589.3565984,
+    "seen": 1797999304.9739716,
+    "ast_hash": "a2ac9c8b2477f8b17a0f1b66282fa67a",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/13.png": {
+    "mtime": 1797998589.3575983,
+    "seen": 1797999304.9739728,
+    "ast_hash": "cc51533df320c25abea57270fa785a7c",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/14.png": {
+    "mtime": 1797998589.3585982,
+    "seen": 1797999304.973974,
+    "ast_hash": "0cb1f1afa3ae471de70cf7ac934fe731",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/15.png": {
+    "mtime": 1797998589.3596022,
+    "seen": 1797999304.9739747,
+    "ast_hash": "c4385d82510a0fbeb96f07ea59170d96",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/16.png": {
+    "mtime": 1797998589.3606024,
+    "seen": 1797999304.973976,
+    "ast_hash": "b417fbc32cfbeee7c33ec970304ab038",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/17.png": {
+    "mtime": 1797998589.3606024,
+    "seen": 1797999304.9739783,
+    "ast_hash": "548ca2c7dcd0294196a5fce465922688",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/18.png": {
+    "mtime": 1797998589.3616035,
+    "seen": 1797999304.9739795,
+    "ast_hash": "4c329c13a02ba26d4f3caa14cb2269db",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/2.png": {
+    "mtime": 1797998589.3626018,
+    "seen": 1797999304.9739804,
+    "ast_hash": "ca2cccb51f5bf57dc409f43fd2246af7",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/3.png": {
+    "mtime": 1797998589.3636024,
+    "seen": 1797999304.9739816,
+    "ast_hash": "f981ced3bb6136a688e200a740755198",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/4.png": {
+    "mtime": 1797998589.3636024,
+    "seen": 1797999304.9739828,
+    "ast_hash": "bce8a4db35d79c8831f0437232bff6c6",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/5.png": {
+    "mtime": 1797998589.3646023,
+    "seen": 1797999304.9739835,
+    "ast_hash": "f6972c5298296a5d3a9065806eab7e90",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/6.png": {
+    "mtime": 1797998589.3656015,
+    "seen": 1797999304.9739845,
+    "ast_hash": "be607aeeaa4325d36d9869e1930c63ff",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/7.png": {
+    "mtime": 1797998589.366603,
+    "seen": 1797999304.973986,
+    "ast_hash": "bce8a4db35d79c8831f0437232bff6c6",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/8.png": {
+    "mtime": 1797998589.366603,
+    "seen": 1797999304.9739866,
+    "ast_hash": "dbe998fe580680510537b1de57d33126",
+    "semantic_hash": ""
+  },
+  "project-docs/01-discovery/raw/client-messages-2026-12-23/9.png": {
+    "mtime": 1797998589.367602,
+    "seen": 1797999304.9739876,
+    "ast_hash": "67d4ac997bb0a59a21ebf5a46493f6b7",
     "semantic_hash": ""
   },
   "backend_purepool/package-lock.json": {
@@ -10038,15 +7614,15 @@
     "semantic_hash": ""
   },
   "purepool_main_app/package-lock.json": {
-    "mtime": 1796885188.799739,
-    "seen": 1796888075.985096,
+    "mtime": 1797934337.039202,
+    "seen": 1797935608.9246473,
     "ast_hash": "18393b284cba87f659bff40326e6fd9f",
     "semantic_hash": ""
   },
   "purepool_technician_app/package-lock.json": {
-    "mtime": 1796104895.5517645,
-    "seen": 1796104943.2301028,
-    "ast_hash": "cac6dc84753e71c8965d685a578e63ce",
+    "mtime": 1797934336.9666913,
+    "seen": 1797935608.9246483,
+    "ast_hash": "cb5e839e9fa6037a9944fbff6cf4f2b0",
     "semantic_hash": ""
   }
 }

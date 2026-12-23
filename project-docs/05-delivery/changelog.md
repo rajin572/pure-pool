@@ -2,6 +2,124 @@
 
 Newest first. One entry per finished task, plus any doc or contract change that affects the plan.
 
+## 2026-12-23
+
+- **Client messages of 23 Dec: the items that need no answer are done** (`01-discovery/notes.md`, items B, E, I). The open questions Q-65–Q-70 were sent to the client.
+  - **Charges for extra services (B).**
+    - **Backend:** new `POST /pending-charges` (office). A charge is linked to a service request and/or the visit that did the work; the pool and contract follow from them. The price is quantity × unit price (net of VAT), optionally from the price list. The office note is never printed. The charge waits in "Needs review", or `invoiceNow` issues the invoice at once. `GET /pending-charges` takes `requestId` / `visitId`.
+    - **Invoice line:** when a charge added by hand is invoiced, it keeps its quantity × unit price and the price-list link, so the cost report counts it. If the review changes the amount, the invoice has one line with that amount.
+    - **Model:** `PendingCharge` gets `requestId`, `description`, `unitPrice`, `catalogItemId`, `createdBy`, and the kind `SERVICE`.
+    - **Admin:** an "Add charge" button on Pending charges (customer search, pool, optional request / visit / price-list item, total with VAT). A "Billing" box and "Charge for this" on the request page. The list shows "What for" and the request number.
+    - **Review modal:** it read the amount with `type=number`, so "45,50" broke. It also kept the previous charge's values; it now starts fresh for each charge.
+  - **Quotes (I).** The price box removed the comma: "4400,00" was read as 440000. Price, quantity and discount now go through `parseAmount` ("4.400,00", "4400,5"), and Send says why it is off ("Line 1: enter a price above 0").
+  - **Contact details (E).** +34 645 26 12 72 and infopurepool@gmail.com are now used everywhere:
+    - website: `site-config.ts` is the single source; Footer, service request hotline, chatbot, help center, auth panel and error page read from it;
+    - customer app: Contact us (phone, WhatsApp, email);
+    - backend: PDF company default.
+    - **Live data:** the Company details already saved on the live server keep their old email until the office changes it in Administration › Business policies.
+  - **Contract:** the root collection and the backend collection have the new request, and the environment has `requestId`. `endpoints.md` and `api-spec.yaml` are regenerated (177).
+  - **Tests (all passed):**
+    - backend `npm test` 102/102, including a new test for charges added by hand; format and syntax checks clean;
+    - admin `tsc -b` and build; website `tsc`, lint and `next build`; app `tsc` and lint (0 errors);
+    - headless Chrome, 29/29 checks on the new work: Spanish prices, Send reason, add charge with a request and price-list item, review with "70,50", fresh form for each charge, "Charge for this" invoiced at once, the customer sees both invoices, website contact details on four pages;
+    - the 22 Dec regression run, 39/39.
+  - **Not done:** the customer APK crash (D) needs the APK file to read its crash log.
+  - **Second pass, the same day (design check, console check, independent code review).**
+    - **Design (screenshots of every new screen at 1440, 1280×720 and mobile 390):**
+      - the quote price box cut "4400.00"; it is wider now and right-aligned, and "10000.00" fits;
+      - the review modal says "What for" for extra services;
+      - the website footer said "© CI Study"; it now shows the site name.
+    - **Code review fixes:**
+      - Add charge kept the previous request's visit when another request was picked;
+      - it offered only completed visits, so a request's booked visit was linked without showing; it now lists every visit except cancelled ones, with their status;
+      - the "with VAT" preview uses the VAT from Business policies;
+      - `parseAmount` reads a lone Spanish thousands dot ("1.500" = 1500);
+      - a quote quantity under 0.01 is refused on screen;
+      - backend: a charge on a CANCELLED request returns 409, and an "invoice now" that fails puts the charge back in "Needs review", so a retry cannot bill twice;
+      - website: the help center address comes from `site-config`.
+    - **Console:** the Next.js warnings for `data-scroll-behavior` and the eager image are fixed. Only the test backend's missing Socket.IO is still logged.
+    - **Tests:**
+      - backend 102/102 (the charge test now covers cancelled requests);
+      - `parseAmount`: 22 Spanish and English inputs;
+      - admin build; website `tsc`, lint and build;
+      - headless Chrome 34/34 on the new work (adds the request A→B visit check and "1.500");
+      - the 22 Dec regression 39/39;
+      - customer app Contact us on the emulator: new phone and email shown, no old ones.
+    - **Still placeholder (needs the client/owner):** "Madrid" content across the website (about 25 files: footer address "Calle de Velázquez 94", help center "Madrid Office", "24/7 Madrid Dispatch", SEO text), and the app's Contact us office name and address ("Pure Pool Services S.L., Paseo de la Castellana 200, Madrid").
+
+- **Mobile apps: the keyboard no longer covers the screen (customer and technician app).**
+  - **Cause.** Expo SDK 57 / React Native 0.86 draw edge-to-edge on Android, which is required on Android 15 and later. The window therefore no longer shrinks when the keyboard opens. Only 4 screens per app had a `KeyboardAvoidingView`, and it was switched off on Android (`behavior` was `undefined`). On every other screen the keyboard hid the inputs and buttons below it: Sign In, Sign Up, the service request form, the chat bar and others.
+  - **Fix.**
+    - `src/app/_layout.tsx` (both apps): one `KeyboardAvoidingView behavior="padding"` around the `Stack`, for Android and iOS. Every screen, including future ones, now sits above the keyboard, and its ScrollView can scroll to the hidden part.
+    - The per-screen iOS-only wrappers were removed so iOS does not pad twice:
+      - customer app: Contract details, Change password, Edit profile, ChatThread;
+      - technician app: Chat details, Change password, Edit profile.
+    - Modals are separate windows. `DialogShell` (Delete account, Decline quote) now has its own `padding` handler and `max-h-full`. The technician `SheetShell` already had one.
+  - **Tests (customer app, Android 16 emulator, through Metro).** The before/after screenshots show the Sign In button hidden before the fix and reachable after it. These checks passed:
+    - Sign In and Sign Up: last field visible, button reachable;
+    - service request: text visible, Submit above the keyboard;
+    - support chat bar;
+    - Change password;
+    - Delete account dialog.
+  - **Test notes.**
+    - The emulator crashed (exit 139) during several runs. It also crashed with the fix removed (A/B test), so the fix is not the cause.
+    - The technician app has no installed APK on the emulator. It received the same change and passes `tsc` and lint, but was not run.
+    - Both apps need new APKs, built by the owner.
+  - **Lesson.** Metro started with `CI=1` does not watch files, so it serves the code from start time. Start it without `CI` when testing a change live.
+
+- **Code review of the 22 December work (before deploy).** Two independent reviews (backend; admin, website and app). The bugs they found are fixed, and each fix has a test.
+  - **Admin, New quote:** switching customer could keep the previous customer's pool, which created the quote for the wrong customer. It now uses only the selected customer's pools.
+  - **Admin, quote pricing:** changing the plan left the old plan's price line on the quote. The old line is now replaced.
+  - **Admin, Chrome translation:** `<Term>` always renders a keyed `<span>`. Swapping a text node that Chrome had already translated could crash the page.
+  - **Admin, costs and stock:** amounts are read in Spanish format ("1.234,56") through `utils/parseAmount.ts`. Invalid input is refused instead of being saved as 0. Stock units must be whole numbers.
+  - **Admin, plan terms:** duplicate equipment lines are merged.
+  - **Admin, other screens:**
+    - the stock history shows a loading state and an error state;
+    - the Costs "to" date uses the local day;
+    - "Could not go ahead" shows the clash and a **Save anyway** button, and says so when the technicians cannot be loaded.
+  - **Backend, quotes:** a sent quote freezes its plan terms and visit tariffs (`Quote.termsSnapshot`). Later edits to the plan no longer change what the customer received. Quotes sent before this show only the plan name.
+  - **Backend, costs report:** only INSTALLATION and RENEWAL invoices count as plan sales. Before, extra charges on the same contract counted as plan sales. Equipment cost is counted once, with the installation. Date-only `from`/`to` mean whole Madrid days.
+  - **Backend, stock deduction:**
+    - the movement and the stock change are saved in one transaction;
+    - deduction runs after the installation job and notices, so a stock error can no longer stop them; on error the office gets "Stock not updated";
+    - a plan cannot list the same stock item twice (422).
+  - **Backend, weekly visit day:**
+    - the schedule is claimed first, so two changes at once give a 409;
+    - visits are generated for the rest of the term, not 35 days;
+    - on failure, everything is rolled back;
+    - only weekly or fortnightly schedules with an active, dated contract are moved; otherwise the office is told to arrange the visits.
+  - **Backend, replan:** the same technician outside their shift returns `409 VISIT_CONFLICT`; `force` saves anyway. A rollback now also restores `rescheduledFrom`.
+  - **Backend, xlsx import:**
+    - parts are inflated only when read, capped at 32 MB each;
+    - at most 10,000 rows and 256 columns;
+    - corrupt or truncated files and invalid character codes return 422, not 500;
+    - tested with crafted files (a 200 MB zip bomb, column `ZZZZZZ1`, `&#1114112;`).
+- **Tests:**
+  - backend `npm test` 101/101, including a new "review fixes" test; `format:check` clean; admin `tsc -b` and `vite build` pass;
+  - headless Chrome against the throwaway backend (Madrid time zone): New quote customer switch, plan switch, Spanish amounts, invalid cost, stock receive, plan modal, replan conflict with Save anyway, translation with text nodes swapped first (no page error), and the full quote send, WhatsApp and public link flow (total 2848,13 €).
+- **Docs:** `WEBSITE_URL` added to `deploy-guide.md`; `/quote-links` rate limit added to `system-architecture.md`.
+
+## 2026-12-22
+
+- **Client requirements document of 22 December (8 items) built and tested; not committed or deployed yet.** Source: [notes.md](../01-discovery/notes.md#22-december-2026-client-requirements-document). Backend edits approved by the owner ("sob gula kaj sesh koro").
+  1. **Weekly visit day.** Customer picks day (Mon–Fri) and time (08:00–17:30) on website Pool settings and app My Pool: `PUT /pools/:id/visit-slot`. With a running schedule, visits from tomorrow move to the new day; same technician. Office gets an alert.
+     **Could not go ahead.** Schedule drawer: reason (ill, holiday, not available, weather, no access, other), new time, another technician: `POST /visits/:id/replan`, history on the visit. A technician reason without a new technician releases the visit to auto-assignment, which never picks the same technician again.
+  2. **"Citas" → "Presupuestos".** Chrome's translation called Quotes "Citas" and Visit reports "Visitar informes". While Chrome translates the admin to Spanish, these words now show in correct Spanish (`src/lib/translatedTerm.tsx`). A full Spanish admin is not built.
+  3. **Quotes for every service.** Admin Quotes › New quote (customer, pool, kind). Pricing page: title, line discount %, "Add from the price list", choosing a plan adds "Plan · pago único". **Send by WhatsApp / Copy quote link**: `POST /quotes/:id/share` → website `/quote/<token>` (no sign-in; PDF, terms; "Sign in to accept"). Public `GET /quote-links/:token(/pdf)`, own rate limit 60/15 min. New env `WEBSITE_URL` (fallback: first non-admin, non-localhost CORS origin). Customers can no longer request services before the plan is paid (`PLAN_NOT_ACTIVE`).
+  4. **Terms per plan.** Plans › Terms and costs: tagline, visit calendar, the plan's own clauses (e.g. pH pump), printed on the quote terms page with the visit tariffs (new setting `visitTariffs`: 20,37 € / 40 €). Clause 8 replaced by the client's new text (our Spanish wording, Q-64); terms version `2026-12-22`, old quotes keep the old text. Discounts round like the client's PRE-2026-0002: 2725,22 − 25 % = 2043,91; total 2848,13 €.
+  5. **Leads.** Add lead, Export to Excel (.xlsx), Import (.xlsx or .csv, Spanish or English headings, duplicates by email/phone skipped), one-click Contacted / Converted / Rejected ("Closed" renamed Rejected). Email optional for office leads.
+  6. **Customer passwords.** Not stored readable (hashed). Admin/manager: Customer › Set new password (`POST /customers/:id/password`): generated or typed, signs the customer out everywhere, email without the password.
+  7. **Bug: report photos "No files uploaded".** The upload box stored `{file, preview}` and the form sent those objects instead of files. Fixed; drag and drop added.
+  8. **Costs and inventory.** Prices and services › Costs (cost per product, profit, margin, max discount that keeps the minimum margin, setting `costPolicy` 30 %; revenue/cost/profit of what was paid) and › Inventory (items, receive stock with cost → average cost, count correction, history). A paid plan takes its equipment (Plans › Terms and costs › Equipment) out of stock once per contract; office alert at 0. Cost fields are never sent to customers or technicians.
+  - **Tests.** Backend 100/100 (new `tests/client-requests.test.js`: 7 cases). Headless browser on a throwaway backend (in-memory DB, port 5990): every item above end to end in admin and website, including WhatsApp URL, public page, PDF pages, the report photo upload (2 × 201). Emulator (customer app via Metro): visit day saved (Thu 10:00 on the server), quote discount line. Admin `tsc -b` + build, website `tsc` + lint + build, app `tsc` + lint (1 old warning) pass.
+  - Contract: 15 new endpoints in both Postman collections (176 requests), `api-spec.yaml` and `endpoints.md` regenerated.
+  - **To do at deploy:** set `WEBSITE_URL` on the VPS (owner approval for `.env`); the client enters the 5 plans (Smart Check, Oasis Service, First In Line, Balance, Infinity) with prices, calendars and clauses, the stock items and the costs. The new customer app needs a new APK build.
+
+- **Client answers Q-60 and Q-63 applied (live).**
+  - Company details on the live server: issuer **Brico-color SL**, CIF B53604906, Calle els Riberers, 1, 03720 Benissa, Alicante. Apartado de correos 45. Saved through the normal settings service, so it is in the audit log; email, phone and website kept.
+  - The 12 months start on the contract date: the system already worked that way, only the contract PDF sentence was wrong. It now says "comienza en la fecha de inicio del contrato" (backend `1d4e36d`, deployed, 92 of 92 tests pass). A live contract PDF was checked: the CIF and the new sentence are in it.
+  - Still waiting on Q-61 (visits and prices per plan) and Q-62 (Spanish plan texts).
+
 ## 2026-12-21
 
 - **Client's three requests (owner approved the backend edits).** **Deployed 2026-12-21** (owner's yes): backend `b63c20e` on the VPS, admin `88b1a47` and website `645f6d3` on Vercel; customer app `29df55e` pushed; the owner built its release APK the same day (`D:\ppb\apk\PurePool.apk`, 88 MB, ARM only, live API, terms tick box confirmed inside the bundle). The client's example PDFs are in [03-design/client-documents/](../03-design/client-documents/).
@@ -21,7 +139,7 @@ Newest first. One entry per finished task, plus any doc or contract change that 
     - customer app on the Android emulator (existing debug APK with the current code): no accept without the tick, all nine clauses scroll, accept works, a quote sent before the terms has no box.
     - Live, read-only: `/health` ok; quote, contract and invoice PDFs render on the VPS with the logo; for a night time slot the live technician list gives 0 of 5 normally and 5 of 5 with `emergency=true`; both Vercel sites serve the new code and open without page errors.
     - **Owner tested it live and reported all 8 checks ok (2026-12-21)**, including the new release APK: list in [owner-flow-tests.md](owner-flow-tests.md) ("Release test"). Tracker: 111 of 160 owner ticks.
-    - The new APK is in the client's Drive folder (`pure_pool_customer.apk`). A message to the client with the link and the four open questions (Q-60 to Q-63) was drafted for the owner to send.
+    - The new APK is in the client's Drive folder (`pure_pool_customer.apk`). The owner sent the client the message with the Drive link and the four open questions (Q-60 to Q-63); waiting for the answers.
     - Not done: the Postman collection does not list the new optional fields yet (`termsAccepted`, `terms`, `emergency=true`, `outsideShift`, `companyProfile`). Test quotes, requests and jobs from this round are in the live database and should be cleared before real use.
     - Rollback for the backend: `git checkout b8f920a` on the VPS and restart (the new fields are optional).
   - Open with the client: [qa.md](../01-discovery/qa.md) Q-60 to Q-63.

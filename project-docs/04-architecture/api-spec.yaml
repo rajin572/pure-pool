@@ -2155,6 +2155,43 @@ paths:
                       _id: 6b0004633cd7e34131cf62c7
                       createdAt: '2026-11-20T08:27:15.459Z'
                       updatedAt: '2026-11-20T08:27:15.459Z'
+  /api/v1/customers/{customerId}/password:
+    post:
+      tags:
+      - Customers
+      summary: Set Customer Password
+      operationId: setCustomerPassword
+      x-consumer: ADMIN
+      x-phase: '04'
+      x-postman-folder: Customers / Accounts
+      description: 'Customer page "Set new password": the office sets a new password (12–72 characters) and gives it to the
+        customer; every session of the customer is signed out and the customer gets an email (without the password).
+
+
+        **Access:** ADMIN, MANAGER.
+
+
+        **Endpoint:** `POST /customers/customerId/password`
+
+
+        **Variables:** `baseUrl`, `customerId`, `newPassword`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: customerId
+        in: path
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            example:
+              password: '{{newPassword}}'
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/properties:
     post:
       tags:
@@ -2422,6 +2459,40 @@ paths:
                       page: 1
                       limit: 20
                       total: 1
+    post:
+      tags:
+      - Customers
+      summary: Add Lead
+      operationId: addLead
+      x-consumer: ADMIN
+      x-phase: '04'
+      x-postman-folder: Customers / Leads
+      description: 'Leads page "Add lead": a lead entered by hand (source MANUAL). Name and an email or phone; 409 when the
+        email or phone already exists.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `POST /leads`
+
+
+        **Variables:** `baseUrl`.
+
+
+        **Successful status:** 201.'
+      requestBody:
+        content:
+          application/json:
+            example:
+              name: Marta Pérez
+              email: marta@example.com
+              phone: '600111222'
+              poolLocation: Benissa
+              notes: Called the office
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/leads/{leadId}:
     patch:
       tags:
@@ -2478,6 +2549,67 @@ paths:
                       createdAt: '2026-11-20T08:27:13.755Z'
                       updatedAt: '2026-11-20T08:27:18.829Z'
                       notes: Called, sending a quote
+  /api/v1/leads/export:
+    get:
+      tags:
+      - Customers
+      summary: Export Leads
+      operationId: exportLeads
+      x-consumer: ADMIN
+      x-phase: '04'
+      x-postman-folder: Customers / Leads
+      description: 'Leads page "Export to Excel": an .xlsx file of every lead (optional `?status=`).
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `GET /leads/export`
+
+
+        **Variables:** `baseUrl`.
+
+
+        **Successful status:** 200.'
+      responses:
+        default:
+          description: No saved example in the collection
+  /api/v1/leads/import:
+    post:
+      tags:
+      - Customers
+      summary: Import Leads
+      operationId: importLeads
+      x-consumer: ADMIN
+      x-phase: '04'
+      x-postman-folder: Customers / Leads
+      description: 'Leads page "Import": one .xlsx or .csv file (field `file`). The first row holds the headings: Name, Email
+        or Phone (also Nombre, Correo, Teléfono), optional Location, Pool size, Plan, Message, Notes, Status. Rows whose email
+        or phone already exists are skipped. Returns { created, skipped, errors[] }.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `POST /leads/import`
+
+
+        **Variables:** `baseUrl`.
+
+
+        **Successful status:** 201.'
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/staff/accept-invite:
     post:
       tags:
@@ -4029,6 +4161,45 @@ paths:
                         temperature:
                         - date: '2026-11-23T08:00:00.000Z'
                           value: 24
+  /api/v1/pools/{poolId}/visit-slot:
+    put:
+      tags:
+      - Pools
+      summary: Set Weekly Visit Slot
+      operationId: setWeeklyVisitSlot
+      x-consumer: WEB
+      x-app: CA
+      x-phase: '06'
+      x-postman-folder: Pools / Pool Details
+      description: 'The customer chooses the weekly visit day (1 = Monday … 5 = Friday) and time (08:00–17:30). With maintenance
+        running, the visits from tomorrow move to the new day and time.
+
+
+        **Access:** Pool owner (CUSTOMER) or office.
+
+
+        **Endpoint:** `PUT /pools/poolId/visit-slot`
+
+
+        **Variables:** `baseUrl`, `poolId`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: poolId
+        in: path
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            example:
+              weekDay: 3
+              startTime: '10:00'
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/pools/{poolId}/equipment:
     get:
       tags:
@@ -5262,6 +5433,189 @@ paths:
                       version: 1
                       createdAt: '2026-11-20T08:27:13.925Z'
                       updatedAt: '2026-11-20T08:27:13.997Z'
+  /api/v1/stock-items:
+    get:
+      tags:
+      - Catalog
+      summary: List Stock Items
+      operationId: listStockItems
+      x-consumer: ADMIN
+      x-phase: '03'
+      x-postman-folder: Catalog
+      description: 'Prices and services > Inventory: items in stock with quantity, average cost and stock value.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `GET /stock-items`
+
+
+        **Variables:** `baseUrl`.
+
+
+        **Successful status:** 200.'
+      responses:
+        default:
+          description: No saved example in the collection
+    post:
+      tags:
+      - Catalog
+      summary: Create Stock Item
+      operationId: createStockItem
+      x-consumer: ADMIN
+      x-phase: '03'
+      x-postman-folder: Catalog
+      description: 'Inventory "Add item" (e.g. Ozone generator). Saves stockItemId.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `POST /stock-items`
+
+
+        **Variables:** `baseUrl`.
+
+
+        **Successful status:** 201.'
+      requestBody:
+        content:
+          application/json:
+            example:
+              name: Ozone generator
+              sku: OZ-01
+      responses:
+        default:
+          description: No saved example in the collection
+  /api/v1/stock-items/{stockItemId}:
+    patch:
+      tags:
+      - Catalog
+      summary: Update Stock Item
+      operationId: updateStockItem
+      x-consumer: ADMIN
+      x-phase: '03'
+      x-postman-folder: Catalog
+      description: 'Rename or turn off a stock item.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `PATCH /stock-items/stockItemId`
+
+
+        **Variables:** `baseUrl`, `stockItemId`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: stockItemId
+        in: path
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            example:
+              active: true
+      responses:
+        default:
+          description: No saved example in the collection
+  /api/v1/stock-items/{stockItemId}/movements:
+    post:
+      tags:
+      - Catalog
+      summary: Record Stock Movement
+      operationId: recordStockMovement
+      x-consumer: ADMIN
+      x-phase: '03'
+      x-postman-folder: Catalog
+      description: 'IN = goods received (quantity > 0 and unit cost; the average cost is re-weighted). ADJUST = stock count
+        correction (signed quantity). Plan sales take their equipment out automatically (OUT) when the plan is paid.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `POST /stock-items/stockItemId/movements`
+
+
+        **Variables:** `baseUrl`, `stockItemId`.
+
+
+        **Successful status:** 201.'
+      parameters:
+      - name: stockItemId
+        in: path
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            example:
+              type: IN
+              quantity: 5
+              unitCost: 180
+              note: Supplier delivery
+      responses:
+        default:
+          description: No saved example in the collection
+  /api/v1/stock-movements:
+    get:
+      tags:
+      - Catalog
+      summary: List Stock Movements
+      operationId: listStockMovements
+      x-consumer: ADMIN
+      x-phase: '03'
+      x-postman-folder: Catalog
+      description: 'Inventory history (optional `?stockItemId=`), newest first.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `GET /stock-movements`
+
+
+        **Variables:** `baseUrl`.
+
+
+        **Successful status:** 200.'
+      responses:
+        default:
+          description: No saved example in the collection
+  /api/v1/costs/summary:
+    get:
+      tags:
+      - Catalog
+      summary: Cost Summary
+      operationId: costSummary
+      x-consumer: ADMIN
+      x-phase: '03'
+      x-postman-folder: Catalog
+      description: 'Prices and services > Costs: each plan and price-list item with price, cost, profit, margin and the largest
+        discount that keeps the minimum margin (costPolicy), plus revenue, cost and profit of what was paid between `from`
+        and `to` (default: this year).
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `GET /costs/summary`
+
+
+        **Variables:** `baseUrl`.
+
+
+        **Successful status:** 200.'
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/quotes:
     get:
       tags:
@@ -6428,6 +6782,103 @@ paths:
                       lastReminderAt: '2026-11-20T08:27:18.019Z'
                       cancelledAt: '2026-11-20T08:27:18.052Z'
                       cancelReason: Customer called to cancel
+  /api/v1/quotes/{quoteId}/share:
+    post:
+      tags:
+      - Sales
+      summary: Share Quote Link
+      operationId: shareQuoteLink
+      x-consumer: ADMIN
+      x-phase: '07'
+      x-postman-folder: Sales / Quotes
+      description: 'Quote "Send by WhatsApp": returns the quote link (website /quote/<token>) and the customer phone. The
+        quote must be sent first.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `POST /quotes/quoteId/share`
+
+
+        **Variables:** `baseUrl`, `quoteId`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: quoteId
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        default:
+          description: No saved example in the collection
+  /api/v1/quote-links/{quoteShareToken}:
+    get:
+      tags:
+      - Sales
+      summary: View Shared Quote
+      operationId: viewSharedQuote
+      x-consumer: WEB
+      x-phase: '07'
+      x-postman-folder: Sales / Quotes
+      description: 'The page the WhatsApp link opens: the quote, its lines, totals and terms. Accepting still needs the customer
+        to sign in.
+
+
+        **Access:** Public — no bearer token; the token in the link is the key.
+
+
+        **Endpoint:** `GET /quote-links/quoteShareToken`
+
+
+        **Variables:** `baseUrl`, `quoteShareToken`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: quoteShareToken
+        in: path
+        required: true
+        schema:
+          type: string
+      security: []
+      responses:
+        default:
+          description: No saved example in the collection
+  /api/v1/quote-links/{quoteShareToken}/pdf:
+    get:
+      tags:
+      - Sales
+      summary: Download Shared Quote PDF
+      operationId: downloadSharedQuotePdf
+      x-consumer: WEB
+      x-phase: '07'
+      x-postman-folder: Sales / Quotes
+      description: 'PDF of a shared quote (same document as Download Quote PDF).
+
+
+        **Access:** Public — no bearer token; the token in the link is the key.
+
+
+        **Endpoint:** `GET /quote-links/quoteShareToken/pdf`
+
+
+        **Variables:** `baseUrl`, `quoteShareToken`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: quoteShareToken
+        in: path
+        required: true
+        schema:
+          type: string
+      security: []
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/contracts:
     get:
       tags:
@@ -7887,6 +8338,29 @@ paths:
                         scheduledAt: '2026-11-24T09:00:00.000Z'
                         type: MAINTENANCE
                         technicianId: 6b0004623cd7e34131cf6263
+    post:
+      tags:
+      - Billing
+      summary: Add Charge (office)
+      operationId: addChargeOffice
+      x-consumer: ADMIN
+      x-phase: 08
+      x-postman-folder: Billing / Pending Charges
+      description: 'Office adds a charge by hand for an extra service: linked to a service request and/or the visit that did
+        it (pool and contract follow). Waits in "Needs review", or is invoiced at once with invoiceNow.'
+      requestBody:
+        content:
+          application/json:
+            example:
+              requestId: '{{requestId}}'
+              description: Cambio de junta de la bomba
+              quantity: 2
+              unitPrice: 12.5
+              notes: Office note
+              invoiceNow: false
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/pending-charges/{pendingChargeId}/review:
     post:
       tags:
@@ -9059,6 +9533,46 @@ paths:
                       technicianId: 6b0004623cd7e34131cf625a
                       rescheduledFrom: '2026-11-26T14:00:00.000Z'
                       cancelledFromStatus: ASSIGNED
+  /api/v1/visits/{visitId}/replan:
+    post:
+      tags:
+      - Field Operations
+      summary: Visit Could Not Go Ahead
+      operationId: visitCouldNotGoAhead
+      x-consumer: ADMIN
+      x-phase: 09
+      x-postman-folder: Field Operations / Visits
+      description: 'Schedule "Could not go ahead": records the reason (TECHNICIAN_SICK, TECHNICIAN_HOLIDAY, TECHNICIAN_UNAVAILABLE,
+        WEATHER, NO_ACCESS, OTHER) and moves the visit to another technician and/or time. With a technician reason and no
+        new technician, the visit goes back to automatic assignment (never to the same technician).
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `POST /visits/visitId/replan`
+
+
+        **Variables:** `baseUrl`, `visitId`, `technicianId`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: visitId
+        in: path
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            example:
+              reasonCode: TECHNICIAN_SICK
+              reason: Off sick today
+              technicianId: '{{technicianId}}'
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/schedules:
     get:
       tags:

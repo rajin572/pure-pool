@@ -48,7 +48,7 @@ flowchart LR
 - `POST /auth/login` (and `/auth/register`) return `accessToken` (HS256 JWT, issuer `pure-pool`, audience `pure-pool-api`), `refreshToken` and `user`. Every protected call sends **`Authorization: Bearer <accessToken>`**; nothing else is accepted ([ADR-0003](adr/0003-bearer-auth-without-cookies.md)).
 - `POST /auth/refresh {refreshToken}` rotates both tokens. Tokens are revoked server-side through `tokenVersion`; `SUSPENDED` and `REJECTED` accounts are refused.
 - Route order in `routes/index.js` is the auth boundary: the public routers come first, then `authenticate` and `restrictPendingCustomers`, then the protected routers. Role groups (`config/roles.js`): `office` = ADMIN, MANAGER, BACK_OFFICE; `field` = office + TECHNICIAN; `customerOrOffice`. Details: [../02-product/roles.md](../02-product/roles.md).
-- CORS: an allow-list from `CORS_ORIGINS`, with **`credentials: false`**, so frontends must not send credentialed requests. Rate limits: `/public` 10 per 15 min, `/auth` 40 per 15 min, `/conversations` 100 per min.
+- CORS: an allow-list from `CORS_ORIGINS`, with **`credentials: false`**, so frontends must not send credentialed requests. Rate limits: `/public` 10 per 15 min, `/auth` 40 per 15 min, `/conversations` 100 per min, `/quote-links` (public shared quotes) 60 per 15 min.
 
 ## Frontend API layers (current state → target)
 

@@ -4,11 +4,11 @@
 
 Paths are relative to `{{baseUrl}}/api/v1`. Consumer: **ADMIN** = Back Office dashboard, **WEB** = customer website, **BOTH**, **TECH** = technician-app only (never wired in the web apps). `?` = no screen confirmed yet; settle it when the phase starts. Tags come from the backend's screen guide and were cross-checked against the route `authorize(...)` guards.
 
-**161 endpoints**: ADMIN 87, WEB 27, BOTH 36, TECH 11. 13 still need a screen confirmed.
+**177 endpoints**: ADMIN 100, WEB 30, BOTH 36, TECH 11. 13 still need a screen confirmed.
 
 App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integration.md)): **CA** = customer app (`purepool_main_app`), **TA** = technician app (`purepool_technician_app`), **CA+TA** = both, `?` = waiting on a decision (D-01 extra pool, Q-39 location); missing app screens are built (ADR-0007 amendment). Blank = no app uses it. Set in the `APPS` map of the script.
 
-**App usage**: CA 54, TA 37 (5 waiting on a decision).
+**App usage**: CA 55, TA 37 (5 waiting on a decision).
 
 ## 01 · Authentication (10): task [tasks/01-authentication.md](tasks/01-authentication.md)
 
@@ -42,7 +42,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | WEB | CA | GET | `/onboarding` | Get My Onboarding Status |  |  |
 | WEB | CA | POST | `/onboarding/pool` | Save Pool Registration |  | location, specifications, shape, photos, equipmentNotes, submit |
 
-## 03 · Catalog (10): task [tasks/03-catalog.md](tasks/03-catalog.md)
+## 03 · Catalog (16): task [tasks/03-catalog.md](tasks/03-catalog.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -56,8 +56,14 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | GET | `/water-ranges` | List Water Ranges |  |  |
 | ADMIN |  | PUT | `/catalog/order` | Reorder Catalog Items |  | ids |
 | ADMIN |  | DELETE | `/catalog/{{catalogItemId}}` | Delete Unused Catalog Item |  |  |
+| ADMIN |  | GET | `/stock-items` | List Stock Items |  |  |
+| ADMIN |  | POST | `/stock-items` | Create Stock Item |  | name, sku |
+| ADMIN |  | PATCH | `/stock-items/{{stockItemId}}` | Update Stock Item |  | active |
+| ADMIN |  | POST | `/stock-items/{{stockItemId}}/movements` | Record Stock Movement |  | type, quantity, unitCost, note |
+| ADMIN |  | GET | `/stock-movements` | List Stock Movements |  |  |
+| ADMIN |  | GET | `/costs/summary` | Cost Summary |  |  |
 
-## 04 · Customers (16): task [tasks/04-customers.md](tasks/04-customers.md)
+## 04 · Customers (20): task [tasks/04-customers.md](tasks/04-customers.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -71,12 +77,16 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | DELETE | `/customers/{{customerId}}` | Delete Customer Account | Accounts |  |
 | ADMIN |  | GET | `/customers/{{customerId}}/notes` | List Customer Notes | Accounts |  |
 | ADMIN |  | POST | `/customers/{{customerId}}/notes` | Add Customer Note | Accounts | text |
+| ADMIN |  | POST | `/customers/{{customerId}}/password` | Set Customer Password | Accounts | password |
 | WEB? | CA? | POST | `/properties` | Create Property | Properties | name, address |
 | WEB? |  | GET | `/properties` | List Properties | Properties |  |
 | WEB | CA? | PATCH | `/properties/{{propertyId}}` | Update Property Address | Properties | address, city, postalCode |
 | WEB |  | POST | `/public/leads` (no auth) | Submit Public Inquiry | Leads | name, email, kind, message |
 | ADMIN? |  | GET | `/leads` | List Leads | Leads |  |
 | ADMIN? |  | PATCH | `/leads/{{leadId}}` | Update Lead | Leads | status |
+| ADMIN |  | POST | `/leads` | Add Lead | Leads | name, email, phone, poolLocation, notes |
+| ADMIN |  | GET | `/leads/export` | Export Leads | Leads |  |
+| ADMIN |  | POST | `/leads/import` | Import Leads | Leads | multipart: file |
 
 ## 05 · Team (14): task [tasks/05-team.md](tasks/05-team.md)
 
@@ -97,7 +107,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | DELETE | `/technicians/{{technicianProfileId}}/unavailability` | Mark Technician Available | Technicians |  |
 | ADMIN |  | POST | `/technicians/{{technicianProfileId}}/remove` | Remove Technician from Team | Technicians | action |
 
-## 06 · Pools (14): task [tasks/06-pools.md](tasks/06-pools.md)
+## 06 · Pools (15): task [tasks/06-pools.md](tasks/06-pools.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -106,6 +116,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | BOTH | CA | GET | `/pools/{{poolId}}` | Get Pool Details | Pool Details |  |
 | BOTH | CA? | PATCH | `/pools/{{poolId}}` | Update Pool | Pool Details | name |
 | BOTH | CA | GET | `/pools/{{poolId}}/water` | Get Pool Water Condition | Pool Details |  |
+| WEB | CA | PUT | `/pools/{{poolId}}/visit-slot` | Set Weekly Visit Slot | Pool Details | weekDay, startTime |
 | BOTH | CA | GET | `/pools/{{poolId}}/equipment` | List Pool Equipment | Equipment |  |
 | ADMIN? | TA | POST | `/equipment` | Add Pool Equipment | Equipment | poolId, type, brand |
 | ADMIN? | TA | PATCH | `/equipment/{{equipmentId}}` | Update Pool Equipment | Equipment | status, notes |
@@ -116,7 +127,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | WEB | CA | GET | `/documents` | List Documents | Documents |  |
 | ADMIN? |  | POST | `/documents` | Create Document Record | Documents | poolId, kind, title, url, visibility |
 
-## 07 · Sales (20): task [tasks/07-sales.md](tasks/07-sales.md)
+## 07 · Sales (23): task [tasks/07-sales.md](tasks/07-sales.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -133,6 +144,9 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | POST | `/quotes/{{quoteId}}/remind` | Send Quote Reminder | Quotes |  |
 | ADMIN |  | POST | `/quotes/{{quoteId}}/revise` | Change and Resend Quote | Quotes |  |
 | ADMIN |  | POST | `/quotes/{{quoteId}}/cancel` | Cancel Quote | Quotes | reason |
+| ADMIN |  | POST | `/quotes/{{quoteId}}/share` | Share Quote Link | Quotes |  |
+| WEB |  | GET | `/quote-links/{{quoteShareToken}}` (no auth) | View Shared Quote | Quotes |  |
+| WEB |  | GET | `/quote-links/{{quoteShareToken}}/pdf` (no auth) | Download Shared Quote PDF | Quotes |  |
 | BOTH | CA | GET | `/contracts` | List Contracts | Contracts |  |
 | BOTH | CA | GET | `/contracts/{{contractId}}` | Get Contract Details | Contracts |  |
 | ADMIN |  | PATCH | `/contracts/{{contractId}}` | Update Contract Term | Contracts | startsAt, notes |
@@ -141,7 +155,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | POST | `/contracts` | Create Contract | Contracts | customerId, poolId, planId, signerName, signerTitle, notes |
 | BOTH | CA | GET | `/contracts/{{contractId}}/pdf` | Download Contract PDF | Contracts |  |
 
-## 08 · Billing (16): task [tasks/08-billing.md](tasks/08-billing.md)
+## 08 · Billing (17): task [tasks/08-billing.md](tasks/08-billing.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -157,12 +171,13 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | POST | `/invoices/{{invoiceId}}/void` | Void Invoice | Invoices | reason |
 | BOTH | CA | GET | `/invoices/{{invoiceId}}/pdf` | Download Invoice PDF | Invoices |  |
 | ADMIN |  | GET | `/pending-charges` | List Pending Charges | Pending Charges |  |
+| ADMIN |  | POST | `/pending-charges` | Add Charge (office) | Pending Charges | requestId, description, quantity, unitPrice, notes, invoiceNow |
 | ADMIN |  | POST | `/pending-charges/{{pendingChargeId}}/review` | Review Pending Charge | Pending Charges | approve, amount, notes |
 | ADMIN |  | POST | `/pending-charges/{{pendingChargeId}}/invoice` | Invoice Approved Charge | Pending Charges | amount |
 | ADMIN? |  | GET | `/pools/{{poolId}}/extra-visit-entitlements` | Get Pool Extra Visit Allowance | Extra Visit Allowance |  |
 | ADMIN? |  | POST | `/visits/{{visitId}}/complimentary-entitlement` | Record Completed Extra Visit Allowance | Extra Visit Allowance |  |
 
-## 09 · Field Operations (23): task [tasks/09-field-operations.md](tasks/09-field-operations.md)
+## 09 · Field Operations (24): task [tasks/09-field-operations.md](tasks/09-field-operations.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -179,6 +194,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN | TA | GET | `/schedule/calendar` | Get Schedule Calendar | Visits | query: from |
 | ADMIN |  | PATCH | `/visits/{{visitId}}/reschedule` | Change Visit Time | Visits | scheduledAt, force |
 | ADMIN |  | POST | `/visits/{{visitId}}/restore` | Undo Visit Cancellation | Visits |  |
+| ADMIN |  | POST | `/visits/{{visitId}}/replan` | Visit Could Not Go Ahead | Visits | reasonCode, reason, technicianId |
 | ADMIN |  | GET | `/schedules` | List Schedules | Schedules |  |
 | ADMIN |  | POST | `/schedules` | Create Maintenance Schedule | Schedules | poolId, contractId, frequency, weekDay, startTime |
 | ADMIN |  | POST | `/schedules/{{scheduleId}}/generate` | Generate Scheduled Visits | Schedules | horizonDays |

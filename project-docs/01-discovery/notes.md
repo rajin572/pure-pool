@@ -164,3 +164,48 @@ The top 3 are tried one by one; if two visits want the same slot, the next one g
 3. In an emergency it must be possible to schedule someone; every technician showed "Not available" outside working hours.
 
 Status and open questions: [changelog.md](../05-delivery/changelog.md) 2026-12-21, [qa.md](qa.md) Q-60 to Q-63.
+
+Sent to the client by the owner after the release (21 December 2026): what changed, the new customer app link, and questions Q-60 to Q-63. No answer yet.
+
+**21 December 2026, client reply:** the legal issuer is **Brico-color SL**, CIF B53604906, Calle els Riberers, 1, 03720 Benissa (Alicante), Apartado de correos 45 (Q-60). The 12 months start on the contract date (Q-63). Still open: visit calendar and prices per plan (Q-61), Spanish plan texts (Q-62).
+
+## 22 December 2026: client requirements document
+
+Source: [raw/client-PurePool_English-2026-12-22.docx](raw/client-PurePool_English-2026-12-22.docx) (English text with 10 screenshots). The per-plan terms pages are also saved as images in [03-design/client-documents/](../03-design/client-documents/) (`terms-*-2026-12-22.png`). Not yet planned or answered; the owner will decide the order.
+
+1. **Recurring visits:** after a plan or first-year offer is accepted, assign the pool's technician automatically and book every weekly visit. The customer picks a weekday and time (e.g. Wednesday); that slot repeats each week. The office can move a visit to another technician (holiday, sick leave), and can mark any visit as "unable to go ahead" with a reason and send another technician.
+2. **"Citas" tab → "Quotes":** the client sees the admin Quotes tab as "Citas" (browser translation of "Quotes"). They want to create quotes for every service there, as a PDF like PRE-2026-0002.
+3. **Plan quotes:** PDF in that format; customer accepts → sent to Billing → customer pays → plan activates automatically. While inactive the customer cannot request services or use other features. Drafts. Send to the app or by **WhatsApp**, so the customer can see the quote before signing in.
+4. **Terms per plan** (answers Q-61): every plan has the same 9 clauses, plus a visit calendar and per-visit tariffs on the terms page:
+
+   | Plan | Jan–Jun | Jul–Aug | Sep–Dec | Year | Extra clause |
+   |---|---|---|---|---|---|
+   | Smart Check «Revisión inteligente» | 3 | 2 | 3 | 8 | — |
+   | Oasis Service «Servicio para tu oasis» | 10 | 12 | 8 | 30 | — |
+   | First In Line «El primero en la fila» | 21 | 16 | 17 | 54 | — |
+   | Balance (first year) | 21 | 16 | 17 | 54 | — |
+   | Infinity (first year) | 21 | 16 | 17 | 54 | pH dosing pump clause |
+
+   Tariffs (all plans): ordinary visit €20.37; emergency in working hours €40; emergency outside hours, Sundays or holidays: price agreed beforehand with the technician; VAT not included. Text under the table: "Distribución orientativa. Calendario y frecuencia definitiva pendientes de acordar por escrito."
+   Clause 8 in the English text is **new**: the PUREPOOL app and web platform belong to PUREPOOL; customers may use them for their services; reselling or sublicensing needs written permission; customer data rights are kept. The Spanish wording is not supplied.
+5. **Leads:** add leads by hand; buttons to move a lead to Contacted, Converted or Rejected; export to Excel; import many leads from an existing database.
+6. **Customers:** a place to record each account's username and password.
+7. **Visit reports (bug):** attaching photos in Admin → Visit reports → Create report fails with "No files uploaded".
+8. **Prices and services:** a cost-price tab showing margin and profit per product; an inventory of ozone generators and pH dosing pumps (incoming stock, purchase cost, profit). A Balance sale takes 1 ozone generator from stock; an Infinity sale takes 1 ozone generator and 1 pH pump. Compare revenue, cost and profit, see the margin, and the maximum discount that keeps the margin.
+
+## 23 December 2026: client messages (chat with the owner)
+
+The 18 screenshots are in `raw/client-messages-2026-12-23/` (1.png–18.png, in the order the owner sent them). The questions we sent back are Q-65–Q-70 in `qa.md`. The client is testing the **live** system, which does not yet have the 22 December work (not deployed).
+
+| # | Client message | Where we stand |
+|---|---|---|
+| A | **Warranty tab**: if the machine fails, process the warranty from there, upload photos, write what happened | Not built. New module. |
+| B | **Done 23 Dec.** **Pending charges** page: you cannot write in it, or link a charge to a visit already done. An extra service the customer asked for (e.g. SR-2026-0026 "Avería del equipo") never shows up for billing | Pending charges are created only automatically (chemicals above the allowance, extra visit after the free one). The office cannot add a charge by hand, or from a service request or visit. To build: "Add charge" (customer/pool, linked visit or request, description, amount or price-list item), and "Charge for this" on a request or visit. |
+| C | **As soon as the plan is paid**, schedule everything at once: the machine installation and all visits, with the technician and the pool cleaner ("piscinero"), so the customer sees every visit date | Today: payment creates only the installation job. Maintenance visits are generated after the installation is completed. The weekly/fortnightly generator does not follow the plan calendar (e.g. 21 / 16 / 17 visits per period). There is no "piscinero" role (only TECHNICIAN). |
+| D | **Customer APK crashes** on opening ("PurePool sigue sin funcionar") | Needs the crash log. Install the client's APK on the emulator and read logcat (no build needed). |
+| E | **Done 23 Dec.** **Contact details** everywhere: infopurepool@gmail.com, +34 645 26 12 72 | Hard-coded in the website (`site-config.ts`, Footer, service request hotline, chatbot, help center, AuthLeftPanel, error page), the customer app (`profile/data.ts`) and the backend company policy (`info@purepool.es`, printed on PDFs). |
+| F | **Plan prices** (single payment, "Tarifas y márgenes por plan", VAT 21 %) | First year: PurePool Balance (ozone generator) 54 visits, cost 2.270,48, price excl. VAT 3.793,39, incl. VAT 4.590,00; PurePool Infinity (ozone generator + pH pump) 54, 2.660,48 / 4.454,55 / 5.390,00. Second year: Smart Check 8, 450,00 / 727,27 / 880,00; Oasis Service 30, 1.820,00 / 2.636,36 / 3.190,00; First In Line 54, 2.860,00 / 4.371,90 / 5.290,00. |
+| G | **Split payments** ("Pagos fraccionados y márgenes") | Only a thumbnail was received; the full image is needed. Not built (a plan is paid in one invoice today). |
+| H | **Apple Pay** in the payment window (it shows Card, Google Pay, Bancontact, EPS) | Stripe shows Apple Pay only on Apple devices (Safari / iPhone), and only after the website domain is registered in the Stripe Dashboard (Settings → Payment methods → Apple Pay). Bancontact and EPS (Belgium / Austria) can be switched off there. This is Stripe account work, not code. |
+| I | **Done 23 Dec.** **Quotes**: entering the price does not show the total, and Send does not work; wants it like the document (percentages, discounts) | Discounts and plan lines were built on 22 Dec, not yet live. Still a gap in the current code: the price box drops the comma ("4400,00" is read wrong) and Send stays disabled, with no reason given, while any line has no description. Fix both. |
+| J | Screenshot of another project's admin ("Nichito", SMS Outbox) | Probably sent by mistake: confirm with the owner. |

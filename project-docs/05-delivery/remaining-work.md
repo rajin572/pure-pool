@@ -1,13 +1,46 @@
 # What is still pending
 # যা এখনো বাকি আছে
 
-Updated 3 Dec 2026 (items 2, 3, 4, 8, 9, 10 brought up to date; the 1 to 3 Dec answers are recorded). / ৩ ডিসেম্বর ২০২৬ (২, ৩, ৪, ৮, ৯, ১০ নম্বর হালনাগাদ; ১ থেকে ৩ ডিসেম্বরের উত্তর লেখা হয়েছে)।
+Updated 23 Dec 2026 (new section "Open after 23 December 2026"); before that 3 Dec 2026 (items 2, 3, 4, 8, 9, 10 brought up to date; the 1 to 3 Dec answers are recorded). / ৩ ডিসেম্বর ২০২৬ (২, ৩, ৪, ৮, ৯, ১০ নম্বর হালনাগাদ; ১ থেকে ৩ ডিসেম্বরের উত্তর লেখা হয়েছে)।
 
 This file lists the work that is not finished yet. Endpoints that have no screen are in [need-to-discussion.md](need-to-discussion.md).
 এই ফাইলে বাকি কাজের তালিকা। যে endpoint-এর screen নেই সেগুলো [need-to-discussion.md](need-to-discussion.md)-এ।
 
 We made this list by reading the task files and searching the code. We did not open every screen by hand, so something may be missing. If you find more, add it here.
 আমরা task file পড়ে আর code খুঁজে এই তালিকা বানিয়েছি। প্রতিটি screen হাতে দেখিনি, তাই কিছু বাদ থাকতে পারে। আরও পেলে এখানে যোগ করুন।
+
+## Open after 23 December 2026 / ২৩ ডিসেম্বর ২০২৬-এর পর যা বাকি
+
+Saved at the owner's request so it can be picked up later. Source: the client messages of 23 Dec (`01-discovery/notes.md`, items A–J) and the questions sent back (`01-discovery/qa.md`, Q-65–Q-70). Everything else from those messages is built and tested (see `changelog.md`, 2026-12-23).
+
+**Waiting for the client's answers (Q-65 to Q-70, sent 23 Dec):**
+
+| # | What / কী | Why it waits / কেন বাকি |
+|---|---|---|
+| P1 | Schedule every visit as soon as the plan is paid: installation and all maintenance visits, with the technician and the pool cleaner ("piscinero") (item C) | How should the 54 visits be spread (21 Jan–Jun, 16 Jul–Aug, 17 Sep–Dec)? Are the technician and the pool cleaner separate accounts? (Q-65, Q-66) |
+| P2 | Warranty tab: report a machine fault with photos and a description (item A) | Who opens a claim (customer, technician, office)? How long is the warranty? Should we record each machine's serial number? (Q-68) |
+| P3 | Split payments ("Pagos fraccionados") (item G) | The full-size table is needed (only a thumbnail arrived), plus the number of payments and when the plan starts (Q-69) |
+| P4 | Apple Pay (item H) | Not code: the client registers the website domain in their Stripe account (Settings → Payment methods → Apple Pay). Bancontact/EPS can be switched off there (Q-70) |
+
+**Waiting for the owner / Owner-এর কাছ থেকে লাগবে:**
+
+| # | What / কী | Why it waits / কেন বাকি |
+|---|---|---|
+| P5 | Customer APK crashes on opening (item D) | The APK file is needed (install it on the emulator and read the crash log; no build) |
+| P6 | Website "Madrid" content, in about 25 files: footer address "Calle de Velázquez 94, Madrid", help center "Madrid Office", "24/7 Madrid Dispatch", SEO text | The company is in Alicante. Which address or area should it say: Benissa (registered office, Calle els Riberers 1, 03720), Alcoi (client's documents, Plaça Espanya 1, 03801), or just "Alicante"? The client sees this first |
+| P7 | Customer app Contact us: the office name and address are still placeholders ("Pure Pool Services S.L., Paseo de la Castellana 200, Madrid") | Same question as P6 (`purepool_main_app/src/features/profile/data.ts`) |
+| P8 | Enter the 5 plans and their prices (item F): Balance, Infinity, Smart Check, Oasis Service, First In Line | The data is in `notes.md` (23 Dec, item F). Enter it in the admin after deploy. Owner or Claude? |
+| P9 | "Nichito" SMS Outbox screenshot (item J) | Probably from another project, sent by mistake. Owner to confirm |
+
+**After the deploy / Deploy-এর পর:**
+
+| # | What / কী | Why it waits / কেন বাকি |
+|---|---|---|
+| P10 | Live Company details email | The saved live value keeps the old email until it is changed in Administration › Business policies › Company details (PDFs print it) |
+| P11 | New APKs for both apps (keyboard fix, contact details, visit day) | The owner builds them. The technician app's keyboard fix was not run on the emulator (no technician APK installed) |
+| P12 | Live check: real data, a real Stripe payment, WhatsApp on a phone | Possible only on the live system |
+
+Nothing from 22–23 Dec is committed or deployed yet. The client is still testing the old live version.
 
 ## Quick list / সংক্ষেপে
 
