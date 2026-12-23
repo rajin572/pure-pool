@@ -199,13 +199,35 @@ The 18 screenshots are in `raw/client-messages-2026-12-23/` (1.png–18.png, in 
 
 | # | Client message | Where we stand |
 |---|---|---|
-| A | **Warranty tab**: if the machine fails, process the warranty from there, upload photos, write what happened | Not built. New module. |
+| A | **Done 23 Dec (P1–P3, see changelog).** **Warranty tab**: if the machine fails, process the warranty from there, upload photos, write what happened | Not built. New module. |
 | B | **Done 23 Dec.** **Pending charges** page: you cannot write in it, or link a charge to a visit already done. An extra service the customer asked for (e.g. SR-2026-0026 "Avería del equipo") never shows up for billing | Pending charges are created only automatically (chemicals above the allowance, extra visit after the free one). The office cannot add a charge by hand, or from a service request or visit. To build: "Add charge" (customer/pool, linked visit or request, description, amount or price-list item), and "Charge for this" on a request or visit. |
-| C | **As soon as the plan is paid**, schedule everything at once: the machine installation and all visits, with the technician and the pool cleaner ("piscinero"), so the customer sees every visit date | Today: payment creates only the installation job. Maintenance visits are generated after the installation is completed. The weekly/fortnightly generator does not follow the plan calendar (e.g. 21 / 16 / 17 visits per period). There is no "piscinero" role (only TECHNICIAN). |
+| C | **Done 23 Dec (P1–P3, see changelog).** **As soon as the plan is paid**, schedule everything at once: the machine installation and all visits, with the technician and the pool cleaner ("piscinero"), so the customer sees every visit date | Today: payment creates only the installation job. Maintenance visits are generated after the installation is completed. The weekly/fortnightly generator does not follow the plan calendar (e.g. 21 / 16 / 17 visits per period). There is no "piscinero" role (only TECHNICIAN). |
 | D | **Customer APK crashes** on opening ("PurePool sigue sin funcionar") | Needs the crash log. Install the client's APK on the emulator and read logcat (no build needed). |
 | E | **Done 23 Dec.** **Contact details** everywhere: infopurepool@gmail.com, +34 645 26 12 72 | Hard-coded in the website (`site-config.ts`, Footer, service request hotline, chatbot, help center, AuthLeftPanel, error page), the customer app (`profile/data.ts`) and the backend company policy (`info@purepool.es`, printed on PDFs). |
 | F | **Plan prices** (single payment, "Tarifas y márgenes por plan", VAT 21 %) | First year: PurePool Balance (ozone generator) 54 visits, cost 2.270,48, price excl. VAT 3.793,39, incl. VAT 4.590,00; PurePool Infinity (ozone generator + pH pump) 54, 2.660,48 / 4.454,55 / 5.390,00. Second year: Smart Check 8, 450,00 / 727,27 / 880,00; Oasis Service 30, 1.820,00 / 2.636,36 / 3.190,00; First In Line 54, 2.860,00 / 4.371,90 / 5.290,00. |
-| G | **Split payments** ("Pagos fraccionados y márgenes") | Only a thumbnail was received; the full image is needed. Not built (a plan is paid in one invoice today). |
+| G | **Done 23 Dec (P1–P3, see changelog).** **Split payments** ("Pagos fraccionados y márgenes") | Only a thumbnail was received; the full image is needed. Not built (a plan is paid in one invoice today). |
 | H | **Apple Pay** in the payment window (it shows Card, Google Pay, Bancontact, EPS) | Stripe shows Apple Pay only on Apple devices (Safari / iPhone), and only after the website domain is registered in the Stripe Dashboard (Settings → Payment methods → Apple Pay). Bancontact and EPS (Belgium / Austria) can be switched off there. This is Stripe account work, not code. |
 | I | **Done 23 Dec.** **Quotes**: entering the price does not show the total, and Send does not work; wants it like the document (percentages, discounts) | Discounts and plan lines were built on 22 Dec, not yet live. Still a gap in the current code: the price box drops the comma ("4400,00" is read wrong) and Send stays disabled, with no reason given, while any line has no description. Fix both. |
 | J | Screenshot of another project's admin ("Nichito", SMS Outbox) | Probably sent by mistake: confirm with the owner. |
+
+### 23 December 2026 (later): the client's answers to Q-65–Q-69
+
+Screenshots `raw/client-messages-2026-12-23/19.png`–`21.png`.
+
+- **Visit calendar (Q-65):** spread evenly within each period, with more visits in July–August: the 21 / 16 / 17 calendar.
+- **Accounts (Q-66):** the **installer** has a separate account from the **technician**. The installer installs the machine and takes the installation photos; the technician does the regular visits.
+- **Second year (Q-67):** the customer picks any plan to continue.
+- **Warranty (Q-68):** any role may open a claim. Record the machine **model and serial number**. Warranty length: **3 years** (confirmed later the same day, `22.png`).
+- **Split payment (Q-69):** 6 months, with the first payment 50 % in advance and the rest in instalments. Confirmed later the same day (`22.png`): 50 % first, then 5 monthly payments of 10 % each (6 payments in total), despite the "Totales de 12 pagos" header.
+
+**Split-payment prices** ("Pagos fraccionados y márgenes", totals per pool, VAT 21 %):
+
+| Plan | Visits | Cost excl. VAT | Total excl. VAT | Total incl. VAT | Contribution | Margin |
+|---|---|---|---|---|---|---|
+| PurePool Balance (1st year, ozone generator) | 54 | 2.270,48 | 4.206,61 | 5.090,00 | 1.936,13 | 46,03 % |
+| PurePool Infinity (1st year, ozone + pH pump) | 54 | 2.660,48 | 4.950,41 | 5.990,00 | 2.289,93 | 46,26 % |
+| Smart Check (2nd year) | 8 | 450,00 | 793,39 | 960,00 | 343,39 | 43,28 % |
+| Oasis Service (2nd year) | 30 | 1.820,00 | 2.876,03 | 3.480,00 | 1.056,03 | 36,72 % |
+| First In Line (2nd year) | 54 | 2.860,00 | 4.770,25 | 5.772,00 | 1.910,25 | 40,05 % |
+
+The single-payment prices are in item F above (Balance 4.590, Infinity 5.390, Smart Check 880, Oasis 3.190, First In Line 5.290 incl. VAT).

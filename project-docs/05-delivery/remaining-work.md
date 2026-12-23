@@ -17,9 +17,9 @@ Saved at the owner's request so it can be picked up later. Source: the client me
 
 | # | What / কী | Why it waits / কেন বাকি |
 |---|---|---|
-| P1 | Schedule every visit as soon as the plan is paid: installation and all maintenance visits, with the technician and the pool cleaner ("piscinero") (item C) | How should the 54 visits be spread (21 Jan–Jun, 16 Jul–Aug, 17 Sep–Dec)? Are the technician and the pool cleaner separate accounts? (Q-65, Q-66) |
-| P2 | Warranty tab: report a machine fault with photos and a description (item A) | Who opens a claim (customer, technician, office)? How long is the warranty? Should we record each machine's serial number? (Q-68) |
-| P3 | Split payments ("Pagos fraccionados") (item G) | The full-size table is needed (only a thumbnail arrived), plus the number of payments and when the plan starts (Q-69) |
+| P1 | Schedule every visit as soon as the plan is paid: installation and all maintenance visits, with the technician and the pool cleaner ("piscinero") (item C) | **Done 23 Dec** (see `changelog.md` 2026-12-23, "P1–P3"). Not live until deployed; the technician app still needs a device check after the owner builds it. |
+| P2 | Warranty tab: report a machine fault with photos and a description (item A) | **Done 23 Dec** (see `changelog.md` 2026-12-23, "P1–P3"). Not live until deployed; the technician app still needs a device check after the owner builds it. |
+| P3 | Split payments ("Pagos fraccionados") (item G) | **Done 23 Dec** (see `changelog.md` 2026-12-23, "P1–P3"). Not live until deployed; the technician app still needs a device check after the owner builds it. |
 | P4 | Apple Pay (item H) | Not code: the client registers the website domain in their Stripe account (Settings → Payment methods → Apple Pay). Bancontact/EPS can be switched off there (Q-70) |
 
 **Waiting for the owner / Owner-এর কাছ থেকে লাগবে:**
@@ -29,7 +29,7 @@ Saved at the owner's request so it can be picked up later. Source: the client me
 | P5 | Customer APK crashes on opening (item D) | The APK file is needed (install it on the emulator and read the crash log; no build) |
 | P6 | Website "Madrid" content, in about 25 files: footer address "Calle de Velázquez 94, Madrid", help center "Madrid Office", "24/7 Madrid Dispatch", SEO text | The company is in Alicante. Which address or area should it say: Benissa (registered office, Calle els Riberers 1, 03720), Alcoi (client's documents, Plaça Espanya 1, 03801), or just "Alicante"? The client sees this first |
 | P7 | Customer app Contact us: the office name and address are still placeholders ("Pure Pool Services S.L., Paseo de la Castellana 200, Madrid") | Same question as P6 (`purepool_main_app/src/features/profile/data.ts`) |
-| P8 | Enter the 5 plans and their prices (item F): Balance, Infinity, Smart Check, Oasis Service, First In Line | The data is in `notes.md` (23 Dec, item F). Enter it in the admin after deploy. Owner or Claude? |
+| P8 | Enter the 5 plans and their prices (item F): Balance, Infinity, Smart Check, Oasis Service, First In Line | The data is in `notes.md` (23 Dec, item F). Enter it in the admin after deploy. Owner or Claude? When entering them, also set each plan's **instalment price** (split table in `notes.md`) and the **months** of each calendar period (Terms and costs). |
 | P9 | "Nichito" SMS Outbox screenshot (item J) | Probably from another project, sent by mistake. Owner to confirm |
 
 **After the deploy / Deploy-এর পর:**

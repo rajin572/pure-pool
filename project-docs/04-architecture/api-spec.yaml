@@ -2912,6 +2912,10 @@ paths:
         once as temporaryPassword when email is not configured). Employee number is generated (PT-001...).
 
 
+        Client 23 Dec 2026: `kind` = TECHNICIAN (regular visits, default) or INSTALLER (installation jobs, installation photos
+        and machines only).
+
+
         **Access:** ADMIN, MANAGER, BACK_OFFICE.
 
 
@@ -3003,6 +3007,10 @@ paths:
       x-phase: '05'
       x-postman-folder: Team / Technicians
       description: 'Use technicianProfileId, not technicianId. Shift end must be later than shift start.
+
+
+        Client 23 Dec 2026: `kind` = TECHNICIAN or INSTALLER. Automatic assignment gives installation jobs to installers (to
+        technicians while the company has no installer) and every other visit to technicians.
 
 
         **Access:** ADMIN, MANAGER, BACK_OFFICE.
@@ -4885,6 +4893,11 @@ paths:
       description: 'Create Plan.
 
 
+        Client 23 Dec 2026: `instalmentPrice` (net yearly price when paid in instalments, 0 = not offered). `visitCalendar`
+        rows take `fromMonth`/`toMonth` (1-12); every period with visits needs its months (or month names in its label) and
+        no month may be in two periods (422). The visits are booked from this calendar when the plan is paid.
+
+
         **Access:** ADMIN, MANAGER, BACK_OFFICE.
 
 
@@ -4942,6 +4955,11 @@ paths:
       x-phase: '03'
       x-postman-folder: Catalog
       description: 'Update Plan.
+
+
+        Client 23 Dec 2026: `instalmentPrice` (net yearly price when paid in instalments, 0 = not offered). `visitCalendar`
+        rows take `fromMonth`/`toMonth` (1-12); every period with visits needs its months (or month names in its label) and
+        no month may be in two periods (422). The visits are booked from this calendar when the plan is paid.
 
 
         **Access:** ADMIN, MANAGER, BACK_OFFICE.
@@ -5923,6 +5941,11 @@ paths:
       description: '"What are we charging?" Lines with optional details, VAT (default 21%), valid for 7/14/30/60 days (validForDays)
         or an explicit validUntil, "Can start on" (proposedStartAt) and preferred time. For installation quotes set planId.
         "send": true sends immediately; otherwise the quote is saved for later (DRAFT).
+
+
+        Client 23 Dec 2026: `paymentPlan` SINGLE (default) or INSTALMENTS (plan quotes only, else 422). In instalments the
+        response carries `instalments` [{number, percent, amount, net}]: 50 % when signing, then 5 monthly payments (setting
+        `instalmentPolicy`); the plan line usually takes the plan''s `instalmentPrice`.
 
 
         **Access:** ADMIN, MANAGER, BACK_OFFICE.
@@ -6978,6 +7001,10 @@ paths:
         invoice.
 
 
+        Client 23 Dec 2026: `paymentPlan` SINGLE or INSTALMENTS. Without `annualValue` the yearly value is the plan price
+        (its instalment price in instalments) plus VAT.
+
+
         **Access:** ADMIN, MANAGER, BACK_OFFICE.
 
 
@@ -7384,6 +7411,10 @@ paths:
       x-postman-folder: Sales / Contracts
       description: 'Office only. Body contractId is the previous active/expired contract; successful response saves the NEW
         contractId.
+
+
+        Client 23 Dec 2026: the customer may change plan for the second year (`planId`); `paymentPlan` SINGLE or INSTALMENTS
+        splits `total` (with VAT) into the instalment payments.
 
 
         **Access:** ADMIN, MANAGER, BACK_OFFICE.
@@ -8346,8 +8377,21 @@ paths:
       x-consumer: ADMIN
       x-phase: 08
       x-postman-folder: Billing / Pending Charges
-      description: 'Office adds a charge by hand for an extra service: linked to a service request and/or the visit that did
-        it (pool and contract follow). Waits in "Needs review", or is invoiced at once with invoiceNow.'
+      description: 'Client, 23 December 2026: the office bills an extra service the customer asked for. Linked to a service
+        request and/or the visit that did the work (pool and contract follow from them). Price = quantity x unitPrice, net
+        of VAT. Waits in "Needs review", or is invoiced at once with invoiceNow:true.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `POST /pending-charges`
+
+
+        **Variables:** `baseUrl`, `requestId`.
+
+
+        **Successful status:** 201.'
       requestBody:
         content:
           application/json:
@@ -11258,6 +11302,139 @@ paths:
                         createdAt: '2026-11-20T08:27:18.223Z'
                         updatedAt: '2026-11-20T08:27:18.244Z'
                         technicianId: 6b0004623cd7e34131cf625a
+  /api/v1/warranty-claims:
+    get:
+      tags:
+      - Service Requests
+      summary: List Warranty Claims
+      operationId: listWarrantyClaims
+      x-consumer: BOTH
+      x-phase: '10'
+      x-postman-folder: Service Requests / Warranty
+      description: 'Customers see their own claims, technicians the claims they opened or on pools they visit, the office
+        all. Filters: `tab` (open|closed), `status` (comma list: OPEN, IN_REVIEW, APPROVED, REJECTED, RESOLVED), `poolId`,
+        `customerId` (office), `equipmentId`, `searchTerm` (number, machine, model, serial, pool name). `meta.counts` gives
+        the count per status.
+
+
+        **Access:** any signed-in role.
+
+
+        **Endpoint:** `GET /warranty-claims?tab=open&page=1&limit=20`
+
+
+        **Variables:** `baseUrl`.
+
+
+        **Successful status:** 200.'
+      responses:
+        default:
+          description: No saved example in the collection
+    post:
+      tags:
+      - Service Requests
+      summary: Open Warranty Claim
+      operationId: openWarrantyClaim
+      x-consumer: BOTH
+      x-phase: '10'
+      x-postman-folder: Service Requests / Warranty
+      description: 'Opens a claim. Give `equipmentId` (a machine of the pool) or, for a machine not on the system, `machine`
+        (and optionally `model`, `serialNumber`). 409 `CLAIM_OPEN` if that machine already has an open claim. The machine
+        is marked "repair needed" and the office is notified.
+
+
+        **Access:** any signed-in role with access to the pool.
+
+
+        **Endpoint:** `POST /warranty-claims`
+
+
+        **Variables:** `baseUrl`, `poolId`, `equipmentId`.
+
+
+        **Successful status:** 201.'
+      requestBody:
+        content:
+          application/json:
+            example:
+              poolId: '{{poolId}}'
+              equipmentId: '{{equipmentId}}'
+              description: El generador de ozono no enciende
+              photos:
+              - '{{uploadedFileUrl}}'
+      responses:
+        default:
+          description: No saved example in the collection
+  /api/v1/warranty-claims/{warrantyClaimId}:
+    get:
+      tags:
+      - Service Requests
+      summary: Warranty Claim Details
+      operationId: warrantyClaimDetails
+      x-consumer: BOTH
+      x-phase: '10'
+      x-postman-folder: Service Requests / Warranty
+      description: 'The claim with its pool, customer, machine, linked visit and the history of decisions (`events`).
+
+
+        **Access:** the claim''s customer, its technicians, office.
+
+
+        **Endpoint:** `GET /warranty-claims/:id`
+
+
+        **Variables:** `baseUrl`, `warrantyClaimId`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: warrantyClaimId
+        in: path
+        required: true
+        schema:
+          type: string
+      responses:
+        default:
+          description: No saved example in the collection
+    patch:
+      tags:
+      - Service Requests
+      summary: Decide Warranty Claim (office)
+      operationId: decideWarrantyClaimOffice
+      x-consumer: ADMIN
+      x-phase: '10'
+      x-postman-folder: Service Requests / Warranty
+      description: 'Office decision. `status`: OPEN -> IN_REVIEW | APPROVED | REJECTED; IN_REVIEW -> APPROVED | REJECTED;
+        APPROVED -> RESOLVED | REJECTED; REJECTED -> IN_REVIEW. REJECTED needs a `note` (why it is not covered); RESOLVED
+        needs a `resolution`. `visitId` links the repair visit (same pool; null unlinks). The customer (and a technician who
+        opened it) is notified of each decision.
+
+
+        **Access:** ADMIN, MANAGER, BACK_OFFICE.
+
+
+        **Endpoint:** `PATCH /warranty-claims/:id`
+
+
+        **Variables:** `baseUrl`, `warrantyClaimId`.
+
+
+        **Successful status:** 200.'
+      parameters:
+      - name: warrantyClaimId
+        in: path
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/json:
+            example:
+              status: APPROVED
+              note: Covered by the 3-year warranty
+      responses:
+        default:
+          description: No saved example in the collection
   /api/v1/conversations:
     post:
       tags:

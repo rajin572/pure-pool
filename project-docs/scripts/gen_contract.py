@@ -225,6 +225,10 @@ TAGS = {
     ("POST", "/incidents"): "TECH",
     ("GET", "/incidents/{{incidentId}}"): "ADMIN",
     ("POST", "/incidents/{{incidentId}}/dispatch"): "ADMIN",
+    ("GET", "/warranty-claims"): "BOTH",
+    ("POST", "/warranty-claims"): "BOTH",
+    ("GET", "/warranty-claims/{{warrantyClaimId}}"): "BOTH",
+    ("PATCH", "/warranty-claims/{{warrantyClaimId}}"): "ADMIN",
     # Support & AI
     ("POST", "/conversations"): "BOTH",
     ("GET", "/conversations"): "BOTH",

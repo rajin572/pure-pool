@@ -4,7 +4,7 @@
 
 Paths are relative to `{{baseUrl}}/api/v1`. Consumer: **ADMIN** = Back Office dashboard, **WEB** = customer website, **BOTH**, **TECH** = technician-app only (never wired in the web apps). `?` = no screen confirmed yet; settle it when the phase starts. Tags come from the backend's screen guide and were cross-checked against the route `authorize(...)` guards.
 
-**177 endpoints**: ADMIN 100, WEB 30, BOTH 36, TECH 11. 13 still need a screen confirmed.
+**181 endpoints**: ADMIN 101, WEB 30, BOTH 39, TECH 11. 13 still need a screen confirmed.
 
 App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integration.md)): **CA** = customer app (`purepool_main_app`), **TA** = technician app (`purepool_technician_app`), **CA+TA** = both, `?` = waiting on a decision (D-01 extra pool, Q-39 location); missing app screens are built (ADR-0007 amendment). Blank = no app uses it. Set in the `APPS` map of the script.
 
@@ -206,7 +206,7 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | ADMIN |  | POST | `/visit-reports/{{reportId}}/review` | Approve or Return Visit Report | Reports | approve |
 | TECH | TA | PUT | `/visits/{{visitId}}/report/draft` | Save Visit Report Draft | Reports | beforePhotos, waterReadings, checklist |
 
-## 10 · Service Requests (12): task [tasks/10-service-requests.md](tasks/10-service-requests.md)
+## 10 · Service Requests (16): task [tasks/10-service-requests.md](tasks/10-service-requests.md)
 
 | Consumer | App | Method | Path | Postman request | Sub-folder | Body / query keys |
 |---|---|---|---|---|---|---|
@@ -222,6 +222,10 @@ App (mobile, [ADR-0007](../04-architecture/adr/0007-mobile-apps-join-the-integra
 | TECH | TA | POST | `/incidents` | Report Incident | Incidents | poolId, severity, type, description, attachments |
 | ADMIN |  | GET | `/incidents/{{incidentId}}` | Get Incident Details | Incidents |  |
 | ADMIN |  | POST | `/incidents/{{incidentId}}/dispatch` | Send Technician to Incident | Incidents | technicianId |
+| BOTH |  | GET | `/warranty-claims` | List Warranty Claims | Warranty |  |
+| BOTH |  | POST | `/warranty-claims` | Open Warranty Claim | Warranty | poolId, equipmentId, description, photos |
+| BOTH |  | GET | `/warranty-claims/{{warrantyClaimId}}` | Warranty Claim Details | Warranty |  |
+| ADMIN |  | PATCH | `/warranty-claims/{{warrantyClaimId}}` | Decide Warranty Claim (office) | Warranty | status, note |
 
 ## 11 · Support & AI (8): task [tasks/11-support-ai.md](tasks/11-support-ai.md)
 
